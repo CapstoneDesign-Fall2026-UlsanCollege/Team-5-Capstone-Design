@@ -169,3 +169,16 @@ A screenshot caption must state both the visible behavior and the proof boundary
 - state when the image shows UI separation but not server-side denial.
 
 A filename is an index entry, not a substitute for expected and actual results.
+
+## Unresolved Gate Ownership
+
+| Gate | Current status | Owner or coordinator | Next action |
+|---|---|---|---|
+| Deployed revision identity | **Unknown** | Deployment owner / Team 5 | Record the active site and matching SHA. |
+| Live migrations | **Not run / unresolved** | Database owners | Confirm ordered application on a disposable project and attach a safe receipt. |
+| Credentialed browser E2E | **Not run** | QA owners | Run with private disposable accounts and publish sanitized outcomes. |
+| Authenticated two-account RLS | **Not run** | Database and QA owners | Check read, update, and delete denial; recheck Account A data. |
+| Independent handoff retrial | **Blocked** | `princekark`, coordinated by `RaiPrabin697` | Complete the written route without coaching and record the actual result. |
+| Team release approval | **Pending** | All five members | Review evidence and record explicit decisions. |
+
+Ownership identifies the next responsible role; it does not imply the check was completed.
