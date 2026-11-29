@@ -143,3 +143,9 @@ Unit and mocked browser checks can support state transitions. Live persistence r
 Client-visible scoring is suitable for prototype interaction but does not provide a trusted scoring boundary when correct answers are delivered to the browser. A stronger design keeps answer keys away from ordinary clients and evaluates responses in trusted server-side logic.
 
 Current documentation must therefore distinguish visible scoring behavior from secure scoring. No secure server-side scoring claim is made here.
+
+## AI quiz boundary
+
+AI quiz generation depends on the configured request route, deployed function availability, provider configuration, response validation, and safe fallback behavior. Repository files and schema establish design intent only.
+
+Until a dated live-service receipt identifies the deployed function revision and sanitized response, AI-generated content remains an unresolved live-service claim. Static or mocked results must stay labeled with their actual environment.
