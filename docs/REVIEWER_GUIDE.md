@@ -53,3 +53,14 @@ Use this route to understand what the project is, what is integrated, and what r
 4. [Project status](PROJECT_STATUS.md) - unresolved release gates and historical snapshots.
 
 A merged feature is repository evidence. It is not automatically deployment or live-service evidence.
+
+## Testing and Evidence Route
+
+Use this route to inspect what was tested and where the proof stops:
+
+1. [Week 12 MVP verification matrix](week_12/MVP_VERIFICATION_MATRIX.md).
+2. [Week 12 Playwright report](week_12/PLAYWRIGHT_E2E_REPORT.md).
+3. [Week 11 evidence register](week_11/EVIDENCE_REGISTER.md).
+4. [Week 13 peer test notes](Peer%20test%20note.md).
+
+Compare the recorded environment, revision, operator, expected result, actual result, proof, and limitation before accepting a claim.
