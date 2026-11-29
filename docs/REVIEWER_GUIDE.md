@@ -42,3 +42,14 @@ The current decision remains **NO-GO - Pending Live Security and Release Verific
 | **Historical** | A valid dated record that is retained but is not a fresh result for the current build. |
 
 A partial observation must name the unverified criterion; it must not be summarized as a full Pass.
+
+## Project Review Route
+
+Use this route to understand what the project is, what is integrated, and what remains open:
+
+1. [Root README](../README.md) - public project summary and architecture boundary.
+2. [Week 13 hub](week_13/README.md) - current merged feature and handoff status.
+3. [Week 13 report](week_13/weekly-report.md) - dated team record.
+4. [Project status](PROJECT_STATUS.md) - unresolved release gates and historical snapshots.
+
+A merged feature is repository evidence. It is not automatically deployment or live-service evidence.
