@@ -39,3 +39,15 @@ Record variable **names** and purpose without recording values:
 - Provider or function variables required by deployed server-side features must stay in the hosting or function secret store.
 
 A populated environment does not prove that the intended project, migrations, or policies are active.
+
+## Clean local setup route
+
+1. Clone the intended repository revision.
+2. Confirm the revision with `git rev-parse HEAD`.
+3. Install dependencies using the repository lockfile.
+4. Create local environment configuration from approved variable names only.
+5. Start the documented development command.
+6. Record the local URL and visible startup result.
+7. Run the route-specific smoke checks below.
+
+Do not reuse an unexplained existing working directory as a clean-setup receipt.
