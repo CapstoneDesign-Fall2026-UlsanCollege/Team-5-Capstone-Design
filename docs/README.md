@@ -10,7 +10,7 @@ Prepared through 2026-11-28. Week 13 feature work is merged through PRs #89-#91,
 
 ### Project Review
 
-[Reviewer guide](REVIEWER_GUIDE.md), [Week 13 hub](week_13/README.md), [Week 13 shared report](week_13/weekly-report.md), [Feature and schedule report](time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md), and the historical [Week 12 release hub](week_12/README.md).
+[Reviewer guide](REVIEWER_GUIDE.md), [current architecture and data flow](CURRENT_ARCHITECTURE_AND_DATA_FLOW.md), [Week 13 hub](week_13/README.md), [Week 13 shared report](week_13/weekly-report.md), [Feature and schedule report](time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md), and the historical [Week 12 release hub](week_12/README.md).
 
 ### Testing and Evidence
 
