@@ -29,3 +29,16 @@ Read these in order. Historical weekly records remain available, but they do not
 - Team approval is not inferred from merged code or documentation updates.
 
 The current decision remains **NO-GO - Pending Live Security and Release Verification**.
+
+## Status Vocabulary
+
+| Label | Meaning |
+|---|---|
+| **Pass** | Every stated criterion was executed and met in the recorded environment. |
+| **Fail** | The check ran and at least one stated criterion was not met. |
+| **Blocked** | A required account, environment, permission, dependency, or operator was unavailable. |
+| **Not run** | No execution occurred. |
+| **Pending** | Evidence, review, ownership confirmation, or a follow-up action is still required. |
+| **Historical** | A valid dated record that is retained but is not a fresh result for the current build. |
+
+A partial observation must name the unverified criterion; it must not be summarized as a full Pass.
