@@ -1,3 +1,7 @@
+## Current checkpoint - Week 13 (2026-11-30)
+
+Use the [Reviewer Guide](REVIEWER_GUIDE.md) and [Status and Roadmap Register](STATUS_AND_ROADMAP_REGISTER.md) for the current review route, gate identifiers, owners, acceptance criteria, and next actions. Week 12 remains the historical release-readiness baseline. Deployment identity, live migrations, credentialed E2E, DATA-01, current independent reproduction, and team approval remain unresolved.
+
 # Documentation Roadmap
 
 ## Current checkpoint - 2026-11-14
