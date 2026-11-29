@@ -157,3 +157,15 @@ A result belongs to the source and deployed revisions recorded at test time. Whe
 4. Retest after the deployment revision is established.
 
 A merged commit and an active deployment can diverge; both identifiers matter.
+
+## Screenshot Boundaries
+
+A screenshot caption must state both the visible behavior and the proof boundary. Before linking an image:
+
+- remove or obscure private email addresses, account identifiers, tokens, recovery links, and secrets;
+- show the relevant control, state, or result clearly;
+- identify date, environment, operator, and revision in the receipt;
+- avoid using an old screenshot as proof of a fresh run; and
+- state when the image shows UI separation but not server-side denial.
+
+A filename is an index entry, not a substitute for expected and actual results.
