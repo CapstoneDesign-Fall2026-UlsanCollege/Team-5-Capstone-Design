@@ -116,3 +116,12 @@ A reload check should close the gap between transient UI state and a subsequent 
 6. identify the backing mode.
 
 Survival in Local Preview proves browser-local continuity only. Cloud persistence requires a confirmed Supabase-backed environment and source revision.
+
+## Task evidence boundary
+
+| Criterion | Repository support | Current evidence boundary | Remaining gate |
+|---|---|---|---|
+| Required-field validation | UI and service paths are inspectable | Historical and assisted UI observations exist | Identified deployed-build receipt |
+| Save and read | Service and schema paths exist | Browser observations do not identify the backing store conclusively | Live request/response receipt |
+| Reload persistence | Written steps and prior observations exist | Deployed revision and mode remain uncertain | Repeat on identified live build |
+| Account isolation | RLS intent exists in migrations | UI separation is not direct denial evidence | `DATA-01` read/update/delete checks |
