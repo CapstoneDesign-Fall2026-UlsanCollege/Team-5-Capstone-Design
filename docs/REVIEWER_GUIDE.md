@@ -146,3 +146,14 @@ Authorship, operation, and independent review are separate roles.
 | Live two-account check | Observed behavior for the recorded accounts and revision | Broader security assurance beyond tested actions |
 
 The environment named in the receipt controls the scope of the conclusion.
+
+## Revision Boundaries
+
+A result belongs to the source and deployed revisions recorded at test time. When the deployed SHA is unknown:
+
+1. Keep the deployment identity **Unknown**.
+2. Do not transfer a local result to the public site.
+3. Do not describe a page load as proof that a particular commit is deployed.
+4. Retest after the deployment revision is established.
+
+A merged commit and an active deployment can diverge; both identifiers matter.
