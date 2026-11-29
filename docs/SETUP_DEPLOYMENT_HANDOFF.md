@@ -179,3 +179,12 @@ Do not convert a workaround into a pass without rerunning the original criterion
 For documentation-only failures, restore the last reviewed instructions and record the correction. For deployment or migration failures, use the owning platform's approved rollback path and preserve the failed receipt.
 
 Never delete failed evidence or claim that a rollback proved the original change. Record the restored revision, remaining data impact, operator, date, and next validation step.
+
+## Secret and evidence hygiene
+
+- Keep environment values out of Markdown, screenshots, issue comments, and browser history.
+- Redact private email addresses, tokens, recovery links, project references, and account identifiers.
+- Use disposable test data that does not identify a person.
+- Capture only the application area needed to prove the criterion.
+- Review every image before publishing it.
+- Revoke or rotate exposed credentials through the owning service; editing a screenshot is not sufficient remediation.
