@@ -125,3 +125,9 @@ A visible quiz does not establish live AI generation or secure scoring. Live Edg
 Use the repository's configured Pages workflow and public URL as a browser-delivery route. Record the workflow run, source branch or revision, artifact result, and final URL.
 
 A loaded Pages screen proves that static assets were delivered. It does not prove Supabase configuration, cloud save/read, credentialed E2E, or RLS isolation. Check the active mode before describing any behavior.
+
+## Vercel route
+
+Use the repository's Vercel configuration with the intended team project, environment class, and source revision. Record the project context without private identifiers, the deployment URL, immutable build reference when available, and result.
+
+A personal-fork preview and an organization deployment are different evidence contexts. Neither should be presented as the other.
