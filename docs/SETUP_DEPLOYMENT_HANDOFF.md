@@ -188,3 +188,17 @@ Never delete failed evidence or claim that a rollback proved the original change
 - Capture only the application area needed to prove the criterion.
 - Review every image before publishing it.
 - Revoke or rotate exposed credentials through the owning service; editing a screenshot is not sufficient remediation.
+
+## Operator handoff
+
+A non-author maintainer should be able to:
+
+1. select the intended setup route;
+2. identify the source revision;
+3. configure variable names through an approved private channel;
+4. start the application without verbal coaching;
+5. run the matching smoke checks;
+6. identify the active backing mode; and
+7. record friction, help received, and the final result.
+
+Any coaching received must be recorded so the run is not mislabeled as independent.
