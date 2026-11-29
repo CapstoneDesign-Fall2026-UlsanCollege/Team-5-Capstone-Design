@@ -47,3 +47,9 @@ Static inspection can confirm that a function or mapping exists in the repositor
 PostgreSQL is the intended durable store for profiles, subjects, tasks, quiz content, attempts, and related records. Row Level Security policies are intended to bind user-owned rows to the authenticated identity.
 
 Policy text in a migration is repository evidence, not production enforcement evidence. `DATA-01` remains unresolved until ordinary authenticated Account B read, update, and delete attempts are recorded and Account A's row is rechecked unchanged.
+
+## Migration boundary
+
+Files under `supabase/migrations/` define ordered schema and policy changes. A migration can be merged while the target project remains on an earlier state.
+
+For live acceptance, a receipt must identify the target project without exposing secrets, list the applied migration identifiers in order, record the operator and date, and show a safe post-migration smoke check. Migrations `009`, `010`, and `012` remain live-state gates in the current status register.
