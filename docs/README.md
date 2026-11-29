@@ -18,7 +18,7 @@ Prepared through 2026-11-28. Week 13 feature work is merged through PRs #89-#91,
 
 ### Setup and Handoff
 
-[Current setup](week5/SETUP_INSTRUCTIONS.md#current-application-setup-2026-11-14), [architecture](week_10/backend-architecture.md#week-11-current-task-boundary), [Week 13 uncoached route](week_13/HANDOFF_ROUTE.md), and [demo roadmap](week9/FINAL_DEMO_ROADMAP.md).
+[Setup and deployment handoff](SETUP_DEPLOYMENT_HANDOFF.md), [current setup](week5/SETUP_INSTRUCTIONS.md#current-application-setup-2026-11-14), [architecture](CURRENT_ARCHITECTURE_AND_DATA_FLOW.md), [Week 13 uncoached route](week_13/HANDOFF_ROUTE.md), and [demo roadmap](week9/FINAL_DEMO_ROADMAP.md).
 
 ```mermaid
 flowchart LR
