@@ -202,3 +202,15 @@ A non-author maintainer should be able to:
 7. record friction, help received, and the final result.
 
 Any coaching received must be recorded so the run is not mislabeled as independent.
+
+## Setup and deployment acceptance matrix
+
+| Gate | Acceptance evidence | Current status | Owner role | Next action |
+|---|---|---|---|---|
+| Clean local setup | Uncoached receipt from clone through startup | **Not run** | Handoff owner | Assign non-author operator |
+| Supabase-backed setup | Identified project class, revision, and smoke results | **Pending** | Integration owner | Run with disposable credentials |
+| Live migrations | Ordered applied identifiers and safe checks | **Pending** | Database owner | Verify `009`, `010`, and `012` |
+| GitHub Pages identity | Workflow run tied to source SHA | **Pending** | Deployment owner | Record immutable mapping |
+| Vercel identity | Team deployment tied to source SHA | **Pending** | Deployment owner | Distinguish team and fork contexts |
+| Account isolation | Direct authenticated denial plus owner recheck | **Not run** | Security owner | Complete `DATA-01` |
+| Team acceptance | Explicit member sign-offs | **Pending** | Team | Review receipts after gates pass |
