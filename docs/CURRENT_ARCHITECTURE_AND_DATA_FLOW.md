@@ -20,3 +20,12 @@ Repository presence establishes intended structure only. It does not prove the a
 - [Historical Week 12 release package](week_12/README.md)
 - [Backend architecture record](week_10/backend-architecture.md)
 - [Setup instructions](week5/SETUP_INSTRUCTIONS.md)
+
+## Browser entry points
+
+The repository exposes multiple browser surfaces with different purposes:
+
+- `public/index.html` and its bundled scripts represent the current public application route.
+- `Frontend/index.html` is retained as historical prototype material and must not be used as proof of the current full-stack path.
+- Authentication pages initiate user-facing session actions, while application views render subjects, tasks, quizzes, analytics, and supporting tools.
+- A rendered page proves only that browser assets loaded. It does not identify the deployed commit or confirm live service access.
