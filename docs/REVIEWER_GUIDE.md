@@ -102,3 +102,18 @@ flowchart LR
 ```
 
 The workflow requires a documented gap when proof is missing. It never turns absence of evidence into a Pass.
+
+## Claim-to-Evidence Checklist
+
+A current claim is reviewable only when its record identifies:
+
+- a stable claim or case identifier;
+- the exact behavior and acceptance criterion;
+- expected and actual results;
+- result label;
+- test date and operator;
+- environment and revision;
+- proof link; and
+- known limitation or unverified criterion.
+
+If a field is unknown, write **Unknown** rather than guessing.
