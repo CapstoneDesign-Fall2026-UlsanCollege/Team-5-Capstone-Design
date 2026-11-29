@@ -51,3 +51,9 @@ A populated environment does not prove that the intended project, migrations, or
 7. Run the route-specific smoke checks below.
 
 Do not reuse an unexplained existing working directory as a clean-setup receipt.
+
+## Local Preview route
+
+Use Local Preview when live service configuration is intentionally absent or unavailable. Record that mode visibly in the receipt.
+
+This route can support layout, navigation, browser-local validation, and localStorage continuity checks. It cannot support claims about cloud persistence, email delivery, multi-device sync, live migrations, Edge Functions, or RLS isolation.
