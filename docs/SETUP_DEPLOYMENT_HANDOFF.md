@@ -57,3 +57,14 @@ Do not reuse an unexplained existing working directory as a clean-setup receipt.
 Use Local Preview when live service configuration is intentionally absent or unavailable. Record that mode visibly in the receipt.
 
 This route can support layout, navigation, browser-local validation, and localStorage continuity checks. It cannot support claims about cloud persistence, email delivery, multi-device sync, live migrations, Edge Functions, or RLS isolation.
+
+## Supabase-backed route
+
+1. Select the approved test project and record a non-sensitive project label.
+2. Configure only the browser-safe environment variables through the local environment.
+3. Confirm the migration state separately before functional claims.
+4. Start the app and record the exact source revision and local URL.
+5. Use disposable accounts for credentialed checks.
+6. Capture expected and actual results without credentials.
+
+A signed-in UI is evidence of the observed session only; it is not proof that all database operations or policies are correct.
