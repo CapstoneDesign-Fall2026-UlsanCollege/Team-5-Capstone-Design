@@ -36,4 +36,8 @@ The package improves reproducibility but does not change the **NO-GO - Pending L
 
 ## PR receipt
 
-Pending until the pull request is opened after commit 24.
+- **Pull request:** [#105 - docs: add setup and deployment handoff](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/105)
+- **Commit program:** 25 focused documentation commits, including this receipt
+- **Changed scope:** root `README.md` and files under `docs/` only
+- **Signature rule:** each commit is counted only after its GitHub page visibly shows **Verified**
+- **Release effect:** none; clean setup and all unresolved live-service gates remain pending
