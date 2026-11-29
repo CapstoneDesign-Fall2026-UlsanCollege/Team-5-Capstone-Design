@@ -94,6 +94,8 @@ The Local Preview branch stores data in this browser. It cannot demonstrate mult
 
 ## Local Setup
 
+Use the [Setup and Deployment Handoff](docs/SETUP_DEPLOYMENT_HANDOFF.md) for distinct local, Local Preview, Supabase, GitHub Pages, and Vercel routes with evidence boundaries.
+
 1. Install Node.js 18 or newer, then run `npm install` and `npm run dev` from the repository root. Vite opens the sign-in page at `http://localhost:3000/auth/login.html`.
 2. For a Supabase-backed setup, create a disposable project and configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` using [`.env.example`](.env.example). Never place a service-role key, password, or token in a frontend file or commit.
 3. Inspect [database verification and migration guidance](docs/week_11/DATABASE_AND_RLS_VERIFICATION.md) before applying SQL. The repository contains migrations beyond `009`, including separate `011` scripts; do not assume that the consolidated script and every versioned migration should be run together or that the live project already has them.
