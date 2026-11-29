@@ -117,3 +117,19 @@ A current claim is reviewable only when its record identifies:
 - known limitation or unverified criterion.
 
 If a field is unknown, write **Unknown** rather than guessing.
+
+## Evidence Metadata
+
+Every fresh receipt should record the following metadata near its result:
+
+| Field | Required value |
+|---|---|
+| Run date | Local date and time |
+| Source revision | Full or short commit SHA, or **Unknown** |
+| Deployed revision | Confirmed SHA, or **Unknown** |
+| Environment | Local Preview, local Supabase-backed, GitHub Pages, Vercel, or other named route |
+| Operator | Exact GitHub login or clearly identified assisted operator |
+| Reviewer | Independent login, or **Pending** |
+| Proof | Stable sanitized repository link |
+
+Authorship, operation, and independent review are separate roles.
