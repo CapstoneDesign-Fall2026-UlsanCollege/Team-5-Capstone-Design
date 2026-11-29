@@ -41,3 +41,9 @@ A successful form message or visible signed-in screen does not by itself prove e
 Modules under `src/services/` and browser service adapters are intended to translate UI actions into authenticated data operations. They should own field mapping, request construction, response handling, and user-safe errors.
 
 Static inspection can confirm that a function or mapping exists in the repository. Only an identified runtime receipt can confirm that the deployed browser called the expected service with the expected result.
+
+## PostgreSQL and RLS boundary
+
+PostgreSQL is the intended durable store for profiles, subjects, tasks, quiz content, attempts, and related records. Row Level Security policies are intended to bind user-owned rows to the authenticated identity.
+
+Policy text in a migration is repository evidence, not production enforcement evidence. `DATA-01` remains unresolved until ordinary authenticated Account B read, update, and delete attempts are recorded and Account A's row is rechecked unchanged.
