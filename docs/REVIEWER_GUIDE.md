@@ -242,3 +242,16 @@ Before handing the package to another reviewer:
 - leave the release decision unchanged unless the acceptance criteria are genuinely met.
 
 The Week 13 dropdown route is a UI handoff check. It does not replace live task persistence or RLS verification.
+
+## Privacy and Publication Check
+
+Before committing or linking evidence, confirm that it contains no:
+
+- passwords, one-time codes, tokens, API keys, or service-role values;
+- private email addresses or recovery URLs;
+- account identifiers that are unnecessary for the result;
+- browser history, unrelated tabs, or personal notifications;
+- fabricated, relabeled, or out-of-date screenshots; or
+- unsupported claims of deployment, cloud persistence, security denial, or independent testing.
+
+Use exact GitHub logins only where attribution is required. Keep disposable account credentials private.
