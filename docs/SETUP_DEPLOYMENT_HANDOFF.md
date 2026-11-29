@@ -29,3 +29,13 @@ Following setup steps does not itself prove deployment identity, live migration 
 - Separate disposable accounts only when running credentialed isolation checks.
 
 Do not place passwords, access tokens, service-role keys, recovery links, or private account identifiers in documentation or screenshots.
+
+## Environment variables
+
+Record variable **names** and purpose without recording values:
+
+- `VITE_SUPABASE_URL`: public project endpoint used by the browser client.
+- `VITE_SUPABASE_ANON_KEY`: public anonymous client key, still handled through environment configuration.
+- Provider or function variables required by deployed server-side features must stay in the hosting or function secret store.
+
+A populated environment does not prove that the intended project, migrations, or policies are active.
