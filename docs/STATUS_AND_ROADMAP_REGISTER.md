@@ -111,3 +111,9 @@ flowchart TD
 ```
 
 The map shows evidence dependencies only. It does not report that any open gate has passed.
+
+## Gate Evidence Requirements
+
+Each gate receipt must include its ID, criterion, run date, source revision, deployed revision when applicable, environment, operator, reviewer, expected result, actual result, proof link, result label, limitation, owner, and next action.
+
+Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan or checklist is not a test result.
