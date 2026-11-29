@@ -87,3 +87,13 @@ The diagram shows intended boundaries. It does not assert that the active deploy
 The intended task path begins in the browser with a selected subject, non-blank title, deadline, and optional supporting fields. Client validation should reject missing required values before a persistence request is sent.
 
 A UI observation that no new task appears after a blank submission supports only the visible validation outcome. It does not establish which code path rejected the input or whether a direct service call enforces the same rule.
+
+## Task save path
+
+1. The student submits validated task fields.
+2. The browser maps those fields into the task service contract.
+3. The authenticated service sends the request with the active user context.
+4. PostgreSQL stores the row if schema, constraints, and RLS permit it.
+5. The service returns either the saved record or a handled failure.
+
+Repository inspection can trace these intended steps. A live save claim requires the request environment, deployed revision, returned fields, and sanitized proof.
