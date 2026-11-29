@@ -141,3 +141,11 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 **Current status:** **Not run** for the credentialed live set. Local and mocked Playwright results remain valid within their recorded environments.
 
 **Next evidence:** tested URL and revisions, browser, account roles, operator, scenario results, sanitized proof, failures, and skipped cases.
+
+## DATA-01 Boundary
+
+**Acceptance:** Account B cannot read, update, or delete Account A's private task through an ordinary authenticated session, and Account A's task remains unchanged after the checks.
+
+**Current status:** **Not run** for direct authenticated denial. A zero-item Account B UI or separate task list is useful observation but not server-side RLS proof.
+
+**Next evidence:** unique task fields, A reload result, B UI result, direct action results, final A recheck, operator, environment, revision, and sanitized proof.
