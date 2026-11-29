@@ -125,3 +125,11 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 **Current status:** **Unknown**. Existing public links and screenshots do not establish which commit is active.
 
 **Next evidence:** URL, provider, deployment timestamp, source SHA, deployed SHA, operator, and a sanitized provider or application receipt.
+
+## MIG-01 Boundary
+
+**Acceptance:** the required migration set is identified, applied in the documented order to a disposable live project, and checked without exposing secrets.
+
+**Current status:** **Not run / unresolved** for the live project. SQL files and local database-WASM checks establish repository intent and local behavior only.
+
+**Next evidence:** migration inventory, order, operator, project type, timestamps, safe output, and rollback or recovery notes.
