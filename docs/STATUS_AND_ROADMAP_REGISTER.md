@@ -133,3 +133,11 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 **Current status:** **Not run / unresolved** for the live project. SQL files and local database-WASM checks establish repository intent and local behavior only.
 
 **Next evidence:** migration inventory, order, operator, project type, timestamps, safe output, and rollback or recovery notes.
+
+## E2E-01 Boundary
+
+**Acceptance:** the selected deployed build is exercised with private disposable accounts across the required authenticated browser routes, with expected and actual results recorded.
+
+**Current status:** **Not run** for the credentialed live set. Local and mocked Playwright results remain valid within their recorded environments.
+
+**Next evidence:** tested URL and revisions, browser, account roles, operator, scenario results, sanitized proof, failures, and skipped cases.
