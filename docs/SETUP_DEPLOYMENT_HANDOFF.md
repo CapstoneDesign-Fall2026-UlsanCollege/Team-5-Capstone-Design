@@ -173,3 +173,9 @@ When setup fails, record the first failing step, exact non-sensitive message, en
 6. hosting build logs with private data removed.
 
 Do not convert a workaround into a pass without rerunning the original criterion.
+
+## Recovery and rollback
+
+For documentation-only failures, restore the last reviewed instructions and record the correction. For deployment or migration failures, use the owning platform's approved rollback path and preserve the failed receipt.
+
+Never delete failed evidence or claim that a rollback proved the original change. Record the restored revision, remaining data impact, operator, date, and next validation step.
