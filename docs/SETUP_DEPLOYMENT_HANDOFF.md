@@ -1,0 +1,21 @@
+# Setup and Deployment Handoff
+
+**Review date:** 2026-11-30  
+**Repository baseline:** `73748d9942a1780049c6927f49a1600f1fb74bc8`  
+**Release decision:** **NO-GO - Pending Live Security and Release Verification**
+
+## Purpose
+
+This guide gives a maintainer distinct routes for local setup, Local Preview, Supabase-backed work, GitHub Pages, and Vercel. It records what each route can demonstrate and what remains unverified.
+
+## Read first
+
+1. [Current architecture and data flow](CURRENT_ARCHITECTURE_AND_DATA_FLOW.md)
+2. [Project status and roadmap register](STATUS_AND_ROADMAP_REGISTER.md)
+3. [Existing setup instructions](week5/SETUP_INSTRUCTIONS.md#current-application-setup-2026-11-14)
+4. [Week 13 handoff package](week_13/README.md)
+5. [Historical Week 12 release package](week_12/README.md)
+
+## Evidence boundary
+
+Following setup steps does not itself prove deployment identity, live migration state, credentialed E2E, or RLS isolation. A completed reproduction receipt must identify the environment, revision, operator, date, expected result, actual result, and sanitized proof.
