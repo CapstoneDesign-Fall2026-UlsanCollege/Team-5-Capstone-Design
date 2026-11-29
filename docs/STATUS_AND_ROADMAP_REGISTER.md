@@ -165,3 +165,16 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 **Current status:** **Pending**. Contribution rows, merged PRs, and silence do not count as approval.
 
 **Next evidence:** dated decisions linked to the reviewed candidate revision and unresolved-gate summary.
+
+## Gate Ownership Matrix
+
+| Gate | Primary role | Support role | Acceptance owner |
+|---|---|---|---|
+| DEPLOY-01 | Deployment maintainer | Documentation lead | Team reviewer |
+| MIG-01 | Database owner | Setup reviewer | Database reviewer |
+| E2E-01 | QA operator | Account holder | Independent reviewer |
+| DATA-01 | Database and QA owners | Evidence recorder | Security reviewer |
+| HANDOFF-01 | Designated non-author | Documentation coordinator | Handoff reviewer |
+| APPROVAL-01 | All five members | Evidence lead | Team collectively |
+
+Exact personal assignments remain pending until the responsible member confirms them in the owning record.
