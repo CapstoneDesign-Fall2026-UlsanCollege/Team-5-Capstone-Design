@@ -117,3 +117,11 @@ The map shows evidence dependencies only. It does not report that any open gate 
 Each gate receipt must include its ID, criterion, run date, source revision, deployed revision when applicable, environment, operator, reviewer, expected result, actual result, proof link, result label, limitation, owner, and next action.
 
 Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan or checklist is not a test result.
+
+## DEPLOY-01 Boundary
+
+**Acceptance:** the selected public site is mapped to a specific source revision using a stable deployment record or equivalent provider evidence.
+
+**Current status:** **Unknown**. Existing public links and screenshots do not establish which commit is active.
+
+**Next evidence:** URL, provider, deployment timestamp, source SHA, deployed SHA, operator, and a sanitized provider or application receipt.
