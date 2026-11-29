@@ -103,3 +103,16 @@ Repository inspection can trace these intended steps. A live save claim requires
 After a save or page entry, the service should query rows visible to the authenticated user, map database fields to the UI model, and render the task title, subject, deadline, completion state, and other supported fields.
 
 Task count alone is insufficient evidence. A receipt must compare the named task's expected fields with the actual rendered fields and state whether the source was live Supabase or Local Preview.
+
+## Task reload path
+
+A reload check should close the gap between transient UI state and a subsequent read:
+
+1. record the uniquely named task and its fields;
+2. reload the identified browser route;
+3. wait for session and data initialization;
+4. locate the same task;
+5. compare every recorded field; and
+6. identify the backing mode.
+
+Survival in Local Preview proves browser-local continuity only. Cloud persistence requires a confirmed Supabase-backed environment and source revision.
