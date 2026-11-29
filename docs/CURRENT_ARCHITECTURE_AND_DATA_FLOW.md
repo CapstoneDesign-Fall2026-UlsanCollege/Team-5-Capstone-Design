@@ -125,3 +125,9 @@ Survival in Local Preview proves browser-local continuity only. Cloud persistenc
 | Save and read | Service and schema paths exist | Browser observations do not identify the backing store conclusively | Live request/response receipt |
 | Reload persistence | Written steps and prior observations exist | Deployed revision and mode remain uncertain | Repeat on identified live build |
 | Account isolation | RLS intent exists in migrations | UI separation is not direct denial evidence | `DATA-01` read/update/delete checks |
+
+## Quiz content path
+
+Quiz content may come from curated repository data or an AI-assisted generation route. The browser should receive only the fields needed to present a question and accepted choices.
+
+The source of each demonstrated quiz must be identified. A rendered quiz does not prove that a live Edge Function ran, that content was newly generated, or that correct answers were protected from the client.
