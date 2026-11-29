@@ -182,3 +182,18 @@ A filename is an index entry, not a substitute for expected and actual results.
 | Team release approval | **Pending** | All five members | Review evidence and record explicit decisions. |
 
 Ownership identifies the next responsible role; it does not imply the check was completed.
+
+## Reproduction Checklist
+
+A non-author reviewer should be able to reproduce a selected route without verbal coaching:
+
+1. Open the owning procedure and named environment.
+2. Confirm prerequisites without exposing credentials.
+3. Follow the written steps in order.
+4. Record any help received.
+5. Compare each expected result with the observation.
+6. Save sanitized proof in the documented evidence location.
+7. Record Pass, Fail, Blocked, or Not run.
+8. Link any observed defect to an existing issue or create one only when distinct and reproduced.
+
+A coached demonstration is useful context but is not independent reproduction.
