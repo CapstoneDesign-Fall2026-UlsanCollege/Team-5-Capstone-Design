@@ -34,3 +34,9 @@ Current merged packages include the Week 13 feature set and the reviewer-entry d
 A deployment claim requires the tested URL, provider, date, operator, source revision, and deployed revision. Until that mapping is recorded, the deployed SHA remains **Unknown**.
 
 GitHub Pages reachability, a personal-fork Vercel preview, and an organization deployment are distinct routes. A visible interface confirms reachability only; it does not prove cloud saves, migration state, email delivery, or account isolation.
+
+## Verification State
+
+Verification results belong to the environment and revision recorded in each receipt. Current records include static inspection, unit tests, local database-WASM checks, mocked browser checks, UI observations, and historical peer trials.
+
+Live migration application, credentialed live E2E, direct authenticated RLS read/update/delete checks, and current independent reproduction remain unresolved unless a dated receipt explicitly says otherwise.
