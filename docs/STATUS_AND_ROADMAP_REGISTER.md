@@ -46,3 +46,14 @@ Live migration application, credentialed live E2E, direct authenticated RLS read
 Older weekly records remain available as dated project history. Their result labels describe the build, environment, and evidence available at that time. A newer merge or document does not erase an earlier failure, and an earlier pass does not automatically transfer to a newer build.
 
 When a result is superseded, retain the original record and link the newer receipt instead of rewriting the old outcome.
+
+## Status Reading Order
+
+1. [Reviewer guide](REVIEWER_GUIDE.md).
+2. [Week 13 hub](week_13/README.md).
+3. [Week 13 shared report](week_13/weekly-report.md).
+4. [Project status](PROJECT_STATUS.md).
+5. [Documentation roadmap](DOCS_ROADMAP.md).
+6. This register for current gates, owners, and next actions.
+
+Use owning evidence records for detailed results.
