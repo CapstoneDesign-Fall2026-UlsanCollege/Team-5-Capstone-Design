@@ -64,3 +64,14 @@ Use this route to inspect what was tested and where the proof stops:
 4. [Week 13 peer test notes](Peer%20test%20note.md).
 
 Compare the recorded environment, revision, operator, expected result, actual result, proof, and limitation before accepting a claim.
+
+## Setup and Handoff Route
+
+Use this route when reproducing the project or handing it to another teammate:
+
+1. [Current setup guidance](week5/SETUP_INSTRUCTIONS.md#current-application-setup-2026-11-14).
+2. [Current task architecture boundary](week_10/backend-architecture.md#week-11-current-task-boundary).
+3. [Week 13 handoff route](week_13/HANDOFF_ROUTE.md).
+4. [Final demo roadmap](week9/FINAL_DEMO_ROADMAP.md).
+
+Environment variable names may be documented. Values, passwords, tokens, recovery links, and private account identifiers must not be committed.
