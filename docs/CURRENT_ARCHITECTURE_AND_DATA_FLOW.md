@@ -137,3 +137,9 @@ The source of each demonstrated quiz must be identified. A rendered quiz does no
 The intended attempt flow records the selected answer, progression, timing where applicable, completion state, and history or analytics update. Retake should create a clean attempt state without corrupting prior results.
 
 Unit and mocked browser checks can support state transitions. Live persistence requires an identified Supabase-backed run with the stored attempt read back after reload.
+
+## Quiz scoring boundary
+
+Client-visible scoring is suitable for prototype interaction but does not provide a trusted scoring boundary when correct answers are delivered to the browser. A stronger design keeps answer keys away from ordinary clients and evaluates responses in trusted server-side logic.
+
+Current documentation must therefore distinguish visible scoring behavior from secure scoring. No secure server-side scoring claim is made here.
