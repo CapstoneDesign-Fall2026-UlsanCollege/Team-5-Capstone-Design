@@ -160,3 +160,16 @@ Until a dated live-service receipt identifies the deployed function revision and
 | AI quiz | Browser to deployed function | Function and supporting documentation | Repository presence only for current review | Live function revision and response receipt |
 | Local Preview | Browser to localStorage | Fallback path is documented | Suitable for local interaction evidence | Cannot satisfy cloud or RLS gates |
 | Deployment | Build to public browser route | Hosting configuration exists | Public UI has been observed historically | Active deployed revision identity |
+
+## Ownership and next actions
+
+| Boundary | Primary role | Review support | Next evidence action |
+|---|---|---|---|
+| Deployment identity | Deployment owner | Documentation lead | Record URL, immutable revision, date, and environment class |
+| Live migrations | Database owner | Security reviewer | Record ordered applied migrations and safe smoke check |
+| Task save/read | Task owner | Non-author tester | Repeat named-field save and reload on identified live build |
+| RLS isolation | Database/security owner | Two-account operator | Run authenticated read, update, and delete checks, then recheck Account A |
+| Quiz persistence | Quiz owner | Non-author tester | Read the stored attempt after reload in a confirmed live session |
+| AI quiz service | AI feature owner | Reviewer | Record deployed function revision and sanitized live response |
+
+These are role assignments for evidence coordination, not inferred member acceptance. Team sign-off remains pending until recorded by each member.
