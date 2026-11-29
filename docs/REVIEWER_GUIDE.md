@@ -87,3 +87,18 @@ Weekly folders preserve the project record from prototype scope through current 
 - Week 13: current integration and handoff package.
 
 Historical failures and unresolved findings remain visible; they are not rewritten as fresh passes.
+
+## Reviewer Workflow
+
+```mermaid
+flowchart LR
+    A[Choose a current claim] --> B[Open its owning record]
+    B --> C[Check environment and revision]
+    C --> D[Compare expected and actual]
+    D --> E[Inspect sanitized proof]
+    E --> F{All criteria supported?}
+    F -->|Yes| G[Accept within stated boundary]
+    F -->|No| H[Record gap, owner, and next action]
+```
+
+The workflow requires a documented gap when proof is missing. It never turns absence of evidence into a Pass.
