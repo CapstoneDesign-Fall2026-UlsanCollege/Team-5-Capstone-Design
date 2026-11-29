@@ -80,3 +80,15 @@ Treat migration filenames as an ordered history. Before applying changes:
 5. record the applied identifiers and result without exposing connection details.
 
 The current release gates specifically require live-state evidence for migrations `009`, `010`, and `012`.
+
+## Safe post-migration check
+
+After an approved migration run, use non-sensitive metadata and disposable records to confirm:
+
+- expected tables and columns are present;
+- required policies are enabled;
+- an authenticated owner can complete the intended operation;
+- an unrelated authenticated account receives the expected denial; and
+- cleanup leaves no shared test data behind.
+
+Repository SQL or dashboard screenshots alone do not satisfy the direct authenticated behavior check.
