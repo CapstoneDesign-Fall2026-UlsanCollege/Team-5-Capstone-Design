@@ -228,3 +228,17 @@ A useful next action is concrete enough for another teammate to execute. Each un
 - **Dependency:** any account, permission, deployment, or migration prerequisite.
 
 Avoid vague actions such as “test everything” or “finish documentation.”
+
+## Reviewer Handoff Notes
+
+Before handing the package to another reviewer:
+
+- identify the current hub and report;
+- name the candidate source and deployed revisions;
+- list unresolved gates without hiding failed results;
+- provide one written reproduction route;
+- identify the evidence owner and independent reviewer;
+- state whether any assistance was provided; and
+- leave the release decision unchanged unless the acceptance criteria are genuinely met.
+
+The Week 13 dropdown route is a UI handoff check. It does not replace live task persistence or RLS verification.
