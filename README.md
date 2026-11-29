@@ -4,9 +4,9 @@
 
 Smart Study Companion helps university students organize subjects, study tasks, deadlines, quizzes, and progress in one browser-based workspace. Team 5 is building a vanilla JavaScript frontend with Supabase Auth and PostgreSQL services. The repository also retains a separate Local Preview path for development; a working screen alone does not establish that data reached Supabase.
 
-[![Open app](https://img.shields.io/badge/Open_app-0F766E?style=for-the-badge)](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) [![Week 12 Matrix](https://img.shields.io/badge/Week_12_Matrix-C2410C?style=for-the-badge)](docs/week_12/MVP_VERIFICATION_MATRIX.md) [![Documentation hub](https://img.shields.io/badge/Documentation_hub-8B6F10?style=for-the-badge)](docs/README.md)
+[![Open app](https://img.shields.io/badge/Open_app-0F766E?style=for-the-badge)](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) [![Week 13 Handoff](https://img.shields.io/badge/Week_13_Handoff-C2410C?style=for-the-badge)](docs/week_13/README.md) [![Documentation hub](https://img.shields.io/badge/Documentation_hub-8B6F10?style=for-the-badge)](docs/README.md)
 
-[Open the public app](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) · [Sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) · [Week 12 Hub](docs/week_12/README.md) · [Week 12 Report](docs/week_12/weekly-report.md) · [Week 12 Matrix](docs/week_12/MVP_VERIFICATION_MATRIX.md) · [Documentation hub](docs/README.md)
+[Open the public app](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) · [Sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) · [Week 13 Handoff](docs/week_13/README.md) · [Week 13 Report](docs/week_13/weekly-report.md) · [Reviewer Guide](docs/REVIEWER_GUIDE.md) · [Documentation hub](docs/README.md)
 
 ## On This Page
 
