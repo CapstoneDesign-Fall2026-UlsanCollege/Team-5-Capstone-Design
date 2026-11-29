@@ -131,3 +131,9 @@ Survival in Local Preview proves browser-local continuity only. Cloud persistenc
 Quiz content may come from curated repository data or an AI-assisted generation route. The browser should receive only the fields needed to present a question and accepted choices.
 
 The source of each demonstrated quiz must be identified. A rendered quiz does not prove that a live Edge Function ran, that content was newly generated, or that correct answers were protected from the client.
+
+## Quiz attempt path
+
+The intended attempt flow records the selected answer, progression, timing where applicable, completion state, and history or analytics update. Retake should create a clean attempt state without corrupting prior results.
+
+Unit and mocked browser checks can support state transitions. Live persistence requires an identified Supabase-backed run with the stored attempt read back after reload.
