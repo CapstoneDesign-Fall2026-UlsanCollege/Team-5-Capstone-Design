@@ -19,3 +19,13 @@ Use the linked source documents for full results. Missing or unverified checks r
 5. [Contribution ledger](CONTRIBUTION_LEDGER.md) for ownership and evidence links.
 
 Read these in order. Historical weekly records remain available, but they do not override a newer dated result.
+
+## Current Release Boundary
+
+- PRs #89-#91 are merged into `main`; this establishes repository integration only.
+- Local unit, database-WASM, and mocked browser results remain dated local evidence.
+- The deployed revision is **Unknown** until the selected site is mapped to a source SHA.
+- Live migrations, credentialed browser E2E, and authenticated two-account RLS remain unresolved.
+- Team approval is not inferred from merged code or documentation updates.
+
+The current decision remains **NO-GO - Pending Live Security and Release Verification**.
