@@ -18,7 +18,18 @@
 
 ## Link Check
 
-The added navigation uses repository-relative links to existing Week 13, Week 12, Week 11, setup, roadmap, peer-test, status, and contribution records. The PR link will be added after the pull request is opened.
+The added navigation uses repository-relative links to existing Week 13, Week 12, Week 11, setup, roadmap, peer-test, status, and contribution records.
+
+## Pull Request Receipt
+
+- **Pull request:** [#102 - docs: create a reviewer-first documentation entry](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/102)
+- **Branch:** `docs/reviewer-entry-01`
+- **Target:** `main`
+- **Content commits:** 25
+- **Files changed:** Documentation only
+- **Merge status:** Open and unmerged for review
+
+Every commit must be inspected on its GitHub commit page. A green **Verified** badge is recorded only when visibly displayed.
 
 ## Evidence Boundary
 
