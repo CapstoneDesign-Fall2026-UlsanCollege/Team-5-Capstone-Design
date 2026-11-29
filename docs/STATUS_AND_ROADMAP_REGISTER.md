@@ -57,3 +57,19 @@ When a result is superseded, retain the original record and link the newer recei
 6. This register for current gates, owners, and next actions.
 
 Use owning evidence records for detailed results.
+
+## Status Flow
+
+```mermaid
+flowchart LR
+    A[Work proposed] --> B[Implemented on branch]
+    B --> C[Merged to main]
+    C --> D{Deployed revision known?}
+    D -->|No| E[Deployment pending]
+    D -->|Yes| F[Run environment-specific checks]
+    F --> G{Acceptance criteria met?}
+    G -->|Yes| H[Candidate for approval]
+    G -->|No| I[Gap, owner, next action]
+```
+
+The flow prevents **Merged** from being used as a synonym for **Deployed** or **Pass**.
