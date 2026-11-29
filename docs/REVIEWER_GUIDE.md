@@ -75,3 +75,15 @@ Use this route when reproducing the project or handing it to another teammate:
 4. [Final demo roadmap](week9/FINAL_DEMO_ROADMAP.md).
 
 Environment variable names may be documented. Values, passwords, tokens, recovery links, and private account identifiers must not be committed.
+
+## Historical Route
+
+Weekly folders preserve the project record from prototype scope through current handoff work. Treat their dates and status words as historical unless a newer current document explicitly adopts the same result.
+
+- Weeks 1-6: scope, prototype, and midterm evidence.
+- Weeks 7-10: post-midterm planning, account work, and slice ownership.
+- Week 11: verification and proposed freeze baseline.
+- Week 12: stabilization and release-readiness evidence.
+- Week 13: current integration and handoff package.
+
+Historical failures and unresolved findings remain visible; they are not rewritten as fresh passes.
