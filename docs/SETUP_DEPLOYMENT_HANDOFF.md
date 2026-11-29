@@ -160,3 +160,16 @@ If the mapping cannot be established, record **Unknown**. Visual similarity is n
 | Blocker and next action | Assign a non-author maintainer and record the first uncoached run |
 
 This template is intentionally incomplete until a genuine clean setup is performed.
+
+## Troubleshooting route
+
+When setup fails, record the first failing step, exact non-sensitive message, environment, revision, and whether the problem reproduces after a clean restart. Check in this order:
+
+1. selected revision and dependency state;
+2. missing variable names without exposing values;
+3. active Local Preview versus Supabase-backed mode;
+4. migration compatibility;
+5. browser console and network errors with secrets removed; and
+6. hosting build logs with private data removed.
+
+Do not convert a workaround into a pass without rerunning the original criterion.
