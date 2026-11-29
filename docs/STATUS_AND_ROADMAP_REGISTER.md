@@ -73,3 +73,14 @@ flowchart LR
 ```
 
 The flow prevents **Merged** from being used as a synonym for **Deployed** or **Pass**.
+
+## Roadmap Horizons
+
+| Horizon | Purpose | Rule |
+|---|---|---|
+| Now | Resolve evidence needed for the current release decision | No new scope should hide an unresolved release gate |
+| Next | Improve reproducibility, setup, and independent verification | Start only with an owner and acceptance criterion |
+| Later | Deferred enhancements and optional extensions | Keep outside current release claims |
+| Historical | Preserve dated decisions and results | Never relabel as fresh evidence |
+
+A roadmap horizon is prioritization, not a completion claim.
