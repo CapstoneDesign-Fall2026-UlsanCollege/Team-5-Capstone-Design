@@ -92,3 +92,18 @@ After an approved migration run, use non-sensitive metadata and disposable recor
 - cleanup leaves no shared test data behind.
 
 Repository SQL or dashboard screenshots alone do not satisfy the direct authenticated behavior check.
+
+## Authentication smoke check
+
+Record these as separate criteria:
+
+1. valid sign-up request;
+2. invalid input rejection;
+3. email verification state when applicable;
+4. valid sign-in;
+5. invalid sign-in handling;
+6. session restoration after reload;
+7. logout; and
+8. recovery request, delivery, completed reset, and old-password rejection.
+
+Acknowledgement of a recovery request is not proof of delivery or reset completion.
