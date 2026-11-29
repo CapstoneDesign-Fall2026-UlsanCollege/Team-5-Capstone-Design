@@ -81,3 +81,9 @@ flowchart LR
 ```
 
 The diagram shows intended boundaries. It does not assert that the active deployment uses the latest revision or that the live project has every migration and policy applied.
+
+## Task input validation
+
+The intended task path begins in the browser with a selected subject, non-blank title, deadline, and optional supporting fields. Client validation should reject missing required values before a persistence request is sent.
+
+A UI observation that no new task appears after a blank submission supports only the visible validation outcome. It does not establish which code path rejected the input or whether a direct service call enforces the same rule.
