@@ -40,3 +40,9 @@ GitHub Pages reachability, a personal-fork Vercel preview, and an organization d
 Verification results belong to the environment and revision recorded in each receipt. Current records include static inspection, unit tests, local database-WASM checks, mocked browser checks, UI observations, and historical peer trials.
 
 Live migration application, credentialed live E2E, direct authenticated RLS read/update/delete checks, and current independent reproduction remain unresolved unless a dated receipt explicitly says otherwise.
+
+## Historical State
+
+Older weekly records remain available as dated project history. Their result labels describe the build, environment, and evidence available at that time. A newer merge or document does not erase an earlier failure, and an earlier pass does not automatically transfer to a newer build.
+
+When a result is superseded, retain the original record and link the newer receipt instead of rewriting the old outcome.
