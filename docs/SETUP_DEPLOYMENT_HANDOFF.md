@@ -131,3 +131,14 @@ A loaded Pages screen proves that static assets were delivered. It does not prov
 Use the repository's Vercel configuration with the intended team project, environment class, and source revision. Record the project context without private identifiers, the deployment URL, immutable build reference when available, and result.
 
 A personal-fork preview and an organization deployment are different evidence contexts. Neither should be presented as the other.
+
+## Deployment revision identity
+
+Before a public URL is used as release evidence, connect it to one immutable source identifier:
+
+- hosting provider commit metadata;
+- a build artifact manifest;
+- an exposed non-sensitive build label; or
+- a workflow run that records the commit SHA.
+
+If the mapping cannot be established, record **Unknown**. Visual similarity is not revision evidence.
