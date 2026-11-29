@@ -142,3 +142,21 @@ Before a public URL is used as release evidence, connect it to one immutable sou
 - a workflow run that records the commit SHA.
 
 If the mapping cannot be established, record **Unknown**. Visual similarity is not revision evidence.
+
+## Clean setup reproduction receipt
+
+| Field | Result |
+|---|---|
+| Date and operator | **Pending** |
+| Source revision | **Pending** |
+| Environment and browser | **Pending** |
+| Setup route | **Pending** |
+| Dependency installation | **Not run** |
+| App startup | **Not run** |
+| Auth smoke check | **Not run** |
+| Task smoke check | **Not run** |
+| Quiz smoke check | **Not run** |
+| Evidence links | **Pending** |
+| Blocker and next action | Assign a non-author maintainer and record the first uncoached run |
+
+This template is intentionally incomplete until a genuine clean setup is performed.
