@@ -10,3 +10,15 @@
 This register separates repository state, deployment state, verification state, ownership, and next actions. It does not replace the owning weekly reports or evidence receipts.
 
 Use **Merged**, **Deployed**, **Pass**, **Fail**, **Blocked**, **Not run**, **Pending**, and **Historical** only within their stated boundaries.
+
+## Current Repository State
+
+| Area | Recorded state | Evidence boundary |
+|---|---|---|
+| Week 13 feature work | **Merged** through PRs #89-#91 | Repository integration only |
+| Reviewer entry package | **Merged** through PR #102 | Documentation navigation only |
+| Local automated checks | **Historical Pass records** | Named local and mocked environments |
+| Selected deployed revision | **Unknown** | No confirmed source-to-site mapping |
+| Live Supabase migration set | **Not run / unresolved** | Repository SQL is not application proof |
+| Authenticated two-account RLS | **Not run** | UI separation is not server-side denial |
+| Team release approval | **Pending** | Merges do not imply approval |
