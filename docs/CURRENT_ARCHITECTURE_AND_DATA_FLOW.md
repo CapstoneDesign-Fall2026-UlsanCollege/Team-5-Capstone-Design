@@ -149,3 +149,14 @@ Current documentation must therefore distinguish visible scoring behavior from s
 AI quiz generation depends on the configured request route, deployed function availability, provider configuration, response validation, and safe fallback behavior. Repository files and schema establish design intent only.
 
 Until a dated live-service receipt identifies the deployed function revision and sanitized response, AI-generated content remains an unresolved live-service claim. Static or mocked results must stay labeled with their actual environment.
+
+## Intended and verified matrix
+
+| Area | Intended route | Repository evidence | Verified now | Explicit gap |
+|---|---|---|---|---|
+| Authentication | Browser to Supabase Auth | Auth UI, config, and service paths | Local and historical checks only | Current credentialed deployed-build receipt |
+| Tasks | UI to service to PostgreSQL | UI, service, schema, and migrations | Unit/static plus limited browser observations | Live save/read/reload and direct isolation |
+| Quiz | Content to attempt to history | Quiz UI, services, data, tests | Unit/mocked evidence exists | Live persistence and trusted scoring boundary |
+| AI quiz | Browser to deployed function | Function and supporting documentation | Repository presence only for current review | Live function revision and response receipt |
+| Local Preview | Browser to localStorage | Fallback path is documented | Suitable for local interaction evidence | Cannot satisfy cloud or RLS gates |
+| Deployment | Build to public browser route | Hosting configuration exists | Public UI has been observed historically | Active deployed revision identity |
