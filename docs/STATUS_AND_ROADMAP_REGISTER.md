@@ -28,3 +28,9 @@ Use **Merged**, **Deployed**, **Pass**, **Fail**, **Blocked**, **Not run**, **Pe
 Merged work is present on `main` and reviewable in repository history. It may include source, tests, documentation, and migrations. A merge establishes integration into the default branch; it does not establish that the same revision is deployed, configured, or verified against live services.
 
 Current merged packages include the Week 13 feature set and the reviewer-entry documentation package. Consult their PRs and owning reports for exact scope.
+
+## Deployment State
+
+A deployment claim requires the tested URL, provider, date, operator, source revision, and deployed revision. Until that mapping is recorded, the deployed SHA remains **Unknown**.
+
+GitHub Pages reachability, a personal-fork Vercel preview, and an organization deployment are distinct routes. A visible interface confirms reachability only; it does not prove cloud saves, migration state, email delivery, or account isolation.
