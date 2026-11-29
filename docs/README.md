@@ -4,11 +4,11 @@
 
 Prepared through 2026-11-28. Week 13 feature work is merged through PRs #89-#91, while the release decision remains **`NO-GO - Pending Live Security and Release Verification`**. Merged code does not establish deployed revision identity, live migrations, `DATA-01`, credentialed E2E, or team sign-off.
 
-**Read first:** [Week 13 hub](week_13/README.md) -> [Week 13 shared report](week_13/weekly-report.md) -> [Handoff route](week_13/HANDOFF_ROUTE.md) -> [Peer test notes](Peer%20test%20note.md) -> [Ownership ledger](CONTRIBUTION_LEDGER.md).
+**Read first:** [Reviewer guide](REVIEWER_GUIDE.md) -> [Week 13 hub](week_13/README.md) -> [Week 13 shared report](week_13/weekly-report.md) -> [Handoff route](week_13/HANDOFF_ROUTE.md) -> [Peer test notes](Peer%20test%20note.md) -> [Ownership ledger](CONTRIBUTION_LEDGER.md).
 
 ### Project Review
 
-[Week 13 hub](week_13/README.md), [Week 13 shared report](week_13/weekly-report.md), [Feature and schedule report](time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md), and the historical [Week 12 release hub](week_12/README.md).
+[Reviewer guide](REVIEWER_GUIDE.md), [Week 13 hub](week_13/README.md), [Week 13 shared report](week_13/weekly-report.md), [Feature and schedule report](time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md), and the historical [Week 12 release hub](week_12/README.md).
 
 ### Testing and Evidence
 
