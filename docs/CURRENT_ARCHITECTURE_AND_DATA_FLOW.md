@@ -35,3 +35,9 @@ The repository exposes multiple browser surfaces with different purposes:
 Supabase Auth is the intended identity boundary for signup, sign-in, session restoration, logout, and recovery. The browser may hold an authenticated session and pass its access context to data services.
 
 A successful form message or visible signed-in screen does not by itself prove email delivery, recovery completion, session restoration after a new browser launch, or authorization for database rows. Credentialed receipts must record those criteria separately.
+
+## Service layer boundary
+
+Modules under `src/services/` and browser service adapters are intended to translate UI actions into authenticated data operations. They should own field mapping, request construction, response handling, and user-safe errors.
+
+Static inspection can confirm that a function or mapping exists in the repository. Only an identified runtime receipt can confirm that the deployed browser called the expected service with the expected result.
