@@ -22,4 +22,11 @@ No credentials, private emails, tokens, recovery links, fabricated screenshots, 
 
 ## Pull Request
 
-The PR link and final commit count will be recorded after the pull request is opened.
+- **Pull request:** [#103 - docs: reconcile project status and roadmap gates](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/103)
+- **Branch:** `docs/project-status-roadmap-02`
+- **Target:** `main`
+- **Content commits:** 25
+- **Scope:** Documentation only
+- **Status:** Open and unmerged for review
+
+Every content commit was checked on its GitHub commit page; only a visible green **Verified** badge is counted.
