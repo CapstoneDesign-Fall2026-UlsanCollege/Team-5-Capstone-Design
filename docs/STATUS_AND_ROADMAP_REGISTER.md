@@ -178,3 +178,17 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 | APPROVAL-01 | All five members | Evidence lead | Team collectively |
 
 Exact personal assignments remain pending until the responsible member confirms them in the owning record.
+
+## Next-Action Quality Check
+
+Every open roadmap item must include:
+
+- one named owner or role;
+- one observable action;
+- the target environment;
+- the acceptance criterion;
+- the required proof;
+- any dependency; and
+- a date or scheduling state when known.
+
+Do not close a gate because a document exists. Close it only when its acceptance evidence is linked and reviewed.
