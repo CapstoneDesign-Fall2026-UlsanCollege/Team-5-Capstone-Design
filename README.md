@@ -57,6 +57,8 @@ The task and quiz flows have recorded browser and unit-test evidence in the [mat
 
 ## Architecture
 
+For the current reviewer-oriented trace, see the [Architecture and Data Flow Register](docs/CURRENT_ARCHITECTURE_AND_DATA_FLOW.md). It separates intended routes, repository evidence, verified behavior, and unresolved live-service gates.
+
 ```mermaid
 flowchart LR
     H[GitHub Pages public UI] --> B[Browser: HTML, CSS, JavaScript]
