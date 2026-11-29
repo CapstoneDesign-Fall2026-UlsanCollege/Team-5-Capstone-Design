@@ -113,3 +113,9 @@ Acknowledgement of a recovery request is not proof of delivery or reset completi
 Create a uniquely named task with a subject and deadline. Record its fields before and after reload. Then use a second disposable account to check ordinary UI separation and, separately, authenticated read, update, and delete denial. Return to Account A and confirm the task is unchanged.
 
 UI separation alone does not satisfy `DATA-01`; direct denial results and the final owner recheck are required.
+
+## Quiz smoke check
+
+Record the quiz source, expected question count, attempt state, selected answers, completion result, retake behavior, and history or analytics update. Reload and identify whether the result was read from live storage or Local Preview.
+
+A visible quiz does not establish live AI generation or secure scoring. Live Edge Function use and trusted scoring remain separate gates.
