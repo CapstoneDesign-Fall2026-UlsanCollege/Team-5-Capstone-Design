@@ -119,3 +119,9 @@ UI separation alone does not satisfy `DATA-01`; direct denial results and the fi
 Record the quiz source, expected question count, attempt state, selected answers, completion result, retake behavior, and history or analytics update. Reload and identify whether the result was read from live storage or Local Preview.
 
 A visible quiz does not establish live AI generation or secure scoring. Live Edge Function use and trusted scoring remain separate gates.
+
+## GitHub Pages route
+
+Use the repository's configured Pages workflow and public URL as a browser-delivery route. Record the workflow run, source branch or revision, artifact result, and final URL.
+
+A loaded Pages screen proves that static assets were delivered. It does not prove Supabase configuration, cloud save/read, credentialed E2E, or RLS isolation. Check the active mode before describing any behavior.
