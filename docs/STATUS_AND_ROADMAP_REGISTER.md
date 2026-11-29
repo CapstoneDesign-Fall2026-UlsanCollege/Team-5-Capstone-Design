@@ -157,3 +157,11 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 **Current status:** **Blocked** for the designated Week 13 retrial. The historical `jn-oli` trial remains evidence for its date and scope.
 
 **Next evidence:** the completed `princekark` receipt or an honest blocker with owner and next attempt.
+
+## APPROVAL-01 Boundary
+
+**Acceptance:** all five current team members review the candidate evidence and record an explicit approve, reject, or needs-more-evidence decision.
+
+**Current status:** **Pending**. Contribution rows, merged PRs, and silence do not count as approval.
+
+**Next evidence:** dated decisions linked to the reviewed candidate revision and unresolved-gate summary.
