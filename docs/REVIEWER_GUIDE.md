@@ -133,3 +133,16 @@ Every fresh receipt should record the following metadata near its result:
 | Proof | Stable sanitized repository link |
 
 Authorship, operation, and independent review are separate roles.
+
+## Environment Boundaries
+
+| Environment | What it can establish | What it cannot establish alone |
+|---|---|---|
+| Static inspection | Files, schema, and intended logic | Runtime behavior |
+| Unit or mocked test | Isolated logic under controlled inputs | Live service configuration |
+| Local Preview | Browser-only UI behavior | Cloud persistence or RLS |
+| Local Supabase-backed run | Behavior against the named test project | Production deployment identity |
+| Public page load | Reachability of that URL | Cloud save, email delivery, or account isolation |
+| Live two-account check | Observed behavior for the recorded accounts and revision | Broader security assurance beyond tested actions |
+
+The environment named in the receipt controls the scope of the conclusion.
