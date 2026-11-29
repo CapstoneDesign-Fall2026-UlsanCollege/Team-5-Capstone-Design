@@ -4,9 +4,9 @@
 
 Smart Study Companion helps university students organize subjects, study tasks, deadlines, quizzes, and progress in one browser-based workspace. Team 5 is building a vanilla JavaScript frontend with Supabase Auth and PostgreSQL services. The repository also retains a separate Local Preview path for development; a working screen alone does not establish that data reached Supabase.
 
-[![Open app](https://img.shields.io/badge/Open_app-0F766E?style=for-the-badge)](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) [![Week 12 Matrix](https://img.shields.io/badge/Week_12_Matrix-C2410C?style=for-the-badge)](docs/week_12/MVP_VERIFICATION_MATRIX.md) [![Documentation hub](https://img.shields.io/badge/Documentation_hub-8B6F10?style=for-the-badge)](docs/README.md)
+[![Open app](https://img.shields.io/badge/Open_app-0F766E?style=for-the-badge)](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) [![Week 13 Handoff](https://img.shields.io/badge/Week_13_Handoff-C2410C?style=for-the-badge)](docs/week_13/README.md) [![Documentation hub](https://img.shields.io/badge/Documentation_hub-8B6F10?style=for-the-badge)](docs/README.md)
 
-[Open the public app](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) · [Sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) · [Week 12 Hub](docs/week_12/README.md) · [Week 12 Report](docs/week_12/weekly-report.md) · [Week 12 Matrix](docs/week_12/MVP_VERIFICATION_MATRIX.md) · [Documentation hub](docs/README.md)
+[Open the public app](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) · [Sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) · [Week 13 Handoff](docs/week_13/README.md) · [Week 13 Report](docs/week_13/weekly-report.md) · [Reviewer Guide](docs/REVIEWER_GUIDE.md) · [Documentation hub](docs/README.md)
 
 ## On This Page
 
@@ -16,7 +16,7 @@ Smart Study Companion helps university students organize subjects, study tasks, 
 
 The first browser prototype used local storage. The current repository adds Supabase-backed authentication, data services, versioned SQL migrations, a Vite build, and automated checks. These are implementation facts, not a blanket claim that every deployed feature or security boundary has passed a live end-to-end test.
 
-For a short review path, read the [Week 12 verification hub](docs/week_12/README.md), then the [Week 12 MVP verification matrix](docs/week_12/MVP_VERIFICATION_MATRIX.md) and [Week 12 shared report](docs/week_12/weekly-report.md) (see also the [Week 11 baseline](docs/week_11/weekly-report.md)). They distinguish recorded results from checks that remain pending.
+For a short current review path, start with the [reviewer guide](docs/REVIEWER_GUIDE.md), then read the [Week 13 handoff hub](docs/week_13/README.md) and [Week 13 shared report](docs/week_13/weekly-report.md). Use the historical [Week 12 verification matrix](docs/week_12/MVP_VERIFICATION_MATRIX.md) for the release-gate baseline. These records distinguish merged work and dated local results from deployment, live-service, and independent checks that remain pending.
 
 ## Quick Links
 
@@ -25,7 +25,9 @@ For a short review path, read the [Week 12 verification hub](docs/week_12/README
 | [Dashboard and study workspace](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) | Public GitHub Pages interface |
 | [Sign up](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/signup.html) / [sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) | Student account entry points |
 | [Forgot password](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/forgot-password.html) / [reset password](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/reset-password.html) | Recovery interfaces; delivery and completion need separate verification |
-| [Week 12 Verification Hub](docs/week_12/README.md) | Evaluator 60-second quick-start and release readiness |
+| [Reviewer guide](docs/REVIEWER_GUIDE.md) | Current three-minute route through status, evidence, setup, and limitations |
+| [Week 13 Handoff Hub](docs/week_13/README.md) | Current integration, handoff, and unresolved-gate status |
+| [Week 12 Verification Hub](docs/week_12/README.md) | Historical release-readiness baseline |
 | [Documentation hub](docs/README.md) | Current guidance and historical records |
 | [Project status](docs/PROJECT_STATUS.md) / [contribution ledger](docs/CONTRIBUTION_LEDGER.md) | Open work and member evidence |
 | [Week 12 report](docs/week_12/weekly-report.md) / [Week 12 matrix](docs/week_12/MVP_VERIFICATION_MATRIX.md) / [Release audit](docs/week_12/RELEASE_VERIFICATION_REPORT.md) | Expected versus actual results and proof boundaries |
