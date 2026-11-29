@@ -107,3 +107,9 @@ Record these as separate criteria:
 8. recovery request, delivery, completed reset, and old-password rejection.
 
 Acknowledgement of a recovery request is not proof of delivery or reset completion.
+
+## Task smoke check
+
+Create a uniquely named task with a subject and deadline. Record its fields before and after reload. Then use a second disposable account to check ordinary UI separation and, separately, authenticated read, update, and delete denial. Return to Account A and confirm the task is unchanged.
+
+UI separation alone does not satisfy `DATA-01`; direct denial results and the final owner recheck are required.
