@@ -53,3 +53,9 @@ Policy text in a migration is repository evidence, not production enforcement ev
 Files under `supabase/migrations/` define ordered schema and policy changes. A migration can be merged while the target project remains on an earlier state.
 
 For live acceptance, a receipt must identify the target project without exposing secrets, list the applied migration identifiers in order, record the operator and date, and show a safe post-migration smoke check. Migrations `009`, `010`, and `012` remain live-state gates in the current status register.
+
+## Local Preview boundary
+
+Local Preview is a browser-only recovery route that can use local storage when live service configuration is unavailable. It is valuable for demonstrating layout and local interaction continuity.
+
+Local Preview cannot establish cloud persistence, multi-device sync, email delivery, Supabase session behavior, database field mapping, or RLS isolation. Every receipt must name this mode explicitly when it is active.
