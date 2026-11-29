@@ -215,3 +215,16 @@ For every reviewed claim, capture a short decision:
 | Date | Local date |
 
 The decision record supplements the source receipt; it does not rewrite its result.
+
+## Next-Action Register
+
+A useful next action is concrete enough for another teammate to execute. Each unresolved item should say:
+
+- **Owner:** exact login or named team role;
+- **Action:** one observable check or document update;
+- **Environment:** where it must occur;
+- **Acceptance:** the criterion that closes the gap;
+- **Evidence:** the receipt or proof expected; and
+- **Dependency:** any account, permission, deployment, or migration prerequisite.
+
+Avoid vague actions such as “test everything” or “finish documentation.”
