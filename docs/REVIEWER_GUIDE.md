@@ -197,3 +197,21 @@ A non-author reviewer should be able to reproduce a selected route without verba
 8. Link any observed defect to an existing issue or create one only when distinct and reproduced.
 
 A coached demonstration is useful context but is not independent reproduction.
+
+## Reviewer Decision Record
+
+For every reviewed claim, capture a short decision:
+
+| Field | Entry |
+|---|---|
+| Claim ID | Stable identifier |
+| Reviewer | Exact GitHub login |
+| Evidence inspected | Links |
+| Decision | Accept, reject, or needs more evidence |
+| Boundary | What the decision covers |
+| Gap | Missing criterion, if any |
+| Owner | Responsible person or role |
+| Next action | Reproducible follow-up |
+| Date | Local date |
+
+The decision record supplements the source receipt; it does not rewrite its result.
