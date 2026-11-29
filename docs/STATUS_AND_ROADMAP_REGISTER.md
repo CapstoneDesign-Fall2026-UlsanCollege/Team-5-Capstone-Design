@@ -97,3 +97,17 @@ A roadmap horizon is prioritization, not a completion claim.
 | APPROVAL-01 | Record five explicit team decisions | **Pending** |
 
 The release decision stays unchanged while required gates remain open.
+
+## Gate Dependency Map
+
+```mermaid
+flowchart TD
+    A[DEPLOY-01 revision identity] --> B[E2E-01 credentialed browser run]
+    C[MIG-01 live migration state] --> B
+    B --> D[DATA-01 two-account isolation]
+    E[HANDOFF-01 independent reproduction] --> F[APPROVAL-01 team decisions]
+    D --> F
+    A --> F
+```
+
+The map shows evidence dependencies only. It does not report that any open gate has passed.
