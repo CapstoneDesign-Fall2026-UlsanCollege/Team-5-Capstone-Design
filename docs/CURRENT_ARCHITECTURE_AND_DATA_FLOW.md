@@ -59,3 +59,9 @@ For live acceptance, a receipt must identify the target project without exposing
 Local Preview is a browser-only recovery route that can use local storage when live service configuration is unavailable. It is valuable for demonstrating layout and local interaction continuity.
 
 Local Preview cannot establish cloud persistence, multi-device sync, email delivery, Supabase session behavior, database field mapping, or RLS isolation. Every receipt must name this mode explicitly when it is active.
+
+## Deployment routes
+
+The repository contains public-hosting and Vercel-oriented routes. A reachable URL confirms availability of a rendered build only.
+
+A deployment receipt must connect the URL to a repository revision or immutable build identifier, record its environment configuration class without values, and distinguish deployment success from live Supabase verification. The active deployed revision is currently **Unknown** in the review package.
