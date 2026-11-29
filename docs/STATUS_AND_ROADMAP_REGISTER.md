@@ -22,3 +22,9 @@ Use **Merged**, **Deployed**, **Pass**, **Fail**, **Blocked**, **Not run**, **Pe
 | Live Supabase migration set | **Not run / unresolved** | Repository SQL is not application proof |
 | Authenticated two-account RLS | **Not run** | UI separation is not server-side denial |
 | Team release approval | **Pending** | Merges do not imply approval |
+
+## Merged Work
+
+Merged work is present on `main` and reviewable in repository history. It may include source, tests, documentation, and migrations. A merge establishes integration into the default branch; it does not establish that the same revision is deployed, configured, or verified against live services.
+
+Current merged packages include the Week 13 feature set and the reviewer-entry documentation package. Consult their PRs and owning reports for exact scope.
