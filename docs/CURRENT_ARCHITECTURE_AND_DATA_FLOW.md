@@ -29,3 +29,9 @@ The repository exposes multiple browser surfaces with different purposes:
 - `Frontend/index.html` is retained as historical prototype material and must not be used as proof of the current full-stack path.
 - Authentication pages initiate user-facing session actions, while application views render subjects, tasks, quizzes, analytics, and supporting tools.
 - A rendered page proves only that browser assets loaded. It does not identify the deployed commit or confirm live service access.
+
+## Supabase Auth boundary
+
+Supabase Auth is the intended identity boundary for signup, sign-in, session restoration, logout, and recovery. The browser may hold an authenticated session and pass its access context to data services.
+
+A successful form message or visible signed-in screen does not by itself prove email delivery, recovery completion, session restoration after a new browser launch, or authorization for database rows. Credentialed receipts must record those criteria separately.
