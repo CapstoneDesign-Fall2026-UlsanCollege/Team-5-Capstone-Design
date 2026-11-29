@@ -68,3 +68,15 @@ This route can support layout, navigation, browser-local validation, and localSt
 6. Capture expected and actual results without credentials.
 
 A signed-in UI is evidence of the observed session only; it is not proof that all database operations or policies are correct.
+
+## Migration order
+
+Treat migration filenames as an ordered history. Before applying changes:
+
+1. inventory the target project's recorded migration state;
+2. compare it with `supabase/migrations/` at the selected revision;
+3. review pending SQL for dependencies and destructive operations;
+4. apply only through the approved project workflow; and
+5. record the applied identifiers and result without exposing connection details.
+
+The current release gates specifically require live-state evidence for migrations `009`, `010`, and `012`.
