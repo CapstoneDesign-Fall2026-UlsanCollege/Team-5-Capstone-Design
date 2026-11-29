@@ -19,3 +19,13 @@ This guide gives a maintainer distinct routes for local setup, Local Preview, Su
 ## Evidence boundary
 
 Following setup steps does not itself prove deployment identity, live migration state, credentialed E2E, or RLS isolation. A completed reproduction receipt must identify the environment, revision, operator, date, expected result, actual result, and sanitized proof.
+
+## Prerequisites
+
+- Git and a current Node.js runtime suitable for the repository lockfile and build tooling.
+- A browser for local review and evidence capture.
+- Repository access appropriate to the intended role.
+- A Supabase project only for the live-service route.
+- Separate disposable accounts only when running credentialed isolation checks.
+
+Do not place passwords, access tokens, service-role keys, recovery links, or private account identifiers in documentation or screenshots.
