@@ -84,3 +84,16 @@ The flow prevents **Merged** from being used as a synonym for **Deployed** or **
 | Historical | Preserve dated decisions and results | Never relabel as fresh evidence |
 
 A roadmap horizon is prioritization, not a completion claim.
+
+## Current Gate Summary
+
+| Gate ID | Gate | Status |
+|---|---|---|
+| DEPLOY-01 | Identify the active deployed revision | **Unknown** |
+| DATA-01 | Verify authenticated two-account data isolation | **Not run** |
+| MIG-01 | Confirm the live ordered migration state | **Not run / unresolved** |
+| E2E-01 | Run credentialed browser scenarios | **Not run** |
+| HANDOFF-01 | Complete a current uncoached reproduction | **Blocked** |
+| APPROVAL-01 | Record five explicit team decisions | **Pending** |
+
+The release decision stays unchanged while required gates remain open.
