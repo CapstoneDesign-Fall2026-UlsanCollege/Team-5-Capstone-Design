@@ -149,3 +149,11 @@ Unknown fields remain **Unknown**. Missing execution remains **Not run**. A plan
 **Current status:** **Not run** for direct authenticated denial. A zero-item Account B UI or separate task list is useful observation but not server-side RLS proof.
 
 **Next evidence:** unique task fields, A reload result, B UI result, direct action results, final A recheck, operator, environment, revision, and sanitized proof.
+
+## HANDOFF-01 Boundary
+
+**Acceptance:** a designated non-author follows the written route without verbal coaching and records environment, revision, help received, expected result, actual result, friction, proof, and result label.
+
+**Current status:** **Blocked** for the designated Week 13 retrial. The historical `jn-oli` trial remains evidence for its date and scope.
+
+**Next evidence:** the completed `princekark` receipt or an honest blocker with owner and next attempt.
