@@ -65,3 +65,19 @@ Local Preview cannot establish cloud persistence, multi-device sync, email deliv
 The repository contains public-hosting and Vercel-oriented routes. A reachable URL confirms availability of a rendered build only.
 
 A deployment receipt must connect the URL to a repository revision or immutable build identifier, record its environment configuration class without values, and distinguish deployment success from live Supabase verification. The active deployed revision is currently **Unknown** in the review package.
+
+## Architecture context
+
+```mermaid
+flowchart LR
+  U[Student browser] --> R{Configured route}
+  R -->|Local Preview| L[Browser localStorage]
+  R -->|Supabase-backed| A[Supabase Auth]
+  A --> S[Application services]
+  S --> D[(PostgreSQL)]
+  D --> P[RLS policies]
+  M[Ordered migrations] --> D
+  B[Deployment build] --> U
+```
+
+The diagram shows intended boundaries. It does not assert that the active deployment uses the latest revision or that the live project has every migration and policy applied.
