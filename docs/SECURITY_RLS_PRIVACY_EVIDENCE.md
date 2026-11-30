@@ -150,3 +150,8 @@ If sensitive material is exposed, stop the run, remove the public artifact, revo
 | Migrations | Database owner to confirm | **Pending** | Team reviewer | Record applied versions |
 | Deployment identity | Deployment owner to confirm | **Pending** | Team reviewer | Map build to source SHA |
 | Privacy audit | Documentation lead | **Pending** | Team reviewer | Review images, logs, and links |
+
+
+## Owner integrity criterion
+
+After Account B read, update, and delete attempts, return to Account A and compare the disposable record with its captured pre-check state. Record title, ownership, status, and existence. Any unauthorized change is a failure requiring immediate defect tracking and containment.
