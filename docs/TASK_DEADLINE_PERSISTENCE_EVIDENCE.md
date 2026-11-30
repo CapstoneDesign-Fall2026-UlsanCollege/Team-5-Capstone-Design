@@ -95,3 +95,8 @@ Sign out of Account A, sign in privately as Account B, reload the task view, and
 ## Direct read criterion
 
 Using Account B's ordinary authenticated session, attempt the approved direct read check for Account A's task identifier. Record request boundary, response status, returned row count, operator, and sanitized output. If this cannot be executed safely, mark **Not run**.
+
+
+## Direct update and delete criteria
+
+Attempt only approved Account B update and delete checks against Account A's disposable task. Record each operation independently. A UI-hidden task is not evidence that update or delete was denied. Never place tokens or session material in documentation.
