@@ -94,3 +94,15 @@ A documentation author or assistant-operated run may support evidence preparatio
 | Local plus test Supabase | Integration QA | Identified test-project behavior | Production deployment identity |
 | Public deployment | Release candidate review | Behavior of mapped build | Unchecked policies or services |
 | Independent run | Handoff quality | Reproducibility of written route | Criteria not included in the route |
+
+## Evidence strength ladder
+
+1. **Design intent:** architecture or plan only.
+2. **Static support:** implementation or configuration inspected.
+3. **Automated local result:** output tied to a revision and environment.
+4. **Browser observation:** visible behavior with repeatable steps.
+5. **Live-service result:** identified provider response or stored data.
+6. **Independent reproduction:** non-author repeats the criterion uncoached.
+7. **Accepted release evidence:** required criteria reviewed and explicitly approved.
+
+Higher levels do not erase lower-level failures or expand beyond the tested criterion.
