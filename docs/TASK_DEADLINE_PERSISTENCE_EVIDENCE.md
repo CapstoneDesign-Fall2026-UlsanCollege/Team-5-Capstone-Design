@@ -138,3 +138,19 @@ Local Preview can demonstrate input validation, task rendering, simulated comple
 | Direct read/update/delete | **Not run** |
 | Account A final recheck | **Not run** |
 | Sanitized proof | **Pending** |
+
+
+## Task evidence matrix
+
+| ID | Criterion | Status |
+|---|---|---|
+| TASK-01 | Valid creation | **Pending** |
+| TASK-02 | Blank-title rejection | **Pending** |
+| TASK-03 | Field fidelity and deadline | **Pending** |
+| TASK-04 | Completion, edit, and delete | **Pending** |
+| TASK-05 | Reload persistence | **Pending** |
+| DATA-01 | Account B UI separation | **Pending** |
+| DATA-02 | Direct read denial | **Not run** |
+| DATA-03 | Direct update denial | **Not run** |
+| DATA-04 | Direct delete denial | **Not run** |
+| DATA-05 | Account A final integrity | **Not run** |
