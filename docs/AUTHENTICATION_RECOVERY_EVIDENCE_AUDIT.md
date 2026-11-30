@@ -36,4 +36,8 @@ This package improves authentication traceability but does not change the **NO-G
 
 ## PR receipt
 
-Pending until the pull request is opened after commit 24.
+- **Pull request:** [#108 - docs: reconcile authentication and recovery evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/108)
+- **Commit program:** 25 focused documentation commits, including this receipt
+- **Changed scope:** root `README.md` and files under `docs/` only
+- **Signature rule:** each commit is counted only after the commit page displays **Verified**
+- **Release effect:** none; credentialed checks and approval gates remain unresolved
