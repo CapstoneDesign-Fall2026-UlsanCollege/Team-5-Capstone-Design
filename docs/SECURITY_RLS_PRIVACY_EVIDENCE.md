@@ -90,3 +90,8 @@ Record which public environment-variable names are present without recording val
 ## Secret scanning criterion
 
 Review tracked documentation and evidence for tokens, private keys, passwords, recovery links, cookies, connection strings, and private email addresses. Record tool or manual method, revision, date, reviewer, and findings without reproducing any secret.
+
+
+## Screenshot privacy criterion
+
+Inspect every image for private emails, account identifiers, browser profiles, notifications, recovery links, tokens, row keys, and unrelated tabs. Crop or redact before upload, then verify the rendered repository image again.
