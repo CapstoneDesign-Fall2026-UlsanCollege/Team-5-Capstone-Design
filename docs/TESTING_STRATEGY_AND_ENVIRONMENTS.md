@@ -64,3 +64,9 @@ It cannot confirm runtime reachability, active configuration, applied migrations
 Mocked browser tests exercise UI behavior while replacing selected services, network responses, or identity state. They can verify rendering, navigation, validation, state transitions, and controlled error handling.
 
 They do not establish live provider availability, real session behavior, cloud persistence, email delivery, production schema compatibility, or RLS denial. The mocked dependency and fixture must be named.
+
+## Local end-to-end tests
+
+Local E2E tests drive a real browser against a locally served build. They can establish integration across browser routes, DOM interaction, local runtime services, and the configured local environment.
+
+The receipt must name whether services are mocked, Local Preview, or connected to a test project. Local E2E does not automatically establish the production deployment revision or production service behavior.
