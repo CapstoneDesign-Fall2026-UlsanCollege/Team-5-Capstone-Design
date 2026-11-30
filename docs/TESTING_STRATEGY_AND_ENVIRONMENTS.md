@@ -166,3 +166,17 @@ A related pass must not close a defect unless its Definition of Done is satisfie
 - Keep historical images dated and separate from current-window evidence.
 
 A filename without a readable artifact is not proof.
+
+## Ownership and next actions
+
+| Evidence area | Primary role | Independent support | Next action |
+|---|---|---|---|
+| Unit and mocked browser | Feature owner | Reviewer | Preserve command, revision, and output |
+| Local E2E | QA owner | Feature owner | Identify backing mode and fixtures |
+| Live auth and recovery | Auth owner | Non-author tester | Complete credentialed criteria privately |
+| Task and DATA-01 | Task/security owners | Two-account operator | Run direct denial and owner recheck |
+| Quiz and AI services | Quiz/AI owners | Non-author tester | Separate mocked, live, and secure-scoring evidence |
+| Deployment identity | Deployment owner | Documentation reviewer | Map URL to immutable revision |
+| Independent handoff | Handoff owner | Designated teammate | Repeat written route without coaching |
+
+Roles coordinate evidence; they do not imply member acceptance or completed sign-off.
