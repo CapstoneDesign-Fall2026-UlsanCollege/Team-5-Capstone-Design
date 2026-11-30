@@ -38,3 +38,9 @@ Account A and Account B roles should remain stable within a receipt while their 
 **Record:** input category without private values, environment, revision, visible response, verification policy, and sanitized proof.
 
 **Boundary:** a successful request does not prove email delivery, account activation, sign-in, or profile creation unless those criteria are separately checked.
+
+## AUTH-02 invalid signup
+
+Test invalid email format, missing required fields, weak or mismatched password according to the implemented policy, and duplicate-account handling as separate cases.
+
+Record the expected validation source and actual message. A client-side rejection supports UI validation only; a server-side duplicate or policy response requires a live-service receipt.
