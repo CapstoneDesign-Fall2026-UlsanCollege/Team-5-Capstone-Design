@@ -47,3 +47,9 @@ flowchart LR
 ```
 
 A later criterion does not retroactively prove an earlier one unless the same receipt records both.
+
+## Environment and account boundary
+
+Every receipt names the URL, source and deployed revision, browser, active Supabase or Local Preview mode, operator, and date. Use disposable Account A and Account B roles while keeping private identifiers outside the repository.
+
+The user enters passwords, verification codes, and recovery links privately. If deployed revision identity is unavailable, record **Unknown**.
