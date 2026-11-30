@@ -115,3 +115,13 @@ Store or link output with:
 - relevant limitations.
 
 A count copied into Markdown without the underlying output or run link is a summary, not complete proof.
+
+## Authentication identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `AUTH-01` | Valid signup request | Historical UI and implementation evidence | Identified current build receipt |
+| `AUTH-02` | Invalid signup rejected | Mixed historical/local evidence | Repeatable current result |
+| `AUTH-03` | Valid sign-in and refresh restoration | Assisted and historical observations | Credentialed deployed-build run |
+| `AUTH-04` | Logout ends the session | Repository and test evidence | Current browser receipt |
+| `AUTH-05` | Recovery request, delivery, reset, and old-password rejection | Partial criteria only | Complete disposable-account flow |
