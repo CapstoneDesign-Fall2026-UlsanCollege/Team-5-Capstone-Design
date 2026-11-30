@@ -152,3 +152,16 @@ Every authentication screenshot or receipt must state whether Local Preview, moc
 Authentication failures should link to one existing issue when they share a root cause. A new issue requires a distinct, reproduced symptom with environment, revision, steps, expected result, actual result, severity, and sanitized proof.
 
 Credential unavailability, verification delay, provider outage, unknown deployment revision, or missing live configuration should be recorded as **Blocked** with an owner and next check, not converted into a product failure without reproduction.
+
+## Ownership and next actions
+
+| Evidence area | Primary role | Support role | Next action |
+|---|---|---|---|
+| Signup and verification | Auth owner | Credentialed operator | Run disposable-account path on identified build |
+| Valid/invalid sign-in | Auth owner | Non-author tester | Record live expected/actual results |
+| Session and logout | Session owner | Browser tester | Reload and protected-route recheck |
+| Recovery delivery | Auth/provider owner | Disposable-mailbox operator | Record delivery without message secrets |
+| Reset and invalidation | Auth owner | Non-author tester | Complete reset, old rejection, and new sign-in |
+| Evidence review | Documentation lead | Security reviewer | Check privacy, links, and criterion boundaries |
+
+Roles coordinate evidence and do not infer acceptance or completion.
