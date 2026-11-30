@@ -155,3 +155,14 @@ When a check fails:
 6. rerun the exact criterion after a fix.
 
 A related pass must not close a defect unless its Definition of Done is satisfied.
+
+## Screenshot and output rules
+
+- Capture the smallest complete view that proves the criterion.
+- Include enough surrounding context to identify the route and state.
+- Remove credentials, emails, tokens, recovery links, and private identifiers.
+- Caption what the image proves and what it does not prove.
+- Link automated output to its command, revision, and environment.
+- Keep historical images dated and separate from current-window evidence.
+
+A filename without a readable artifact is not proof.
