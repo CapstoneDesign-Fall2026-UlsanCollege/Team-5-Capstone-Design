@@ -50,3 +50,8 @@ Every receipt records the date, operator, URL, browser, source revision, deploye
 3. Submit once and observe the resulting task.
 4. Record expected and actual title, subject, deadline, status, and count.
 5. Link sanitized proof or mark the criterion **Not run**.
+
+
+## Blank-title rejection criterion
+
+Submit a task with the title empty while keeping the remaining fields unchanged. Record the visible validation message, whether the task count changes, and whether any blank record appears after reload. A missing task alone does not prove server rejection unless the request boundary is observed.
