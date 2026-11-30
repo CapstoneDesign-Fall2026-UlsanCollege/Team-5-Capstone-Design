@@ -24,3 +24,9 @@ Existing repository files and historical receipts show substantial implementatio
 Every authentication receipt names the URL, source and deployed revision, browser, active Supabase or Local Preview mode, operator, and date. If deployed revision identity is unavailable, record **Unknown**.
 
 A form rendered on a public URL proves asset delivery only. Authentication acceptance requires the relevant live or explicitly mocked criterion to be observed in the named environment.
+
+## Disposable account rule
+
+Use purpose-created accounts with non-sensitive test data. The user enters passwords, verification codes, and recovery links privately. Evidence must not include private email addresses, passwords, tokens, cookies, provider project identifiers, or full recovery URLs.
+
+Account A and Account B roles should remain stable within a receipt while their private identifiers stay outside the repository.
