@@ -125,3 +125,13 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `AUTH-03` | Valid sign-in and refresh restoration | Assisted and historical observations | Credentialed deployed-build run |
 | `AUTH-04` | Logout ends the session | Repository and test evidence | Current browser receipt |
 | `AUTH-05` | Recovery request, delivery, reset, and old-password rejection | Partial criteria only | Complete disposable-account flow |
+
+## Task identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `TASK-01` | Blank required title rejected | Unit/UI support exists | Identified build result |
+| `TASK-02` | Valid task stores expected fields | Repository and limited browser evidence | Live save response and field receipt |
+| `TASK-03` | Same fields survive reload | Assisted/historical UI observations | Confirmed live backing mode |
+| `TASK-04` | Edit and completion persist | Automated and historical evidence | Current live read-back |
+| `TASK-05` | Delete removes only the selected task | Repository/test support | Current live result and owner check |
