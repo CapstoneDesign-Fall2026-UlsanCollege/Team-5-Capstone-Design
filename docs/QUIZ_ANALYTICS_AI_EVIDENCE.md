@@ -96,3 +96,8 @@ Record the user input, subject context, request boundary, authenticated function
 ## AI response validation criterion
 
 Validate question count, required fields, option count, answer index, explanation shape, content safety, and schema compatibility before accepting generated content. Record rejected responses separately from successful fallback.
+
+
+## AI fallback criterion
+
+Trigger only a safe, known failure mode and record timeout, malformed response, unavailable service, or validation rejection. Confirm the user receives a clear fallback without treating fallback content as live AI success.
