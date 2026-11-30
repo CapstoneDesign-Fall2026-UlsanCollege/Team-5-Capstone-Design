@@ -146,3 +146,9 @@ Every authentication screenshot or receipt must state whether Local Preview, moc
 | Logout | Implementation/test support | Current protected-route recheck missing | **Not run** |
 | Recovery request | UI and service paths exist | Delivery and completion are separate | **Pending** |
 | Delivery, reset, old-password rejection | Design and partial records | Complete same-account receipt missing | **Not run** |
+
+## Defects and blockers
+
+Authentication failures should link to one existing issue when they share a root cause. A new issue requires a distinct, reproduced symptom with environment, revision, steps, expected result, actual result, severity, and sanitized proof.
+
+Credential unavailability, verification delay, provider outage, unknown deployment revision, or missing live configuration should be recorded as **Blocked** with an owner and next check, not converted into a product failure without reproduction.
