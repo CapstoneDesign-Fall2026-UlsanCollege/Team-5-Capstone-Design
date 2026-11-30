@@ -27,4 +27,9 @@ This package does not run tests, alter product behavior, certify RLS, or change 
 
 ## Pull request receipt
 
-**Pending** until the pull request is opened after commit 24.
+- Pull request: [#110](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/110)
+- Program position: task, deadline, and persistence evidence, PR 8 of 12
+- Commit count: exactly 25 focused documentation commits
+- Scope check: files under `docs/` only
+- Signature rule: report Verified only after GitHub displays the badge
+- Final audit: links, statuses, privacy, authorization boundaries, and release status reviewed
