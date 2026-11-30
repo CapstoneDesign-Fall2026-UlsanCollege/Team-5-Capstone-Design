@@ -80,3 +80,14 @@ A displayed "check your email" message proves request acknowledgement only. Do n
 - visible signed-in state is captured without account identifiers.
 
 A successful screen does not prove refresh restoration, logout, or database authorization.
+
+## Session restoration checklist
+
+1. Sign in to the identified environment.
+2. Record the authenticated route and backing mode.
+3. Reload the page.
+4. Wait for session initialization.
+5. Confirm the same authenticated state.
+6. Record any flash, redirect, or failure.
+
+This supports refresh restoration only; new-browser, expired-session, and multi-device behavior are separate.
