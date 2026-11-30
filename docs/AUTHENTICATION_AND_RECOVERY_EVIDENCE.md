@@ -53,3 +53,14 @@ A later criterion does not retroactively prove an earlier one unless the same re
 Every receipt names the URL, source and deployed revision, browser, active Supabase or Local Preview mode, operator, and date. Use disposable Account A and Account B roles while keeping private identifiers outside the repository.
 
 The user enters passwords, verification codes, and recovery links privately. If deployed revision identity is unavailable, record **Unknown**.
+
+## Signup evidence checklist
+
+- valid required fields submit;
+- invalid email and missing fields reject;
+- password policy and confirmation behave as implemented;
+- duplicate-account handling is neutral;
+- post-signup verification state matches project policy; and
+- proof excludes credentials and private account identifiers.
+
+Client rejection supports UI validation only; provider responses require a live-service receipt.
