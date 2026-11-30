@@ -81,3 +81,8 @@ Identify the quiz event expected to update analytics, record the pre-state and p
 ## Answer visibility boundary
 
 Record whether correct answers are delivered to the browser before submission, visible in network or stored data, or revealed only after scoring. Repository inspection may identify a risk, but a live exposure claim requires a dated receipt.
+
+
+## Trusted scoring boundary
+
+Trusted scoring requires answer evaluation in a controlled server-side boundary that does not expose answer keys to an untrusted client. Until that path is identified and exercised, trusted scoring remains **Not run** regardless of visible score correctness.
