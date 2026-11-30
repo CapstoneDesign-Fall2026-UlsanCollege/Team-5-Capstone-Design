@@ -70,3 +70,8 @@ Use a known future deadline and record its input value, displayed date and time,
 ## Completion criterion
 
 Record the task before completion, perform the completion action once, and compare status, counts, analytics, and persisted fields after reload. A changed visual style without reload remains UI-only evidence.
+
+
+## Edit criterion
+
+Change one field at a time, record the previous and updated value, reload, and compare the same task. Preserve the task identifier where safely observable. If edit is unavailable or fails, record **Fail** or **Blocked** with the exact next check.
