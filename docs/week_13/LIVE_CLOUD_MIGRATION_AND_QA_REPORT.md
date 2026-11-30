@@ -785,4 +785,3 @@ However, live two-account security verification, credentialed Playwright E2E tes
 
 The successful tests recorded in this report demonstrate functional progress but do not replace the required live security and automated release verification.
 
-AI Tutor remains outside the previously frozen MVP acceptance scope unless formally approved.
