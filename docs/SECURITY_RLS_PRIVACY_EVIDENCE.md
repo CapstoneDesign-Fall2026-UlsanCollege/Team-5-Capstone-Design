@@ -70,3 +70,8 @@ List repository migrations in intended order, identify prerequisites and depende
 ## Applied migration receipt
 
 A live receipt identifies project, timestamp, migration versions, execution result, and reviewer without exposing connection strings. Migrations 009, 010, and 012 remain unresolved until the target project confirms their applied state.
+
+
+## Deployed revision identity
+
+Record the public URL, hosting deployment identifier, source commit SHA, deployment timestamp, and method used to establish the mapping. A successful page load or repository branch name does not identify the deployed revision.
