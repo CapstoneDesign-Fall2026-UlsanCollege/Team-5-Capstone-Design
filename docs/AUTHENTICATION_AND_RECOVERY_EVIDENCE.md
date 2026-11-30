@@ -62,3 +62,14 @@ Record the precondition, URL, build identity, visible authenticated state, and r
 Test a syntactically valid but incorrect credential pair and, where safe, malformed or empty input. Record whether the rejection occurs before or after the service request and whether the message avoids revealing account existence.
 
 Do not publish the attempted value. Rate-limit or lockout behavior requires separate, controlled approval and evidence.
+
+## AUTH-06 session restoration
+
+1. sign in to the identified environment;
+2. record the authenticated route;
+3. reload the page;
+4. wait for session initialization;
+5. confirm the same authenticated state; and
+6. record any flash, redirect, or failure.
+
+A reload within one tab supports refresh restoration only. New browser, expired-session, and multi-device behavior are separate criteria.
