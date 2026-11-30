@@ -61,3 +61,8 @@ Record the initial timer, observed countdown, expiry behavior, manual submission
 ## Scoring criterion
 
 Record answered count, expected score, displayed score, review state, and stored attempt where observable. Distinguish client-calculated results from trusted server-side scoring.
+
+
+## Retake criterion
+
+Complete one quiz, invoke Retake Quiz, and record whether a fresh attempt opens, answers reset, timer resets, and history preserves the previous attempt. Update an existing retake defect instead of creating duplicate tracking.
