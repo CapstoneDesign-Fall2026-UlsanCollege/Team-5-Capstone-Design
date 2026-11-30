@@ -11,6 +11,7 @@ This register gives each current claim a stable identifier and a consistent rout
 ## Read with
 
 - [Testing strategy and environments](TESTING_STRATEGY_AND_ENVIRONMENTS.md)
+- [Authentication and recovery evidence](AUTHENTICATION_AND_RECOVERY_EVIDENCE.md)
 - [Current architecture and data flow](CURRENT_ARCHITECTURE_AND_DATA_FLOW.md)
 - [Setup and deployment handoff](SETUP_DEPLOYMENT_HANDOFF.md)
 - [Project status and roadmap register](STATUS_AND_ROADMAP_REGISTER.md)
