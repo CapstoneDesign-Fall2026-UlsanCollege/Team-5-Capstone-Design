@@ -118,3 +118,20 @@ This criterion must occur after the same receipt's completed reset. An old-passw
 Local Preview can demonstrate form layout, browser validation, navigation, and simulated state. It cannot establish Supabase account creation, provider email delivery, live session restoration, password reset, token invalidation, or protected database access.
 
 Every authentication screenshot or receipt must state whether Local Preview, mocked auth, or live Supabase was active.
+
+## Live authentication receipt template
+
+| Field | Result |
+|---|---|
+| Date and operator | **Pending** |
+| Source and deployed revision | **Unknown** |
+| URL and browser | **Pending** |
+| Service mode | **Pending** |
+| Disposable account roles | Account A / Account B; identifiers private |
+| Signup and verification | **Not run** |
+| Valid and invalid sign-in | **Not run** |
+| Refresh restoration and logout | **Not run** |
+| Recovery request and delivery | **Not run** |
+| Completed reset and old-password rejection | **Not run** |
+| Proof links | **Pending** |
+| Limitation and next action | Assign credentialed operator on identified build |
