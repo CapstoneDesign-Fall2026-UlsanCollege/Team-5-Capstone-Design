@@ -65,3 +65,8 @@ Using Account B's approved authenticated boundary, attempt to delete Account A's
 ## Migration inventory criterion
 
 List repository migrations in intended order, identify prerequisites and dependencies, and distinguish files present in Git from migrations confirmed as applied. A migration filename is static evidence only.
+
+
+## Applied migration receipt
+
+A live receipt identifies project, timestamp, migration versions, execution result, and reviewer without exposing connection strings. Migrations 009, 010, and 012 remain unresolved until the target project confirms their applied state.
