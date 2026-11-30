@@ -195,3 +195,16 @@ Use direct, criterion-specific wording:
 - "Tester received coaching, so the run is not independent."
 
 Avoid vague phrases such as "fully working" when only part of the path is evidenced.
+
+## Evidence update workflow
+
+1. Select the stable identifier and criterion.
+2. Create a dated receipt before changing its status.
+3. Record revision, environment, operator, and steps.
+4. Attach sanitized proof and a precise caption.
+5. Compare expected and actual results.
+6. Assign Pass, Fail, Blocked, or Not run.
+7. Link a distinct observed failure to an existing or new issue.
+8. Update the summary register without erasing prior runs.
+9. Request non-author review when the gate requires it.
+10. Change release status only through the owning decision record.
