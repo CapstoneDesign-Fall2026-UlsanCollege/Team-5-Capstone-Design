@@ -45,3 +45,8 @@ Every security receipt records URL, browser or client, source revision, deployed
 ## Anonymous access criterion
 
 Without an authenticated session, attempt only approved read and mutation checks for protected resources. Record endpoint or table boundary, response status, returned rows, and sanitized output. A redirected UI is not direct proof of database denial.
+
+
+## Authenticated cross account read criterion
+
+Create a disposable Account A record, then use Account B's ordinary authenticated session for an approved direct read check. Record the row identifier safely, response, and final owner recheck. Mark **Not run** if tokens cannot be handled without exposure.
