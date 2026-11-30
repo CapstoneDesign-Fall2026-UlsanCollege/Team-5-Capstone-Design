@@ -97,3 +97,9 @@ This supports refresh restoration only; new-browser, expired-session, and multi-
 **Expected:** logout ends the active browser session, returns the user to the intended unauthenticated route, and prevents protected content from remaining usable after reload.
 
 Record the visible transition and protected-route recheck. Clearing only local UI state is not a complete pass when a provider session remains active.
+
+## Recovery request checklist
+
+Use a disposable verified account. Submit the request privately and record the environment, time window, neutral acknowledgement, and sanitized result.
+
+Request acknowledgement does not establish delivery, link validity, reset completion, or old-password rejection. Unknown-account handling should avoid disclosing account existence.
