@@ -77,3 +77,13 @@ When a receipt contains both observed and missing criteria, split the entry or k
 Current evidence identifies the active review window, environment, and source revision. Historical evidence keeps its original date, context, operator, and limitations.
 
 A historical screenshot may explain progress but cannot prove the current build. When a newer run supersedes an older result, link both and state what changed rather than deleting the earlier record.
+
+## Screenshot naming
+
+Use a predictable, sortable filename:
+
+`YYYY-MM-DD_<identifier>_<environment>_<step>_<result>.png`
+
+Example: `2026-11-30_TASK-03_test-supabase_reload_pass.png`.
+
+The filename supports navigation but does not replace the receipt. Avoid names, emails, account IDs, tokens, or secrets in filenames.
