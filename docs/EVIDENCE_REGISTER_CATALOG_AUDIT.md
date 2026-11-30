@@ -36,4 +36,8 @@ The catalog improves traceability but does not change the **NO-GO - Pending Live
 
 ## PR receipt
 
-Pending until the pull request is opened after commit 24.
+- **Pull request:** [#107 - docs: add evidence register and screenshot catalog](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/107)
+- **Commit program:** 25 focused documentation commits, including this receipt
+- **Changed scope:** root `README.md` and files under `docs/` only
+- **Signature rule:** each commit is counted only after GitHub reports a valid signature and the commit page displays **Verified**
+- **Release effect:** none; no evidence result or release gate is upgraded
