@@ -124,3 +124,9 @@ Compare named fields, not only counts. Identify whether persistence came from Lo
 Account A creates a uniquely identified row. Account B then checks ordinary UI separation and separately attempts authenticated read, update, and delete access through an approved test method. Account A finally confirms the row is unchanged.
 
 Only the direct denial results plus the owner recheck can satisfy `DATA-01`. A zero-item UI or hidden control is not server-side denial evidence.
+
+## Quiz strategy
+
+Record content source, question count, attempt initialization, answer selection, timing where applicable, completion, score display, retake state, history, analytics, and reload persistence as separate checks.
+
+Client-visible correct answers and client scoring must remain disclosed. Secure scoring requires a trusted boundary and its own live evidence.
