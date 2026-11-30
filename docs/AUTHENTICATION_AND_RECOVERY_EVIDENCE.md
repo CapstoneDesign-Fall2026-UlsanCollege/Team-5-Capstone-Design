@@ -18,3 +18,9 @@ This package separates signup, verification, sign-in, session restoration, logou
 ## Current boundary
 
 Existing repository files and historical receipts show substantial implementation and local evidence. They do not establish a fresh credentialed run on an identified deployed revision. Account-dependent criteria remain pending unless a dated receipt proves them.
+
+## Environment boundary
+
+Every authentication receipt names the URL, source and deployed revision, browser, active Supabase or Local Preview mode, operator, and date. If deployed revision identity is unavailable, record **Unknown**.
+
+A form rendered on a public URL proves asset delivery only. Authentication acceptance requires the relevant live or explicitly mocked criterion to be observed in the named environment.
