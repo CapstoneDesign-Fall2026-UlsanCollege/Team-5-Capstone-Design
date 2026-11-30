@@ -157,3 +157,15 @@ Local Preview can demonstrate quiz layout, selection, navigation, seeded scoring
 | AI-02 | AI fallback | **Pending** |
 | AI-03 | AI Tutor live path | **Not run** |
 | AI-04 | Edge Function live response | **Not run** |
+
+
+## Ownership and next actions
+
+| Area | Evidence owner | Operator | Reviewer | Next action |
+|---|---|---|---|---|
+| Core quiz | Team to confirm | **Pending** | Non-author teammate | Run identified-build quiz path |
+| History and analytics | Team to confirm | **Pending** | Non-author teammate | Compare pre-state and post-state |
+| Answer visibility and scoring | Security owner to confirm | **Pending** | Security reviewer | Inspect and run trusted boundary |
+| AI quiz and fallback | AI owner to confirm | **Pending** | Non-author teammate | Run live validated request |
+| AI Tutor and Edge Function | AI owner to confirm | **Pending** | Non-author teammate | Identify deployed function and run |
+| Evidence reconciliation | Documentation lead | **Pending** | Team reviewer | Preserve gaps and source attribution |
