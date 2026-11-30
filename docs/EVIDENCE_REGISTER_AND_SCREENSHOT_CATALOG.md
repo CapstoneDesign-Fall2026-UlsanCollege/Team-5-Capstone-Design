@@ -164,3 +164,12 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `AI-03` | Provider failure uses safe fallback | Planned or local paths | Controlled current failure check |
 | `AI-04` | Tutor request and response preserve scope | Repository documentation | Live function evidence |
 | `AI-05` | Correct answers are not exposed beyond accepted boundary | Current limitation is documented | Trusted scoring design and test |
+
+## Deployment identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `DEPLOY-01` | Public URL maps to immutable source revision | Public UI is known; mapping unresolved | Provider or workflow SHA receipt |
+| `DEPLOY-02` | Candidate build loads required assets | Historical hosting evidence | Current build smoke receipt |
+| `DEPLOY-03` | Candidate build uses intended service mode | Mode may fall back locally | Record safe configuration class and observed mode |
+| `DEPLOY-04` | Team deployment is distinct from personal fork | Context is documented | Identify team-owned candidate URL |
