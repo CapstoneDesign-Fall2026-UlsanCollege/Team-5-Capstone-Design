@@ -110,3 +110,18 @@ Use disposable accounts and synthetic records, retain only evidence needed for t
 ## Incident response note
 
 If sensitive material is exposed, stop the run, remove the public artifact, revoke or rotate the affected secret, inspect access history where available, and record a sanitized incident receipt. Never preserve a secret as evidence.
+
+
+## Live security receipt template
+
+| Field | Recorded value |
+|---|---|
+| Date, operator, reviewer | **Pending** |
+| URL and client | **Pending** |
+| Source and deployed revision | **Unknown** |
+| Project and migration state | **Pending** |
+| Anonymous checks | **Not run** |
+| Cross-account read/update/delete | **Not run** |
+| Owner integrity recheck | **Not run** |
+| Secret, screenshot, and log audit | **Pending** |
+| Sanitized proof | **Pending** |
