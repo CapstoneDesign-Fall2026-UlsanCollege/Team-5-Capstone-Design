@@ -50,3 +50,9 @@ Record the expected validation source and actual message. A client-side rejectio
 Record whether the configured project requires email verification, the post-signup state, delivery result, verification action, and resulting account state.
 
 Do not store the verification link or code. A displayed "check your email" message is request acknowledgement, not proof that the message arrived or that verification completed.
+
+## AUTH-04 valid sign-in
+
+**Expected:** a verified disposable account can sign in and reach the intended authenticated route.
+
+Record the precondition, URL, build identity, visible authenticated state, and result without exposing credentials or account identifiers. A single successful screen does not prove refresh restoration, logout, or database authorization.
