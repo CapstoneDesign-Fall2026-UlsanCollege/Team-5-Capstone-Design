@@ -87,3 +87,16 @@ Use a predictable, sortable filename:
 Example: `2026-11-30_TASK-03_test-supabase_reload_pass.png`.
 
 The filename supports navigation but does not replace the receipt. Avoid names, emails, account IDs, tokens, or secrets in filenames.
+
+## Screenshot caption standard
+
+Each image caption states:
+
+1. identifier and criterion;
+2. date, environment, and revision;
+3. operator role;
+4. visible behavior;
+5. result label; and
+6. explicit limitation.
+
+Example limitation: "Shows Account B's empty task list after reload; does not prove direct authenticated read, update, or delete denial."
