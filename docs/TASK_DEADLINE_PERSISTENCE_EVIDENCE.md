@@ -19,3 +19,20 @@ No new product test is claimed by this documentation package.
 | Field fidelity and reload | **Pending** | Before/after comparison |
 | Account B UI separation | **Pending** | Current two-account run |
 | Direct read/update/delete denial | **Not run** | Authenticated service checks |
+
+
+## Task evidence flow
+
+```mermaid
+flowchart LR
+  I[Validated input] --> S[Save request]
+  S --> R[Read task]
+  R --> D[Display fields]
+  D --> P[Reload page]
+  P --> C[Compare saved fields]
+  C --> B[Account B UI check]
+  B --> A[Direct authorization checks]
+  A --> F[Account A final recheck]
+```
+
+A later UI state does not retroactively establish a direct authorization result.
