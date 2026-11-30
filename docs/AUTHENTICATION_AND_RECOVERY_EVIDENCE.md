@@ -149,3 +149,11 @@ Provider availability, email delivery, token validity, expiration, single-use li
 Local Preview can demonstrate form layout, browser validation, navigation, and simulated state. It cannot establish Supabase account creation, provider email delivery, live session restoration, password reset, token invalidation, or protected database access.
 
 Every receipt must identify Local Preview, mocked authentication, or live Supabase explicitly.
+
+
+## Authentication privacy safeguards
+
+- Never record passwords, verification codes, recovery links, tokens, cookies, private email addresses, or secret values.
+- Use disposable accounts and redact account identifiers from screenshots and output.
+- Capture only the minimum UI and metadata needed to establish the criterion.
+- If a secret is exposed, stop the run, remove the artifact, and rotate or revoke the credential before continuing.
