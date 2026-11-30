@@ -60,3 +60,8 @@ Using Account B's approved authenticated boundary, attempt to modify one disposa
 ## Authenticated delete isolation criterion
 
 Using Account B's approved authenticated boundary, attempt to delete Account A's disposable record. Record response and affected rows, then recheck the record as A. Never test against non-disposable or teammate data.
+
+
+## Migration inventory criterion
+
+List repository migrations in intended order, identify prerequisites and dependencies, and distinguish files present in Git from migrations confirmed as applied. A migration filename is static evidence only.
