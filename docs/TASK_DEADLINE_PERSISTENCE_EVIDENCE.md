@@ -55,3 +55,8 @@ Every receipt records the date, operator, URL, browser, source revision, deploye
 ## Blank-title rejection criterion
 
 Submit a task with the title empty while keeping the remaining fields unchanged. Record the visible validation message, whether the task count changes, and whether any blank record appears after reload. A missing task alone does not prove server rejection unless the request boundary is observed.
+
+
+## Field fidelity criterion
+
+Compare the entered and displayed title, subject, deadline, completion state, and any identifier visible in a safe receipt. Record each field separately; a matching task count is not sufficient evidence of field fidelity.
