@@ -19,3 +19,15 @@ This register gives each current claim a stable identifier and a consistent rout
 ## Current boundary
 
 This package catalogs evidence rules and known gaps. It does not create a fresh test, screenshot, deployment mapping, live migration result, or team approval.
+
+## Stable identifier families
+
+- `AUTH-##`: signup, sign-in, session, logout, and recovery.
+- `TASK-##`: task validation, save, read, edit, completion, delete, and reload.
+- `DATA-##`: database, migration, ownership, and RLS behavior.
+- `QUIZ-##`: quiz content, attempt, timer, scoring, retake, history, and analytics.
+- `AI-##`: AI quiz, tutor, Edge Function, validation, and fallback behavior.
+- `DEPLOY-##`: build, URL, revision identity, and hosting checks.
+- `HANDOFF-##`: independent reproduction, coaching, friction, and acceptance.
+
+Identifiers remain stable when a result changes; dated receipts record each run.
