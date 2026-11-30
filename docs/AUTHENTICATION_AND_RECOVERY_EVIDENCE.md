@@ -103,3 +103,12 @@ A loaded reset form or success toast without a new-password sign-in check is inc
 After a confirmed reset and sign-out, attempt sign-in with the old password privately. The expected result is rejection without revealing sensitive account state. Then confirm the new password still signs in.
 
 This criterion must occur after the same receipt's completed reset. An old-password failure caused by an unrelated account or typo is not valid evidence.
+
+## Recovery security and privacy
+
+- Never record credentials, links, tokens, codes, cookies, or private email addresses.
+- Use disposable accounts and non-sensitive profile data.
+- Capture only neutral acknowledgement and final state.
+- Record expiration or single-use behavior only through an approved, controlled check.
+- Keep account enumeration messages neutral.
+- If sensitive data is exposed, remove the artifact from publication and rotate or revoke the underlying secret through the owning service.
