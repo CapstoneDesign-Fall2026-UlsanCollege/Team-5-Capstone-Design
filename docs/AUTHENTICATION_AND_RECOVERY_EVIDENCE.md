@@ -109,3 +109,9 @@ Request acknowledgement does not establish delivery, link validity, reset comple
 Record whether a message arrives within the agreed window, the receiving test-mailbox role without its address, and the timestamp. Do not capture recipient details, token, code, or full link.
 
 Delivery proves receipt by the test mailbox only. It does not prove link validity, reset completion, or credential invalidation.
+
+## Completed reset checklist
+
+The user opens the recovery link privately, enters a new disposable password, submits the reset, and records only the visible completion state. Then sign out and sign in with the new password.
+
+A loaded reset form or success toast without a new-password sign-in check is incomplete. Do not save disposable credentials in the browser.
