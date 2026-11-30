@@ -56,3 +56,8 @@ Select and change an answer where supported. Record the selected state, navigati
 ## Timer criterion
 
 Record the initial timer, observed countdown, expiry behavior, manual submission behavior, and any pause or navigation effect. Use timestamps where useful. A static timer screenshot does not prove countdown or expiry logic.
+
+
+## Scoring criterion
+
+Record answered count, expected score, displayed score, review state, and stored attempt where observable. Distinguish client-calculated results from trusted server-side scoring.
