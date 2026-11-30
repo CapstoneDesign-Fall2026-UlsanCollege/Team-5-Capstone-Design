@@ -125,3 +125,19 @@ Local Preview can demonstrate quiz layout, selection, navigation, seeded scoring
 - Avoid publishing answer keys before an assessment boundary allows disclosure.
 - Caption screenshots with what they show and what they do not prove.
 - Remove exposed artifacts and rotate any affected secret.
+
+
+## Live quiz and AI receipt template
+
+| Field | Recorded value |
+|---|---|
+| Date and operator | **Pending** |
+| URL and browser | **Pending** |
+| Source and deployed revision | **Unknown** |
+| Data and AI service mode | **Pending** |
+| Quiz start, answer, timer, score | **Not run** |
+| Retake, history, analytics | **Not run** |
+| Answer visibility and trusted scoring | **Not run** |
+| AI quiz, validation, fallback | **Not run** |
+| AI Tutor and Edge Function | **Not run** |
+| Sanitized proof | **Pending** |
