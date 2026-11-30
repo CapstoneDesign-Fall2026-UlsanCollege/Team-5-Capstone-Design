@@ -85,3 +85,9 @@ Record the visible transition and a protected-route recheck. Clearing only local
 Use a disposable verified account. Submit the recovery request privately and record only the environment, time window, visible acknowledgement, and sanitized result.
 
 A neutral acknowledgement may be the correct security behavior even for unknown accounts. It proves only request handling, not delivery, link validity, reset completion, or old-password rejection.
+
+## AUTH-09 recovery email delivery
+
+Record whether a recovery message arrives within the agreed window, the receiving test mailbox context without its address, and the timestamp. Do not capture the message's private recipient, token, code, or full link.
+
+Delivery proves the provider message reached the test mailbox. It does not prove the link opens, the reset succeeds, or the old password stops working.
