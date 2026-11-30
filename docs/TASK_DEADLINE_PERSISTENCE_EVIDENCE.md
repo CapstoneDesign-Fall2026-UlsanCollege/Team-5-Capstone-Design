@@ -65,3 +65,8 @@ Compare the entered and displayed title, subject, deadline, completion state, an
 ## Deadline criterion
 
 Use a known future deadline and record its input value, displayed date and time, relative deadline label, and time zone. Note any conversion or truncation. Deadline presentation does not by itself prove the stored database value.
+
+
+## Completion criterion
+
+Record the task before completion, perform the completion action once, and compare status, counts, analytics, and persisted fields after reload. A changed visual style without reload remains UI-only evidence.
