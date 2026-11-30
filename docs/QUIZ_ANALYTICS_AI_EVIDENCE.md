@@ -101,3 +101,8 @@ Validate question count, required fields, option count, answer index, explanatio
 ## AI fallback criterion
 
 Trigger only a safe, known failure mode and record timeout, malformed response, unavailable service, or validation rejection. Confirm the user receives a clear fallback without treating fallback content as live AI success.
+
+
+## AI Tutor boundary
+
+Record tutor entry point, context supplied, provider route, response validation, error handling, and whether the session is stored. A visible assistant message does not establish live Edge Function execution or safe data handling.
