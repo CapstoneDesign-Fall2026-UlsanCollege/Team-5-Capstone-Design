@@ -49,3 +49,16 @@ Each register entry must contain:
 | Proof | Readable link to screenshot, output, or receipt |
 | Limitation | What remains unverified |
 | Owner and next action | Named role and concrete follow-up |
+
+## Evidence types
+
+- **Unit test:** isolated executable result.
+- **Static inspection:** repository or configuration observation.
+- **Mocked browser:** UI behavior with controlled dependencies.
+- **Local E2E:** real browser against a local build.
+- **UI observation:** visible state without direct service proof.
+- **Live-service response:** identified provider or database behavior.
+- **Independent reproduction:** non-author follows the written route uncoached.
+- **Approval record:** explicit reviewer or team decision.
+
+Every proof link must name its type.
