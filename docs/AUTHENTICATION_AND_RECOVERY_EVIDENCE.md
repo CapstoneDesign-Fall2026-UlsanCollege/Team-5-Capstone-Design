@@ -115,3 +115,14 @@ Delivery proves receipt by the test mailbox only. It does not prove link validit
 The user opens the recovery link privately, enters a new disposable password, submits the reset, and records only the visible completion state. Then sign out and sign in with the new password.
 
 A loaded reset form or success toast without a new-password sign-in check is incomplete. Do not save disposable credentials in the browser.
+
+## Credential invalidation checklist
+
+After the same receipt's confirmed reset and sign-out:
+
+1. attempt sign-in with the old password privately;
+2. record the expected rejection;
+3. sign in with the new password; and
+4. record the expected success.
+
+An old-password failure caused by a different account or input error is not valid invalidation evidence.
