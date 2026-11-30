@@ -56,3 +56,9 @@ Do not store the verification link or code. A displayed "check your email" messa
 **Expected:** a verified disposable account can sign in and reach the intended authenticated route.
 
 Record the precondition, URL, build identity, visible authenticated state, and result without exposing credentials or account identifiers. A single successful screen does not prove refresh restoration, logout, or database authorization.
+
+## AUTH-05 invalid sign-in
+
+Test a syntactically valid but incorrect credential pair and, where safe, malformed or empty input. Record whether the rejection occurs before or after the service request and whether the message avoids revealing account existence.
+
+Do not publish the attempted value. Rate-limit or lockout behavior requires separate, controlled approval and evidence.
