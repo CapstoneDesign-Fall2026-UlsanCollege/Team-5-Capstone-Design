@@ -30,3 +30,11 @@ A form rendered on a public URL proves asset delivery only. Authentication accep
 Use purpose-created accounts with non-sensitive test data. The user enters passwords, verification codes, and recovery links privately. Evidence must not include private email addresses, passwords, tokens, cookies, provider project identifiers, or full recovery URLs.
 
 Account A and Account B roles should remain stable within a receipt while their private identifiers stay outside the repository.
+
+## AUTH-01 valid signup
+
+**Expected:** valid required fields submit successfully and the UI presents the correct next state for the configured verification policy.
+
+**Record:** input category without private values, environment, revision, visible response, verification policy, and sanitized proof.
+
+**Boundary:** a successful request does not prove email delivery, account activation, sign-in, or profile creation unless those criteria are separately checked.
