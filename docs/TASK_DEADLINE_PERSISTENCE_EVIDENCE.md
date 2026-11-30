@@ -100,3 +100,8 @@ Using Account B's ordinary authenticated session, attempt the approved direct re
 ## Direct update and delete criteria
 
 Attempt only approved Account B update and delete checks against Account A's disposable task. Record each operation independently. A UI-hidden task is not evidence that update or delete was denied. Never place tokens or session material in documentation.
+
+
+## Account A final recheck
+
+Return to Account A after all Account B checks, reload, and confirm that the original task and each recorded field remain unchanged. This closes the test sequence but does not replace evidence for any skipped direct operation.
