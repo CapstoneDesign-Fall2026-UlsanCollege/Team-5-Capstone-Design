@@ -14,7 +14,7 @@ Prepared through 2026-11-28. Week 13 feature work is merged through PRs #89-#91,
 
 ### Testing and Evidence
 
-[Testing strategy and environments](TESTING_STRATEGY_AND_ENVIRONMENTS.md), [evidence register and screenshot catalog](EVIDENCE_REGISTER_AND_SCREENSHOT_CATALOG.md), [Handoff route](week_13/HANDOFF_ROUTE.md), [Peer test notes](Peer%20test%20note.md), [Week 12 matrix](week_12/MVP_VERIFICATION_MATRIX.md), and [Week 12 Playwright report](week_12/PLAYWRIGHT_E2E_REPORT.md). Local, mocked, UI-observation, live-service, and independent results have different proof boundaries.
+[Testing strategy and environments](TESTING_STRATEGY_AND_ENVIRONMENTS.md), [evidence register and screenshot catalog](EVIDENCE_REGISTER_AND_SCREENSHOT_CATALOG.md), [authentication and recovery evidence](AUTHENTICATION_AND_RECOVERY_EVIDENCE.md), [Handoff route](week_13/HANDOFF_ROUTE.md), [Peer test notes](Peer%20test%20note.md), [Week 12 matrix](week_12/MVP_VERIFICATION_MATRIX.md), and [Week 12 Playwright report](week_12/PLAYWRIGHT_E2E_REPORT.md). Local, mocked, UI-observation, live-service, and independent results have different proof boundaries.
 
 ### Setup and Handoff
 
