@@ -142,3 +142,16 @@ Mocked responses and repository function files do not establish live provider av
 A deployment check begins by mapping the public URL to an immutable source or build identifier. Then record asset loading, active backing mode, configuration class without values, core smoke results, and any service-specific checks.
 
 A reachable page or successful hosting workflow is not proof of Supabase configuration, current migrations, cloud persistence, live functions, or account isolation.
+
+## Defect handling
+
+When a check fails:
+
+1. preserve the original receipt and proof;
+2. reduce the failure to repeatable steps;
+3. search existing issues before opening a new one;
+4. link the defect to its evidence identifier;
+5. record severity, owner, and next check; and
+6. rerun the exact criterion after a fix.
+
+A related pass must not close a defect unless its Definition of Done is satisfied.
