@@ -73,3 +73,9 @@ Do not publish the attempted value. Rate-limit or lockout behavior requires sepa
 6. record any flash, redirect, or failure.
 
 A reload within one tab supports refresh restoration only. New browser, expired-session, and multi-device behavior are separate criteria.
+
+## AUTH-07 logout
+
+**Expected:** logout ends the active browser session and returns the user to the intended unauthenticated route. Protected views should not remain usable after reload.
+
+Record the visible transition and a protected-route recheck. Clearing only local UI state without invalidating or removing the active session is not a complete pass.
