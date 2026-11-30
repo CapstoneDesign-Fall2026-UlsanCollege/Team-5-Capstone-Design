@@ -71,3 +71,8 @@ Complete one quiz, invoke Retake Quiz, and record whether a fresh attempt opens,
 ## Quiz history criterion
 
 Record the attempt date, subject, score, question count, and ordering before and after reload. A visible history row does not establish account isolation or database persistence without the matching service boundary.
+
+
+## Analytics criterion
+
+Identify the quiz event expected to update analytics, record the pre-state and post-state, and compare totals, trends, and subject breakdown. State whether analytics are calculated locally, from stored attempts, or from a live query.
