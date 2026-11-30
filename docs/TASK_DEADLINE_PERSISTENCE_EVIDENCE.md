@@ -154,3 +154,15 @@ Local Preview can demonstrate input validation, task rendering, simulated comple
 | DATA-03 | Direct update denial | **Not run** |
 | DATA-04 | Direct delete denial | **Not run** |
 | DATA-05 | Account A final integrity | **Not run** |
+
+
+## Task evidence ownership
+
+| Area | Evidence owner | Operator | Reviewer | Next action |
+|---|---|---|---|---|
+| Creation and validation | Team to confirm | **Pending** | Non-author teammate | Run valid and blank-title checks |
+| Fields and deadlines | Team to confirm | **Pending** | Non-author teammate | Compare entered and displayed values |
+| Completion, edit, delete | Team to confirm | **Pending** | Non-author teammate | Run each mutation independently |
+| Reload persistence | Team to confirm | **Pending** | Non-author teammate | Compare all fields after reload |
+| Account separation | Team to confirm | **Pending** | Security reviewer | Run UI and direct checks separately |
+| Evidence reconciliation | Documentation lead | **Pending** | Team reviewer | Preserve unresolved boundaries |
