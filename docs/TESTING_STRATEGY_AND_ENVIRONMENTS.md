@@ -136,3 +136,9 @@ Client-visible correct answers and client scoring must remain disclosed. Secure 
 For AI quiz or tutor checks, record the deployed function revision, request category without private content, response class, validation outcome, fallback behavior, latency where relevant, and sanitized proof.
 
 Mocked responses and repository function files do not establish live provider availability. Provider errors must remain visible and must not be converted into generated-content passes.
+
+## Deployment verification strategy
+
+A deployment check begins by mapping the public URL to an immutable source or build identifier. Then record asset loading, active backing mode, configuration class without values, core smoke results, and any service-specific checks.
+
+A reachable page or successful hosting workflow is not proof of Supabase configuration, current migrations, cloud persistence, live functions, or account isolation.
