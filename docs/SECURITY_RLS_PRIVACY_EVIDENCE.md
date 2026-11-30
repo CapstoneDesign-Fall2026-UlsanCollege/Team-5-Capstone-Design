@@ -85,3 +85,8 @@ Service-role or equivalent privileged keys must never be shipped to the browser,
 ## Browser configuration criterion
 
 Record which public environment-variable names are present without recording values. Confirm missing configuration produces an explicit mode or safe failure. Local Preview must not be described as authenticated cloud behavior.
+
+
+## Secret scanning criterion
+
+Review tracked documentation and evidence for tokens, private keys, passwords, recovery links, cookies, connection strings, and private email addresses. Record tool or manual method, revision, date, reviewer, and findings without reproducing any secret.
