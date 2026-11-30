@@ -111,3 +111,8 @@ Record tutor entry point, context supplied, provider route, response validation,
 ## Edge Function criterion
 
 A live Edge Function receipt identifies function name, deployed revision when known, authenticated request, response status, latency, schema validation, and sanitized output. Repository code or deployment instructions alone are static evidence.
+
+
+## Local Preview distinction
+
+Local Preview can demonstrate quiz layout, selection, navigation, seeded scoring, fallback UI, and analytics presentation. It cannot establish live AI generation, provider delivery, database persistence, account isolation, or trusted scoring.
