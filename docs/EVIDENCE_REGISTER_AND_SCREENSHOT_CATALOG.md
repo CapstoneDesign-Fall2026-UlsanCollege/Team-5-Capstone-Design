@@ -144,3 +144,13 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `DATA-02` | Anonymous access follows intended policy | Static and automated support | Identified live project receipt |
 | `DATA-03` | Required migrations are applied in order | Repository files exist | Record live state for `009`, `010`, and `012` |
 | `DATA-04` | Browser/service fields match schema | Static reviews exist | Live save/read contract receipt |
+
+## Quiz identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `QUIZ-01` | Quiz initializes expected content | Unit/mocked evidence | Current identified browser run |
+| `QUIZ-02` | Attempt state and timer behave correctly | Automated/local evidence | Browser receipt on candidate build |
+| `QUIZ-03` | Completion and score display correctly | Client-side evidence exists | Confirm stored attempt boundary |
+| `QUIZ-04` | Retake starts a clean attempt | Issue-linked historical evidence | Current regression check |
+| `QUIZ-05` | History and analytics persist | Repository/test support | Live read-back after reload |
