@@ -86,3 +86,8 @@ Record whether correct answers are delivered to the browser before submission, v
 ## Trusted scoring boundary
 
 Trusted scoring requires answer evaluation in a controlled server-side boundary that does not expose answer keys to an untrusted client. Until that path is identified and exercised, trusted scoring remains **Not run** regardless of visible score correctness.
+
+
+## AI quiz request criterion
+
+Record the user input, subject context, request boundary, authenticated function or provider used, source and deployed revision, and sanitized response metadata. Do not record prompts containing private student data or provider secrets.
