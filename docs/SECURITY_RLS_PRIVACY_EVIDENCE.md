@@ -75,3 +75,8 @@ A live receipt identifies project, timestamp, migration versions, execution resu
 ## Deployed revision identity
 
 Record the public URL, hosting deployment identifier, source commit SHA, deployment timestamp, and method used to establish the mapping. A successful page load or repository branch name does not identify the deployed revision.
+
+
+## Privileged key boundary
+
+Service-role or equivalent privileged keys must never be shipped to the browser, committed, logged, or placed in screenshots. Client code uses only intended public configuration; privileged operations stay in controlled server-side boundaries.
