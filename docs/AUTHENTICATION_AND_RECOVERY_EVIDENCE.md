@@ -132,3 +132,14 @@ An old-password failure caused by a different account or input error is not vali
 Supabase Auth is the intended live identity provider. Repository configuration and UI paths establish design intent; only an identified live session establishes provider behavior.
 
 Provider availability, email delivery, token validity, expiration, single-use links, and session invalidation are distinct criteria. Service dashboards or static configuration screenshots do not replace user-path receipts.
+
+## UI and service distinction
+
+| Observation | What it supports | What it does not prove |
+|---|---|---|
+| Form rejects missing field | Browser validation | Provider rejection |
+| Signup acknowledgement | Request handling | Delivery or activation |
+| Signed-in dashboard | Visible session state | Reload restoration or RLS |
+| Recovery acknowledgement | Request accepted or safely neutral | Email delivery |
+| Reset success message | Visible completion state | Old-password invalidation |
+| Empty protected view | UI state | Direct authorization denial |
