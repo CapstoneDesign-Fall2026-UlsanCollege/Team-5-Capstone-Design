@@ -46,3 +46,8 @@ Every receipt names the date, operator, URL, browser, source revision, deployed 
 ## Quiz start criterion
 
 Record the selected subject, quiz source, question count, start action, and first visible question. State whether content is seeded, local, mocked, database-backed, or generated. A rendered quiz does not establish its source.
+
+
+## Answer selection criterion
+
+Select and change an answer where supported. Record the selected state, navigation behavior, validation, and whether the answer persists between questions. Exclude answer content from screenshots when disclosure would weaken the assessment boundary.
