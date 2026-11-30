@@ -100,3 +100,8 @@ Inspect every image for private emails, account identifiers, browser profiles, n
 ## Log privacy criterion
 
 Sanitized outputs may include status codes, safe identifiers, and minimal response structure. Exclude request headers, authorization material, cookies, full provider payloads, and personal content. Link the receipt rather than pasting raw logs.
+
+
+## Data minimization criterion
+
+Use disposable accounts and synthetic records, retain only evidence needed for the criterion, and remove unnecessary identifiers. Do not broaden data collection merely to make a screenshot look complete.
