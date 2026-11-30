@@ -125,3 +125,17 @@ If sensitive material is exposed, stop the run, remove the public artifact, revo
 | Owner integrity recheck | **Not run** |
 | Secret, screenshot, and log audit | **Pending** |
 | Sanitized proof | **Pending** |
+
+
+## Security verification matrix
+
+| ID | Criterion | Status |
+|---|---|---|
+| SEC-01 | Anonymous read and mutation denial | **Pending** |
+| DATA-01 | Authenticated read isolation | **Not run** |
+| DATA-02 | Authenticated update isolation | **Not run** |
+| DATA-03 | Authenticated delete isolation | **Not run** |
+| DATA-04 | Owner integrity after checks | **Not run** |
+| MIG-01 | Required migrations applied | **Pending** |
+| DEPLOY-01 | Deployed revision identified | **Unknown** |
+| PRIV-01 | Secrets and evidence privacy audit | **Pending** |
