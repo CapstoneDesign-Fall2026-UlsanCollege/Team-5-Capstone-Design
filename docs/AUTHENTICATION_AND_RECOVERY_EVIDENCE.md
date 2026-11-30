@@ -135,3 +135,14 @@ Every authentication screenshot or receipt must state whether Local Preview, moc
 | Completed reset and old-password rejection | **Not run** |
 | Proof links | **Pending** |
 | Limitation and next action | Assign credentialed operator on identified build |
+
+## Current evidence matrix
+
+| Criterion | Repository support | Current result boundary | Status |
+|---|---|---|---|
+| Signup UI and validation | Present and historically tested | Current deployed-build receipt missing | **Pending** |
+| Sign-in UI | Present with assisted/historical observations | Credentialed revision identity missing | **Pending** |
+| Session reload | Written route and partial observations | Fresh identified live run missing | **Not run** |
+| Logout | Implementation/test support | Current protected-route recheck missing | **Not run** |
+| Recovery request | UI and service paths exist | Delivery and completion are separate | **Pending** |
+| Delivery, reset, old-password rejection | Design and partial records | Complete same-account receipt missing | **Not run** |
