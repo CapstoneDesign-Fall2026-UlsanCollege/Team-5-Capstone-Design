@@ -126,3 +126,9 @@ After the same receipt's confirmed reset and sign-out:
 4. record the expected success.
 
 An old-password failure caused by a different account or input error is not valid invalidation evidence.
+
+## Provider boundary
+
+Supabase Auth is the intended live identity provider. Repository configuration and UI paths establish design intent; only an identified live session establishes provider behavior.
+
+Provider availability, email delivery, token validity, expiration, single-use links, and session invalidation are distinct criteria. Service dashboards or static configuration screenshots do not replace user-path receipts.
