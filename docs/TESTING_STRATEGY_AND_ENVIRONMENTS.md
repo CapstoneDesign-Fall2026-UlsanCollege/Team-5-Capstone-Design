@@ -118,3 +118,9 @@ Use disposable accounts and private credential entry. A request acknowledgement 
 Use a unique task title and record subject, deadline, completion state, and other supported fields. Test required-field rejection, save, read, display, edit, completion, delete, and reload as distinct criteria.
 
 Compare named fields, not only counts. Identify whether persistence came from Local Preview or live storage, and retain failures after any workaround.
+
+## RLS and account-isolation strategy
+
+Account A creates a uniquely identified row. Account B then checks ordinary UI separation and separately attempts authenticated read, update, and delete access through an approved test method. Account A finally confirms the row is unchanged.
+
+Only the direct denial results plus the owner recheck can satisfy `DATA-01`. A zero-item UI or hidden control is not server-side denial evidence.
