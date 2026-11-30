@@ -141,3 +141,19 @@ Local Preview can demonstrate quiz layout, selection, navigation, seeded scoring
 | AI quiz, validation, fallback | **Not run** |
 | AI Tutor and Edge Function | **Not run** |
 | Sanitized proof | **Pending** |
+
+
+## Quiz, analytics, and AI matrix
+
+| ID | Criterion | Status |
+|---|---|---|
+| QUIZ-01 | Start and answer selection | **Pending** |
+| QUIZ-02 | Timer and submission | **Pending** |
+| QUIZ-03 | Score and retake | **Pending** |
+| QUIZ-04 | History and analytics | **Pending** |
+| QUIZ-05 | Answer visibility review | **Pending** |
+| QUIZ-06 | Trusted scoring | **Not run** |
+| AI-01 | AI quiz request and validation | **Pending** |
+| AI-02 | AI fallback | **Pending** |
+| AI-03 | AI Tutor live path | **Not run** |
+| AI-04 | Edge Function live response | **Not run** |
