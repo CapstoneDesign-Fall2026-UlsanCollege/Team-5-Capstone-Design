@@ -106,3 +106,9 @@ A documentation author or assistant-operated run may support evidence preparatio
 7. **Accepted release evidence:** required criteria reviewed and explicitly approved.
 
 Higher levels do not erase lower-level failures or expand beyond the tested criterion.
+
+## Authentication strategy
+
+Test valid and invalid signup, verification state, valid and invalid sign-in, refresh restoration, logout, recovery request, delivery, completed reset, and old-password rejection as separate criteria.
+
+Use disposable accounts and private credential entry. A request acknowledgement is not delivery, a signed-in page is not session restoration, and a reset form is not proof that the old password was invalidated.
