@@ -66,3 +66,8 @@ Record answered count, expected score, displayed score, review state, and stored
 ## Retake criterion
 
 Complete one quiz, invoke Retake Quiz, and record whether a fresh attempt opens, answers reset, timer resets, and history preserves the previous attempt. Update an existing retake defect instead of creating duplicate tracking.
+
+
+## Quiz history criterion
+
+Record the attempt date, subject, score, question count, and ordering before and after reload. A visible history row does not establish account isolation or database persistence without the matching service boundary.
