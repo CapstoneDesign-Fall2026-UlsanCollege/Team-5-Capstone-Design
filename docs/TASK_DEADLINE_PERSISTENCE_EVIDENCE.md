@@ -60,3 +60,8 @@ Submit a task with the title empty while keeping the remaining fields unchanged.
 ## Field fidelity criterion
 
 Compare the entered and displayed title, subject, deadline, completion state, and any identifier visible in a safe receipt. Record each field separately; a matching task count is not sufficient evidence of field fidelity.
+
+
+## Deadline criterion
+
+Use a known future deadline and record its input value, displayed date and time, relative deadline label, and time zone. Note any conversion or truncation. Deadline presentation does not by itself prove the stored database value.
