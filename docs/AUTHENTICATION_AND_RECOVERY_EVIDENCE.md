@@ -157,3 +157,21 @@ Every receipt must identify Local Preview, mocked authentication, or live Supaba
 - Use disposable accounts and redact account identifiers from screenshots and output.
 - Capture only the minimum UI and metadata needed to establish the criterion.
 - If a secret is exposed, stop the run, remove the artifact, and rotate or revoke the credential before continuing.
+
+
+## Live authentication receipt template
+
+| Field | Recorded value |
+|---|---|
+| Run date and operator | **Pending** |
+| Source revision | **Unknown** |
+| Deployed revision | **Unknown** |
+| URL and browser | **Pending** |
+| Service mode | **Pending** |
+| Signup and verification | **Not run** |
+| Login | **Not run** |
+| Session restoration and logout | **Not run** |
+| Recovery request and delivery | **Not run** |
+| Reset and old-password rejection | **Not run** |
+| Sanitized proof | **Pending** |
+| Next action | Run the complete credentialed sequence on one identified deployed revision. |
