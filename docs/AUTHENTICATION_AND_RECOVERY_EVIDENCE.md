@@ -18,3 +18,15 @@ This package separates signup, verification, sign-in, session restoration, logou
 ## Current boundary
 
 Repository files and historical receipts show substantial implementation and local evidence. They do not establish a fresh credentialed run on an identified deployed revision. Account-dependent criteria remain pending unless a dated receipt proves them.
+
+## Current status snapshot
+
+| Criterion group | Current status | Missing evidence |
+|---|---|---|
+| Signup and verification | **Pending** | Current identified-build receipt |
+| Sign-in and refresh restoration | **Pending** | Credentialed deployed-build run |
+| Logout and protected-route recheck | **Not run** | Current same-session receipt |
+| Recovery request and delivery | **Pending** | Same-account delivery receipt |
+| Reset and old-password rejection | **Not run** | Complete same-account sequence |
+
+No row is upgraded by this documentation package.
