@@ -173,3 +173,12 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `DEPLOY-02` | Candidate build loads required assets | Historical hosting evidence | Current build smoke receipt |
 | `DEPLOY-03` | Candidate build uses intended service mode | Mode may fall back locally | Record safe configuration class and observed mode |
 | `DEPLOY-04` | Team deployment is distinct from personal fork | Context is documented | Identify team-owned candidate URL |
+
+## Handoff identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `HANDOFF-01` | Non-author follows core route without coaching | Historical peer trial exists | Fresh identified candidate-build run |
+| `HANDOFF-02` | Clean setup completes from written guide | Receipt template exists | Assign non-author maintainer |
+| `HANDOFF-03` | Reviewer can trace each release claim in three minutes | Navigation package exists | Timed reviewer trial |
+| `HANDOFF-04` | Team members explicitly approve release decision | No inferred sign-offs | Record individual decisions |
