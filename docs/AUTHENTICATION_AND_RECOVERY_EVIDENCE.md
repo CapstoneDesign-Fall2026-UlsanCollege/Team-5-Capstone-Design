@@ -70,3 +70,13 @@ Client rejection supports UI validation only; provider responses require a live-
 Record the configured verification requirement, post-signup state, delivery result, verification action, and resulting account state as separate fields.
 
 A displayed "check your email" message proves request acknowledgement only. Do not store the verification link or code. Delivery and activation remain incomplete until observed with the disposable account.
+
+## Sign-in evidence checklist
+
+- valid verified account reaches the intended authenticated route;
+- incorrect credentials receive a safe rejection;
+- empty or malformed input is handled clearly;
+- messages avoid revealing whether an account exists; and
+- visible signed-in state is captured without account identifiers.
+
+A successful screen does not prove refresh restoration, logout, or database authorization.
