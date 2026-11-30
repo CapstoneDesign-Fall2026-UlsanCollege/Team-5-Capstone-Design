@@ -51,3 +51,8 @@ Record the selected subject, quiz source, question count, start action, and firs
 ## Answer selection criterion
 
 Select and change an answer where supported. Record the selected state, navigation behavior, validation, and whether the answer persists between questions. Exclude answer content from screenshots when disclosure would weaken the assessment boundary.
+
+
+## Timer criterion
+
+Record the initial timer, observed countdown, expiry behavior, manual submission behavior, and any pause or navigation effect. Use timestamps where useful. A static timer screenshot does not prove countdown or expiry logic.
