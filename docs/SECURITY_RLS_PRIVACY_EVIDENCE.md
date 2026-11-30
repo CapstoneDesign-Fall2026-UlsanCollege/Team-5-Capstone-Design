@@ -55,3 +55,8 @@ Create a disposable Account A record, then use Account B's ordinary authenticate
 ## Authenticated update isolation criterion
 
 Using Account B's approved authenticated boundary, attempt to modify one disposable Account A field. Record response status and affected-row count, then verify Account A's value is unchanged. UI controls hidden from B are not direct update-denial evidence.
+
+
+## Authenticated delete isolation criterion
+
+Using Account B's approved authenticated boundary, attempt to delete Account A's disposable record. Record response and affected rows, then recheck the record as A. Never test against non-disposable or teammate data.
