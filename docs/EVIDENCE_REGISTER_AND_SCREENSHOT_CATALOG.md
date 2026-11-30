@@ -224,3 +224,17 @@ A reviewer should be able to answer, in order:
 9. Who owns the next action?
 
 If any answer is missing, the claim remains incomplete.
+
+## Evidence ownership and next actions
+
+| Register family | Primary role | Review role | Current next action |
+|---|---|---|---|
+| `AUTH` | Auth owner | Non-author tester | Complete credentialed recovery and session receipts |
+| `TASK` | Task owner | QA reviewer | Repeat named-field save/read/reload on identified build |
+| `DATA` | Database/security owner | Two-account operator | Complete `DATA-01` and migration receipts |
+| `QUIZ` | Quiz owner | Non-author tester | Recheck retake and live persistence |
+| `AI` | AI owner | Security/reliability reviewer | Record live function and fallback evidence |
+| `DEPLOY` | Deployment owner | Documentation reviewer | Map candidate URL to immutable revision |
+| `HANDOFF` | Handoff owner | Designated teammate | Perform uncoached setup and core route |
+
+Ownership coordinates the next receipt and does not infer acceptance.
