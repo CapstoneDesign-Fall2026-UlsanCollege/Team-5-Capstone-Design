@@ -35,3 +35,8 @@ flowchart LR
 ```
 
 UI separation does not replace direct authorization checks.
+
+
+## Environment boundary
+
+Every security receipt records URL, browser or client, source revision, deployed revision, Supabase project identity in a non-secret form, migration state, operator, reviewer, and date. Unknown build identity prevents a release-grade conclusion.
