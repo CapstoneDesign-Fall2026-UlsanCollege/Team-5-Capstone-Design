@@ -36,3 +36,8 @@ flowchart LR
 ```
 
 A visible result does not by itself prove trusted scoring or live AI execution.
+
+
+## Environment boundary
+
+Every receipt names the date, operator, URL, browser, source revision, deployed revision, data mode, AI service mode, and test account role. Mocked output, Local Preview, repository inspection, and live Edge Function responses remain distinct evidence types.
