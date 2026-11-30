@@ -50,3 +50,8 @@ Without an authenticated session, attempt only approved read and mutation checks
 ## Authenticated cross account read criterion
 
 Create a disposable Account A record, then use Account B's ordinary authenticated session for an approved direct read check. Record the row identifier safely, response, and final owner recheck. Mark **Not run** if tokens cannot be handled without exposure.
+
+
+## Authenticated update isolation criterion
+
+Using Account B's approved authenticated boundary, attempt to modify one disposable Account A field. Record response status and affected-row count, then verify Account A's value is unchanged. UI controls hidden from B are not direct update-denial evidence.
