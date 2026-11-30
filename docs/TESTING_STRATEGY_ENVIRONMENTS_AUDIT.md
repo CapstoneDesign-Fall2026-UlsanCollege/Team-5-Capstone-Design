@@ -37,4 +37,8 @@ The strategy improves result interpretation but does not change the **NO-GO - Pe
 
 ## PR receipt
 
-Pending until the pull request is opened after commit 24.
+- **Pull request:** [#106 - docs: define testing strategy and evidence environments](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/106)
+- **Commit program:** 25 focused documentation commits, including this receipt
+- **Changed scope:** root `README.md` and files under `docs/` only
+- **Signature rule:** each commit is counted only after GitHub reports a valid signature and the commit page displays **Verified**
+- **Release effect:** none; no test result or release gate is upgraded
