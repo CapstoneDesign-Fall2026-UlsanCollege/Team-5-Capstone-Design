@@ -52,3 +52,9 @@ Unknown revision or environment fields must say **Unknown**, not disappear.
 Unit tests isolate functions, components, or state transitions using controlled inputs. They can establish deterministic behavior for the tested code at the recorded revision.
 
 They do not prove browser integration, deployment configuration, live Supabase responses, email delivery, migration state, RLS enforcement, or independent usability. Passing counts must be tied to their command, revision, and output receipt.
+
+## Static inspection
+
+Static inspection traces files, schemas, policies, configuration, and call paths without executing the system. It is useful for identifying intended contracts, mismatches, missing setup steps, and security questions.
+
+It cannot confirm runtime reachability, active configuration, applied migrations, returned data, or authorization behavior. Static findings should be phrased as repository observations until reproduced.
