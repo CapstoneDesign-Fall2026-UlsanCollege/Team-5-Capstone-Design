@@ -188,3 +188,15 @@ Every receipt must identify Local Preview, mocked authentication, or live Supaba
 | AUTH-05 | Logout | **Not run** | Session removal and route denial |
 | AUTH-06 | Recovery request and delivery | **Pending** | Request plus same-account delivery evidence |
 | AUTH-07 | Reset and old-password rejection | **Not run** | Completed reset sequence |
+
+
+## Authentication ownership matrix
+
+| Area | Evidence owner | Operator | Reviewer | Next action |
+|---|---|---|---|---|
+| Signup and verification | Team to confirm | **Pending** | Non-author teammate | Run disposable-account flow |
+| Sign-in | Team to confirm | **Pending** | Non-author teammate | Record valid and invalid results |
+| Session and logout | Team to confirm | **Pending** | Non-author teammate | Refresh, logout, and recheck routes |
+| Recovery delivery | Team to confirm | **Pending** | Non-author teammate | Confirm provider delivery safely |
+| Reset and invalidation | Team to confirm | **Pending** | Non-author teammate | Complete reset and old-password check |
+| Evidence review | Documentation lead | **Pending** | Team reviewer | Reconcile receipts without upgrading gaps |
