@@ -126,7 +126,7 @@ Smart Study Companion/
 
 ## Verification
 
-Use the [Testing Strategy and Environments](docs/TESTING_STRATEGY_AND_ENVIRONMENTS.md) to distinguish unit, static, mocked browser, local E2E, live-service, and independent evidence.
+Use the [Testing Strategy and Environments](docs/TESTING_STRATEGY_AND_ENVIRONMENTS.md) to distinguish unit, static, mocked browser, local E2E, live-service, and independent evidence. Use the [Evidence Register and Screenshot Catalog](docs/EVIDENCE_REGISTER_AND_SCREENSHOT_CATALOG.md) to trace current claims, proof, and limitations by stable identifier.
 
 | Check | Command or record | What it does not prove |
 |---|---|---|
