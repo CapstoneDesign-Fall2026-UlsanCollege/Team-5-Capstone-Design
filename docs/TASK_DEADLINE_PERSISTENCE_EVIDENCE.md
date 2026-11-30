@@ -119,3 +119,22 @@ Local Preview can demonstrate input validation, task rendering, simulated comple
 - Redact unrelated browser tabs, notifications, and account details.
 - Capture only the minimum evidence needed for the criterion.
 - Remove an exposed artifact and rotate any affected secret before continuing.
+
+
+## Live task receipt template
+
+| Field | Recorded value |
+|---|---|
+| Date and operator | **Pending** |
+| URL and browser | **Pending** |
+| Source revision | **Unknown** |
+| Deployed revision | **Unknown** |
+| Data mode | **Pending** |
+| Unique task title | **Pending** |
+| Valid and blank-title creation | **Not run** |
+| Fields, deadline, completion | **Not run** |
+| Reload comparison | **Not run** |
+| Account B UI check | **Not run** |
+| Direct read/update/delete | **Not run** |
+| Account A final recheck | **Not run** |
+| Sanitized proof | **Pending** |
