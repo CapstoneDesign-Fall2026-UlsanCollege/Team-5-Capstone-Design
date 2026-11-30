@@ -64,3 +64,9 @@ The user enters passwords, verification codes, and recovery links privately. If 
 - proof excludes credentials and private account identifiers.
 
 Client rejection supports UI validation only; provider responses require a live-service receipt.
+
+## Verification evidence checklist
+
+Record the configured verification requirement, post-signup state, delivery result, verification action, and resulting account state as separate fields.
+
+A displayed "check your email" message proves request acknowledgement only. Do not store the verification link or code. Delivery and activation remain incomplete until observed with the disposable account.
