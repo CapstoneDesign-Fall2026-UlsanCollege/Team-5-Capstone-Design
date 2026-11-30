@@ -103,3 +103,9 @@ Record the visible transition and protected-route recheck. Clearing only local U
 Use a disposable verified account. Submit the request privately and record the environment, time window, neutral acknowledgement, and sanitized result.
 
 Request acknowledgement does not establish delivery, link validity, reset completion, or old-password rejection. Unknown-account handling should avoid disclosing account existence.
+
+## Recovery delivery checklist
+
+Record whether a message arrives within the agreed window, the receiving test-mailbox role without its address, and the timestamp. Do not capture recipient details, token, code, or full link.
+
+Delivery proves receipt by the test mailbox only. It does not prove link validity, reset completion, or credential invalidation.
