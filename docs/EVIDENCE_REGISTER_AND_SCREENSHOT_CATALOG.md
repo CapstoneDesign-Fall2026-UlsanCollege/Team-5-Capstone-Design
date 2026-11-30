@@ -154,3 +154,13 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `QUIZ-03` | Completion and score display correctly | Client-side evidence exists | Confirm stored attempt boundary |
 | `QUIZ-04` | Retake starts a clean attempt | Issue-linked historical evidence | Current regression check |
 | `QUIZ-05` | History and analytics persist | Repository/test support | Live read-back after reload |
+
+## AI identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `AI-01` | AI quiz request reaches deployed function | Function source exists | Deployed revision and live response |
+| `AI-02` | Generated content passes validation | Static/mocked support | Sanitized live validation receipt |
+| `AI-03` | Provider failure uses safe fallback | Planned or local paths | Controlled current failure check |
+| `AI-04` | Tutor request and response preserve scope | Repository documentation | Live function evidence |
+| `AI-05` | Correct answers are not exposed beyond accepted boundary | Current limitation is documented | Trusted scoring design and test |
