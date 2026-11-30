@@ -19,3 +19,19 @@ No new security test is claimed by this documentation package.
 | Migration identity | **Pending** | Applied migration receipt |
 | Deployed revision identity | **Unknown** | Build-to-SHA mapping |
 | Secret and privacy audit | **Pending** | Dated reviewer receipt |
+
+
+## Security evidence flow
+
+```mermaid
+flowchart LR
+  E[Identified environment] --> M[Applied migrations]
+  M --> A[Anonymous checks]
+  A --> U[Authenticated user A]
+  U --> B[Authenticated user B]
+  B --> R[Read update delete checks]
+  R --> I[Owner integrity recheck]
+  I --> P[Privacy and secret audit]
+```
+
+UI separation does not replace direct authorization checks.
