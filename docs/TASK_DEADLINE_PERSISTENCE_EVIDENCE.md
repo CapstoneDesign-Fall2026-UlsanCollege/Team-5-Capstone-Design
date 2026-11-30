@@ -105,3 +105,8 @@ Attempt only approved Account B update and delete checks against Account A's dis
 ## Account A final recheck
 
 Return to Account A after all Account B checks, reload, and confirm that the original task and each recorded field remain unchanged. This closes the test sequence but does not replace evidence for any skipped direct operation.
+
+
+## Local Preview distinction
+
+Local Preview can demonstrate input validation, task rendering, simulated completion, and browser-local reload behavior. It cannot establish authenticated Supabase persistence, row ownership, RLS read denial, update denial, or delete denial.
