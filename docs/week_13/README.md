@@ -2,15 +2,15 @@
 
 **Project:** Smart Study Companion — Team 5 (Ulsan College)  
 **Repository:** https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design  
-**Working Branch:** `feature/manual-time-schedule-and-improvements` (branched from `main` @ `e817132`)  
-**Updated:** November 26, 2026
+**Code on `main`:** merged from `feature/manual-time-schedule-and-improvements` in [pull request #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91) (`f5dcc8c`). Sidebar order follows `223ab15`.  
+**Updated:** November 30, 2026
 
 ---
 
 ## Release & Branch Status Boundary
 
 - **Frozen Core Release Status (`main`):** Preserved at **`NO-GO — Pending Live Security and Release Verification`** from Week 12 (live `DATA-01` RLS, live migrations `009`/`010`/`012`/`013`, Edge Functions, course Vercel SHA, credentialed live Playwright rerun, and `5/5` sign-offs remain open).
-- **Week 13 Feature Branch (`feature/manual-time-schedule-and-improvements`):** Implements four post-freeze usability and planning upgrades alongside local unit, PostgreSQL WASM (`PGlite`), Python, and mocked Playwright verification. Live Supabase Cloud deployment of `014` and `015` remains **`NOT RUN` / pending database release review**.
+- **Week 13 code on `main`:** The four usability and planning upgrades are in the repository, with local unit, PostgreSQL WASM (`PGlite`), Python, and mocked Playwright verification recorded on the feature branch. Live Supabase Cloud deployment of `014` and `015` remains **`NOT RUN`**.
 
 ---
 
@@ -35,6 +35,20 @@
 4. **[Updated Contribution Ledger](../CONTRIBUTION_LEDGER.md)** — Week 13 entries reconciled alongside Week 12–Week 6 history.
 
 ---
+
+## App routes
+
+Desktop and the mobile drawer use the same `.side-nav` in [`public/index.html`](../../public/index.html). After sign-in, the default view is Dashboard. Unfinished onboarding opens Subjects.
+
+1. `Subjects & University` (`#subjects`)
+2. `Dashboard` (`#dashboard`) — default post-login route
+3. `Study Tasks` (`#tasks`)
+4. `Study Analytics` (`#analytics`)
+5. `Quiz Practice & Results` (`#quiz`)
+6. `Time Schedule` (`#schedule`)
+7. `AI Tutor` (`#ai-tutor`)
+
+This order matches `tests/unit/feature-improvements.test.js` and `tests/e2e/improvements-schedule.spec.js`.
 
 ## Database handoff
 
