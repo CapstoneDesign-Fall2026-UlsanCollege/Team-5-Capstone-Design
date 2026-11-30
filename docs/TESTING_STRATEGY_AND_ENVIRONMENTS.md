@@ -82,3 +82,15 @@ A live UI observation is still criterion-specific. Cloud save/read does not auto
 Independent verification requires a non-author to follow written steps without verbal coaching. The receipt must record the tester login, environment, revision, help received, expected result, actual result, friction, and decision.
 
 A documentation author or assistant-operated run may support evidence preparation but cannot be relabeled as independent teammate reproduction.
+
+## Environment matrix
+
+| Environment | Typical purpose | Can establish | Cannot establish by itself |
+|---|---|---|---|
+| Unit runner | Isolated logic | Tested function behavior | Browser or live services |
+| Static repository | Contract review | Intended structure and risks | Runtime results |
+| Mocked browser | UI integration | Controlled browser behavior | Real provider behavior |
+| Local Preview | Recovery demonstration | Browser-local continuity | Cloud, sync, or RLS |
+| Local plus test Supabase | Integration QA | Identified test-project behavior | Production deployment identity |
+| Public deployment | Release candidate review | Behavior of mapped build | Unchecked policies or services |
+| Independent run | Handoff quality | Reproducibility of written route | Criteria not included in the route |
