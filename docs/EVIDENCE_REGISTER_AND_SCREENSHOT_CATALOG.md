@@ -71,3 +71,9 @@ Every proof link must name its type.
 - **Not run** states that no valid execution occurred.
 
 When a receipt contains both observed and missing criteria, split the entry or keep the overall result non-passing. Do not use "mostly complete" as a substitute for a result.
+
+## Current and historical evidence
+
+Current evidence identifies the active review window, environment, and source revision. Historical evidence keeps its original date, context, operator, and limitations.
+
+A historical screenshot may explain progress but cannot prove the current build. When a newer run supersedes an older result, link both and state what changed rather than deleting the earlier record.
