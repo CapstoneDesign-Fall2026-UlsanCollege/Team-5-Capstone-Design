@@ -30,4 +30,9 @@ This audit changes no application code, test code, account settings, provider co
 
 ## Pull request receipt
 
-**Pending** until the pull request is opened after commit 24.
+- Pull request: [#109](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/109)
+- Program position: authentication and recovery evidence, PR 7 of 12
+- Commit count: exactly 25 focused documentation commits
+- Scope check: README and `docs/` only; no application or test code
+- Signature rule: report Verified only after GitHub displays the badge
+- Final audit: links, statuses, privacy rules, and release boundary reviewed
