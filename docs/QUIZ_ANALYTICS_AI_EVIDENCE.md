@@ -91,3 +91,8 @@ Trusted scoring requires answer evaluation in a controlled server-side boundary 
 ## AI quiz request criterion
 
 Record the user input, subject context, request boundary, authenticated function or provider used, source and deployed revision, and sanitized response metadata. Do not record prompts containing private student data or provider secrets.
+
+
+## AI response validation criterion
+
+Validate question count, required fields, option count, answer index, explanation shape, content safety, and schema compatibility before accepting generated content. Record rejected responses separately from successful fallback.
