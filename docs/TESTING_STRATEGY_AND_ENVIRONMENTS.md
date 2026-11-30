@@ -28,3 +28,21 @@ A test result is valid only for the identified criterion, environment, revision,
 - **Not run:** no valid execution occurred.
 
 A partial observation must list the satisfied criterion and keep every unverified criterion explicit.
+
+## Required test metadata
+
+Every current receipt should record:
+
+- stable claim or test identifier;
+- date and time zone;
+- source revision and deployed revision when applicable;
+- URL or local route;
+- browser, runtime, and active backing mode;
+- operator and reviewer roles;
+- repeatable steps;
+- expected and actual results;
+- result label;
+- sanitized proof; and
+- limitation, owner, and next action.
+
+Unknown revision or environment fields must say **Unknown**, not disappear.
