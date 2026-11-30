@@ -79,3 +79,9 @@ A reload within one tab supports refresh restoration only. New browser, expired-
 **Expected:** logout ends the active browser session and returns the user to the intended unauthenticated route. Protected views should not remain usable after reload.
 
 Record the visible transition and a protected-route recheck. Clearing only local UI state without invalidating or removing the active session is not a complete pass.
+
+## AUTH-08 recovery request
+
+Use a disposable verified account. Submit the recovery request privately and record only the environment, time window, visible acknowledgement, and sanitized result.
+
+A neutral acknowledgement may be the correct security behavior even for unknown accounts. It proves only request handling, not delivery, link validity, reset completion, or old-password rejection.
