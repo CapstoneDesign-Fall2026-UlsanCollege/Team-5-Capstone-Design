@@ -11,7 +11,8 @@ This guide gives a maintainer distinct routes for local setup, Local Preview, Su
 ## Read first
 
 1. [Current architecture and data flow](CURRENT_ARCHITECTURE_AND_DATA_FLOW.md)
-2. [Project status and roadmap register](STATUS_AND_ROADMAP_REGISTER.md)
+2. [Testing strategy and environments](TESTING_STRATEGY_AND_ENVIRONMENTS.md)
+3. [Project status and roadmap register](STATUS_AND_ROADMAP_REGISTER.md)
 3. [Existing setup instructions](week5/SETUP_INSTRUCTIONS.md#current-application-setup-2026-11-14)
 4. [Week 13 handoff package](week_13/README.md)
 5. [Historical Week 12 release package](week_12/README.md)
