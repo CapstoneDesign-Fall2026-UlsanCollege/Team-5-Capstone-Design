@@ -76,3 +76,8 @@ Record the attempt date, subject, score, question count, and ordering before and
 ## Analytics criterion
 
 Identify the quiz event expected to update analytics, record the pre-state and post-state, and compare totals, trends, and subject breakdown. State whether analytics are calculated locally, from stored attempts, or from a live query.
+
+
+## Answer visibility boundary
+
+Record whether correct answers are delivered to the browser before submission, visible in network or stored data, or revealed only after scoring. Repository inspection may identify a risk, but a live exposure claim requires a dated receipt.
