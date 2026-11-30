@@ -19,7 +19,8 @@ Repository presence establishes intended structure only. It does not prove the a
 - [Week 13 handoff package](week_13/README.md)
 - [Historical Week 12 release package](week_12/README.md)
 - [Backend architecture record](week_10/backend-architecture.md)
-- [Setup instructions](week5/SETUP_INSTRUCTIONS.md)
+- [Setup and deployment handoff](SETUP_DEPLOYMENT_HANDOFF.md)
+- [Historical setup instructions](week5/SETUP_INSTRUCTIONS.md)
 
 ## Browser entry points
 
