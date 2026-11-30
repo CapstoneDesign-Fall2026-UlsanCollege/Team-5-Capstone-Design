@@ -130,3 +130,9 @@ Only the direct denial results plus the owner recheck can satisfy `DATA-01`. A z
 Record content source, question count, attempt initialization, answer selection, timing where applicable, completion, score display, retake state, history, analytics, and reload persistence as separate checks.
 
 Client-visible correct answers and client scoring must remain disclosed. Secure scoring requires a trusted boundary and its own live evidence.
+
+## AI service strategy
+
+For AI quiz or tutor checks, record the deployed function revision, request category without private content, response class, validation outcome, fallback behavior, latency where relevant, and sanitized proof.
+
+Mocked responses and repository function files do not establish live provider availability. Provider errors must remain visible and must not be converted into generated-content passes.
