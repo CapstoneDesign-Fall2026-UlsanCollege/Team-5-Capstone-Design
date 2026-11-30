@@ -208,3 +208,19 @@ Avoid vague phrases such as "fully working" when only part of the path is eviden
 8. Update the summary register without erasing prior runs.
 9. Request non-author review when the gate requires it.
 10. Change release status only through the owning decision record.
+
+## Reviewer audit route
+
+A reviewer should be able to answer, in order:
+
+1. What exact behavior is claimed?
+2. Which stable identifier owns it?
+3. Which build and environment were used?
+4. Who operated and who reviewed it?
+5. What was expected and what actually happened?
+6. Is the proof readable and sanitized?
+7. What does the proof not establish?
+8. Does the linked issue or release gate match the result?
+9. Who owns the next action?
+
+If any answer is missing, the claim remains incomplete.
