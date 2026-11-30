@@ -106,3 +106,8 @@ Trigger only a safe, known failure mode and record timeout, malformed response, 
 ## AI Tutor boundary
 
 Record tutor entry point, context supplied, provider route, response validation, error handling, and whether the session is stored. A visible assistant message does not establish live Edge Function execution or safe data handling.
+
+
+## Edge Function criterion
+
+A live Edge Function receipt identifies function name, deployed revision when known, authenticated request, response status, latency, schema validation, and sanitized output. Repository code or deployment instructions alone are static evidence.
