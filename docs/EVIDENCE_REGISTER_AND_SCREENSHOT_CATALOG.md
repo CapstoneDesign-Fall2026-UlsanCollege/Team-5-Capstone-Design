@@ -31,3 +31,21 @@ This package catalogs evidence rules and known gaps. It does not create a fresh 
 - `HANDOFF-##`: independent reproduction, coaching, friction, and acceptance.
 
 Identifiers remain stable when a result changes; dated receipts record each run.
+
+## Claim record fields
+
+Each register entry must contain:
+
+| Field | Requirement |
+|---|---|
+| Identifier and criterion | One observable acceptance statement |
+| Run date | Date and time zone |
+| Source and deployed revision | SHA or **Unknown** |
+| Environment | URL, browser/runtime, and backing mode |
+| Operator and reviewer | Distinct roles where applicable |
+| Steps | Repeatable and ordered |
+| Expected and actual | Written separately |
+| Result | Pass, Fail, Blocked, or Not run |
+| Proof | Readable link to screenshot, output, or receipt |
+| Limitation | What remains unverified |
+| Owner and next action | Named role and concrete follow-up |
