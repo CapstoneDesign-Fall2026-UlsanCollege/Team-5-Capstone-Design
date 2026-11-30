@@ -95,3 +95,8 @@ Review tracked documentation and evidence for tokens, private keys, passwords, r
 ## Screenshot privacy criterion
 
 Inspect every image for private emails, account identifiers, browser profiles, notifications, recovery links, tokens, row keys, and unrelated tabs. Crop or redact before upload, then verify the rendered repository image again.
+
+
+## Log privacy criterion
+
+Sanitized outputs may include status codes, safe identifiers, and minimal response structure. Exclude request headers, authorization material, cookies, full provider payloads, and personal content. Link the receipt rather than pasting raw logs.
