@@ -85,3 +85,8 @@ Delete a uniquely named disposable task, confirm its removal, reload, and confir
 ## Reload persistence criterion
 
 Capture the task fields immediately before reload and again after a full reload. Compare title, subject, deadline, completion state, and count. State whether persistence is browser-local, mocked, or live-service backed.
+
+
+## Account B UI separation criterion
+
+Sign out of Account A, sign in privately as Account B, reload the task view, and search for Account A's unique task. Record what B sees without exposing account identifiers. This UI observation does not establish direct database denial.
