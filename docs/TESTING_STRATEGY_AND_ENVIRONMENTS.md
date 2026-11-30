@@ -16,6 +16,7 @@ A test result is valid only for the identified criterion, environment, revision,
 
 - [Current architecture and data flow](CURRENT_ARCHITECTURE_AND_DATA_FLOW.md)
 - [Setup and deployment handoff](SETUP_DEPLOYMENT_HANDOFF.md)
+- [Evidence register and screenshot catalog](EVIDENCE_REGISTER_AND_SCREENSHOT_CATALOG.md)
 - [Project status and roadmap register](STATUS_AND_ROADMAP_REGISTER.md)
 - [Week 12 verification matrix](week_12/MVP_VERIFICATION_MATRIX.md)
 - [Week 12 Playwright report](week_12/PLAYWRIGHT_E2E_REPORT.md)
