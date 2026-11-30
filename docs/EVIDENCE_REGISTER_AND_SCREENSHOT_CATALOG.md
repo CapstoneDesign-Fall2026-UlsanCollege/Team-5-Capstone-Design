@@ -62,3 +62,12 @@ Each register entry must contain:
 - **Approval record:** explicit reviewer or team decision.
 
 Every proof link must name its type.
+
+## Result rules
+
+- **Pass** requires every criterion in the entry to be observed.
+- **Fail** preserves the differing actual result and linked defect.
+- **Blocked** names the unavailable prerequisite and next action.
+- **Not run** states that no valid execution occurred.
+
+When a receipt contains both observed and missing criteria, split the entry or keep the overall result non-passing. Do not use "mostly complete" as a substitute for a result.
