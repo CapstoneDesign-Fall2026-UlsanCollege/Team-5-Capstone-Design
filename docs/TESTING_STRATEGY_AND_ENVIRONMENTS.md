@@ -112,3 +112,9 @@ Higher levels do not erase lower-level failures or expand beyond the tested crit
 Test valid and invalid signup, verification state, valid and invalid sign-in, refresh restoration, logout, recovery request, delivery, completed reset, and old-password rejection as separate criteria.
 
 Use disposable accounts and private credential entry. A request acknowledgement is not delivery, a signed-in page is not session restoration, and a reset form is not proof that the old password was invalidated.
+
+## Task strategy
+
+Use a unique task title and record subject, deadline, completion state, and other supported fields. Test required-field rejection, save, read, display, edit, completion, delete, and reload as distinct criteria.
+
+Compare named fields, not only counts. Identify whether persistence came from Local Preview or live storage, and retain failures after any workaround.
