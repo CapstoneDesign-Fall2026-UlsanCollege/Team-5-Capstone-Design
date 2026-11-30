@@ -80,3 +80,8 @@ Record the public URL, hosting deployment identifier, source commit SHA, deploym
 ## Privileged key boundary
 
 Service-role or equivalent privileged keys must never be shipped to the browser, committed, logged, or placed in screenshots. Client code uses only intended public configuration; privileged operations stay in controlled server-side boundaries.
+
+
+## Browser configuration criterion
+
+Record which public environment-variable names are present without recording values. Confirm missing configuration produces an explicit mode or safe failure. Local Preview must not be described as authenticated cloud behavior.
