@@ -110,3 +110,12 @@ Return to Account A after all Account B checks, reload, and confirm that the ori
 ## Local Preview distinction
 
 Local Preview can demonstrate input validation, task rendering, simulated completion, and browser-local reload behavior. It cannot establish authenticated Supabase persistence, row ownership, RLS read denial, update denial, or delete denial.
+
+
+## Task evidence privacy safeguards
+
+- Use disposable task content without personal or academic secrets.
+- Exclude emails, passwords, tokens, cookies, row keys, and private account identifiers.
+- Redact unrelated browser tabs, notifications, and account details.
+- Capture only the minimum evidence needed for the criterion.
+- Remove an exposed artifact and rotate any affected secret before continuing.
