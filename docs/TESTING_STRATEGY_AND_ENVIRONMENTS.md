@@ -46,3 +46,9 @@ Every current receipt should record:
 - limitation, owner, and next action.
 
 Unknown revision or environment fields must say **Unknown**, not disappear.
+
+## Unit tests
+
+Unit tests isolate functions, components, or state transitions using controlled inputs. They can establish deterministic behavior for the tested code at the recorded revision.
+
+They do not prove browser integration, deployment configuration, live Supabase responses, email delivery, migration state, RLS enforcement, or independent usability. Passing counts must be tied to their command, revision, and output receipt.
