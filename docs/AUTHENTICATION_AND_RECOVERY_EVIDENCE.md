@@ -175,3 +175,16 @@ Every receipt must identify Local Preview, mocked authentication, or live Supaba
 | Reset and old-password rejection | **Not run** |
 | Sanitized proof | **Pending** |
 | Next action | Run the complete credentialed sequence on one identified deployed revision. |
+
+
+## Authentication evidence matrix
+
+| Evidence ID | Criterion | Status | Evidence needed |
+|---|---|---|---|
+| AUTH-01 | Signup and validation | **Pending** | Identified-build request and validation receipt |
+| AUTH-02 | Verification state | **Pending** | Same-account verification receipt |
+| AUTH-03 | Sign-in | **Pending** | Valid and invalid sign-in results |
+| AUTH-04 | Session restoration | **Not run** | Refresh and protected-route recheck |
+| AUTH-05 | Logout | **Not run** | Session removal and route denial |
+| AUTH-06 | Recovery request and delivery | **Pending** | Request plus same-account delivery evidence |
+| AUTH-07 | Reset and old-password rejection | **Not run** | Completed reset sequence |
