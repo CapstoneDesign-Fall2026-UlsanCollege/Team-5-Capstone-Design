@@ -30,3 +30,20 @@ Repository files and historical receipts show substantial implementation and loc
 | Reset and old-password rejection | **Not run** | Complete same-account sequence |
 
 No row is upgraded by this documentation package.
+
+## Criterion dependency diagram
+
+```mermaid
+flowchart LR
+  S[Valid signup request] --> V[Verification state]
+  V --> L[Valid sign-in]
+  L --> R[Refresh restoration]
+  R --> O[Logout and route recheck]
+  L --> Q[Recovery request]
+  Q --> D[Email delivery]
+  D --> P[Completed reset]
+  P --> X[Old password rejected]
+  X --> N[New password accepted]
+```
+
+A later criterion does not retroactively prove an earlier one unless the same receipt records both.
