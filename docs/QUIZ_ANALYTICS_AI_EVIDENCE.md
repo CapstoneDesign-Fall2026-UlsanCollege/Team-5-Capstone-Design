@@ -19,3 +19,20 @@ No new product test is claimed by this documentation package.
 | Analytics update | **Pending** | Source and result trace |
 | AI quiz and tutor | **Pending** | Live-service receipt |
 | Trusted scoring and answer privacy | **Not run** | Server-side verification |
+
+
+## Evidence flow
+
+```mermaid
+flowchart LR
+  Q[Quiz request] --> C[Question content]
+  C --> A[Answer selection]
+  A --> T[Timer and submit]
+  T --> S[Score result]
+  S --> H[History and analytics]
+  Q --> G[AI generation path]
+  G --> V[Response validation]
+  V --> F[Fallback or accepted quiz]
+```
+
+A visible result does not by itself prove trusted scoring or live AI execution.
