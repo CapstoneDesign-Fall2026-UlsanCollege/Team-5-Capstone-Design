@@ -135,3 +135,12 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `TASK-03` | Same fields survive reload | Assisted/historical UI observations | Confirmed live backing mode |
 | `TASK-04` | Edit and completion persist | Automated and historical evidence | Current live read-back |
 | `TASK-05` | Delete removes only the selected task | Repository/test support | Current live result and owner check |
+
+## Data and RLS identifiers
+
+| ID | Criterion | Current evidence boundary | Next proof |
+|---|---|---|---|
+| `DATA-01` | Account B cannot read, update, or delete Account A's task | UI separation is not direct denial | Run three authenticated actions and recheck A |
+| `DATA-02` | Anonymous access follows intended policy | Static and automated support | Identified live project receipt |
+| `DATA-03` | Required migrations are applied in order | Repository files exist | Record live state for `009`, `010`, and `012` |
+| `DATA-04` | Browser/service fields match schema | Static reviews exist | Live save/read contract receipt |
