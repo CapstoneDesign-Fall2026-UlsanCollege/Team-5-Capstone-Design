@@ -182,3 +182,16 @@ A count copied into Markdown without the underlying output or run link is a summ
 | `HANDOFF-02` | Clean setup completes from written guide | Receipt template exists | Assign non-author maintainer |
 | `HANDOFF-03` | Reviewer can trace each release claim in three minutes | Navigation package exists | Timed reviewer trial |
 | `HANDOFF-04` | Team members explicitly approve release decision | No inferred sign-offs | Record individual decisions |
+
+## Limitation language
+
+Use direct, criterion-specific wording:
+
+- "Shows the UI result; does not establish the backing service."
+- "Confirms repository implementation; does not establish deployment."
+- "Confirms Account B's visible list; does not establish direct RLS denial."
+- "Confirms request acknowledgement; does not establish email delivery."
+- "Confirms local execution; does not establish production behavior."
+- "Tester received coaching, so the run is not independent."
+
+Avoid vague phrases such as "fully working" when only part of the path is evidenced.
