@@ -44,3 +44,9 @@ Account A and Account B roles should remain stable within a receipt while their 
 Test invalid email format, missing required fields, weak or mismatched password according to the implemented policy, and duplicate-account handling as separate cases.
 
 Record the expected validation source and actual message. A client-side rejection supports UI validation only; a server-side duplicate or policy response requires a live-service receipt.
+
+## AUTH-03 verification state
+
+Record whether the configured project requires email verification, the post-signup state, delivery result, verification action, and resulting account state.
+
+Do not store the verification link or code. A displayed "check your email" message is request acknowledgement, not proof that the message arrived or that verification completed.
