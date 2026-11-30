@@ -80,3 +80,8 @@ Change one field at a time, record the previous and updated value, reload, and c
 ## Delete criterion
 
 Delete a uniquely named disposable task, confirm its removal, reload, and confirm it does not return. Recheck counts and related views. A disappearance before reload does not establish persistence of deletion.
+
+
+## Reload persistence criterion
+
+Capture the task fields immediately before reload and again after a full reload. Compare title, subject, deadline, completion state, and count. State whether persistence is browser-local, mocked, or live-service backed.
