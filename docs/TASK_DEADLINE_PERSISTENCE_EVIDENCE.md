@@ -36,3 +36,8 @@ flowchart LR
 ```
 
 A later UI state does not retroactively establish a direct authorization result.
+
+
+## Environment boundary
+
+Every receipt records the date, operator, URL, browser, source revision, deployed revision, and active data mode. Unknown revisions remain **Unknown**. Local Preview, mocked storage, and live Supabase are named explicitly and are not treated as interchangeable.
