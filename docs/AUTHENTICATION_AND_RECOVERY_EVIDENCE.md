@@ -97,3 +97,9 @@ Delivery proves the provider message reached the test mailbox. It does not prove
 The user opens the recovery link privately, enters a new disposable password, submits the reset, and records only the visible completion state. Then sign out and sign in with the new password.
 
 A loaded reset form or success toast without a new-password sign-in check is incomplete. Browser password managers must not store the disposable credentials as part of the test.
+
+## AUTH-11 old-password rejection
+
+After a confirmed reset and sign-out, attempt sign-in with the old password privately. The expected result is rejection without revealing sensitive account state. Then confirm the new password still signs in.
+
+This criterion must occur after the same receipt's completed reset. An old-password failure caused by an unrelated account or typo is not valid evidence.
