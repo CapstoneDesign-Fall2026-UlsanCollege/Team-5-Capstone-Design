@@ -100,3 +100,18 @@ Each image caption states:
 6. explicit limitation.
 
 Example limitation: "Shows Account B's empty task list after reload; does not prove direct authenticated read, update, or delete denial."
+
+## Automated output receipts
+
+Store or link output with:
+
+- command or workflow name;
+- source revision;
+- runtime and environment;
+- test filter or suite scope;
+- pass, fail, skip, and total counts;
+- start or completion date;
+- operator; and
+- relevant limitations.
+
+A count copied into Markdown without the underlying output or run link is a summary, not complete proof.
