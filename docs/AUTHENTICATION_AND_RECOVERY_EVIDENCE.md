@@ -91,3 +91,9 @@ A neutral acknowledgement may be the correct security behavior even for unknown 
 Record whether a recovery message arrives within the agreed window, the receiving test mailbox context without its address, and the timestamp. Do not capture the message's private recipient, token, code, or full link.
 
 Delivery proves the provider message reached the test mailbox. It does not prove the link opens, the reset succeeds, or the old password stops working.
+
+## AUTH-10 completed password reset
+
+The user opens the recovery link privately, enters a new disposable password, submits the reset, and records only the visible completion state. Then sign out and sign in with the new password.
+
+A loaded reset form or success toast without a new-password sign-in check is incomplete. Browser password managers must not store the disposable credentials as part of the test.
