@@ -112,3 +112,9 @@ This criterion must occur after the same receipt's completed reset. An old-passw
 - Record expiration or single-use behavior only through an approved, controlled check.
 - Keep account enumeration messages neutral.
 - If sensitive data is exposed, remove the artifact from publication and rotate or revoke the underlying secret through the owning service.
+
+## Local Preview distinction
+
+Local Preview can demonstrate form layout, browser validation, navigation, and simulated state. It cannot establish Supabase account creation, provider email delivery, live session restoration, password reset, token invalidation, or protected database access.
+
+Every authentication screenshot or receipt must state whether Local Preview, mocked auth, or live Supabase was active.
