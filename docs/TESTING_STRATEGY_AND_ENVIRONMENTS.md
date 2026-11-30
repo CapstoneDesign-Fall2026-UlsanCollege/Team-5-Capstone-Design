@@ -70,3 +70,9 @@ They do not establish live provider availability, real session behavior, cloud p
 Local E2E tests drive a real browser against a locally served build. They can establish integration across browser routes, DOM interaction, local runtime services, and the configured local environment.
 
 The receipt must name whether services are mocked, Local Preview, or connected to a test project. Local E2E does not automatically establish the production deployment revision or production service behavior.
+
+## Live-service checks
+
+Live-service checks use an identified deployed or local build connected to the intended test service. They should record the service context without secrets, active revision, disposable data, request path, visible result, and returned or stored fields where safe.
+
+A live UI observation is still criterion-specific. Cloud save/read does not automatically prove cross-account denial, and a successful request does not prove every policy or migration.
