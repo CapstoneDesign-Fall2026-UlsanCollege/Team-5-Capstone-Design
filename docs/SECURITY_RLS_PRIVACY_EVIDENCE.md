@@ -139,3 +139,14 @@ If sensitive material is exposed, stop the run, remove the public artifact, revo
 | MIG-01 | Required migrations applied | **Pending** |
 | DEPLOY-01 | Deployed revision identified | **Unknown** |
 | PRIV-01 | Secrets and evidence privacy audit | **Pending** |
+
+
+## Security ownership matrix
+
+| Area | Evidence owner | Operator | Reviewer | Next action |
+|---|---|---|---|---|
+| Anonymous checks | Security owner to confirm | **Pending** | Non-author reviewer | Run approved live checks |
+| Authenticated isolation | Security owner to confirm | **Pending** | Non-author reviewer | Run read, update, delete, recheck |
+| Migrations | Database owner to confirm | **Pending** | Team reviewer | Record applied versions |
+| Deployment identity | Deployment owner to confirm | **Pending** | Team reviewer | Map build to source SHA |
+| Privacy audit | Documentation lead | **Pending** | Team reviewer | Review images, logs, and links |
