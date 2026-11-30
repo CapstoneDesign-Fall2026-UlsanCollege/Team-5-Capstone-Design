@@ -91,3 +91,9 @@ A successful screen does not prove refresh restoration, logout, or database auth
 6. Record any flash, redirect, or failure.
 
 This supports refresh restoration only; new-browser, expired-session, and multi-device behavior are separate.
+
+## Logout evidence checklist
+
+**Expected:** logout ends the active browser session, returns the user to the intended unauthenticated route, and prevents protected content from remaining usable after reload.
+
+Record the visible transition and protected-route recheck. Clearing only local UI state is not a complete pass when a provider session remains active.
