@@ -126,6 +126,8 @@ Smart Study Companion/
 
 ## Verification
 
+Use the [Testing Strategy and Environments](docs/TESTING_STRATEGY_AND_ENVIRONMENTS.md) to distinguish unit, static, mocked browser, local E2E, live-service, and independent evidence.
+
 | Check | Command or record | What it does not prove |
 |---|---|---|
 | Unit tests | `npm test` | A live Supabase save or browser session |
