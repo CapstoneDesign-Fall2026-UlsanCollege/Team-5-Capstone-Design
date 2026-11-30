@@ -41,3 +41,12 @@ A later UI state does not retroactively establish a direct authorization result.
 ## Environment boundary
 
 Every receipt records the date, operator, URL, browser, source revision, deployed revision, and active data mode. Unknown revisions remain **Unknown**. Local Preview, mocked storage, and live Supabase are named explicitly and are not treated as interchangeable.
+
+
+## Valid task creation criterion
+
+1. Sign in with a disposable Account A.
+2. Enter a unique title, selected subject, and deadline.
+3. Submit once and observe the resulting task.
+4. Record expected and actual title, subject, deadline, status, and count.
+5. Link sanitized proof or mark the criterion **Not run**.
