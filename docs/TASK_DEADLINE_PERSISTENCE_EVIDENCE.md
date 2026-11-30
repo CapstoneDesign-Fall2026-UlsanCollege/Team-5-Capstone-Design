@@ -90,3 +90,8 @@ Capture the task fields immediately before reload and again after a full reload.
 ## Account B UI separation criterion
 
 Sign out of Account A, sign in privately as Account B, reload the task view, and search for Account A's unique task. Record what B sees without exposing account identifiers. This UI observation does not establish direct database denial.
+
+
+## Direct read criterion
+
+Using Account B's ordinary authenticated session, attempt the approved direct read check for Account A's task identifier. Record request boundary, response status, returned row count, operator, and sanitized output. If this cannot be executed safely, mark **Not run**.
