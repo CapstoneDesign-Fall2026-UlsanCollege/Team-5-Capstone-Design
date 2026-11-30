@@ -75,3 +75,8 @@ Record the task before completion, perform the completion action once, and compa
 ## Edit criterion
 
 Change one field at a time, record the previous and updated value, reload, and compare the same task. Preserve the task identifier where safely observable. If edit is unavailable or fails, record **Fail** or **Blocked** with the exact next check.
+
+
+## Delete criterion
+
+Delete a uniquely named disposable task, confirm its removal, reload, and confirm it does not return. Recheck counts and related views. A disappearance before reload does not establish persistence of deletion.
