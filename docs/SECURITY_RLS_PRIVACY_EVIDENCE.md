@@ -105,3 +105,8 @@ Sanitized outputs may include status codes, safe identifiers, and minimal respon
 ## Data minimization criterion
 
 Use disposable accounts and synthetic records, retain only evidence needed for the criterion, and remove unnecessary identifiers. Do not broaden data collection merely to make a screenshot look complete.
+
+
+## Incident response note
+
+If sensitive material is exposed, stop the run, remove the public artifact, revoke or rotate the affected secret, inspect access history where available, and record a sanitized incident receipt. Never preserve a secret as evidence.
