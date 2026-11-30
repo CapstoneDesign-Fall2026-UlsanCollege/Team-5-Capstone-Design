@@ -76,3 +76,9 @@ The receipt must name whether services are mocked, Local Preview, or connected t
 Live-service checks use an identified deployed or local build connected to the intended test service. They should record the service context without secrets, active revision, disposable data, request path, visible result, and returned or stored fields where safe.
 
 A live UI observation is still criterion-specific. Cloud save/read does not automatically prove cross-account denial, and a successful request does not prove every policy or migration.
+
+## Independent reproduction
+
+Independent verification requires a non-author to follow written steps without verbal coaching. The receipt must record the tester login, environment, revision, help received, expected result, actual result, friction, and decision.
+
+A documentation author or assistant-operated run may support evidence preparation but cannot be relabeled as independent teammate reproduction.
