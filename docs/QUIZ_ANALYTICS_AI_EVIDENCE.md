@@ -116,3 +116,12 @@ A live Edge Function receipt identifies function name, deployed revision when kn
 ## Local Preview distinction
 
 Local Preview can demonstrate quiz layout, selection, navigation, seeded scoring, fallback UI, and analytics presentation. It cannot establish live AI generation, provider delivery, database persistence, account isolation, or trusted scoring.
+
+
+## Quiz and AI privacy safeguards
+
+- Exclude credentials, tokens, private emails, provider keys, and recovery data.
+- Use synthetic prompts and disposable quiz content.
+- Avoid publishing answer keys before an assessment boundary allows disclosure.
+- Caption screenshots with what they show and what they do not prove.
+- Remove exposed artifacts and rotate any affected secret.
