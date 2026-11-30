@@ -143,3 +143,9 @@ Provider availability, email delivery, token validity, expiration, single-use li
 | Recovery acknowledgement | Request accepted or safely neutral | Email delivery |
 | Reset success message | Visible completion state | Old-password invalidation |
 | Empty protected view | UI state | Direct authorization denial |
+
+## Local Preview distinction
+
+Local Preview can demonstrate form layout, browser validation, navigation, and simulated state. It cannot establish Supabase account creation, provider email delivery, live session restoration, password reset, token invalidation, or protected database access.
+
+Every receipt must identify Local Preview, mocked authentication, or live Supabase explicitly.
