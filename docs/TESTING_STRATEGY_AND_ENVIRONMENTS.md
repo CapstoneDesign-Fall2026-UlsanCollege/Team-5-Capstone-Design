@@ -19,3 +19,12 @@ A test result is valid only for the identified criterion, environment, revision,
 - [Project status and roadmap register](STATUS_AND_ROADMAP_REGISTER.md)
 - [Week 12 verification matrix](week_12/MVP_VERIFICATION_MATRIX.md)
 - [Week 12 Playwright report](week_12/PLAYWRIGHT_E2E_REPORT.md)
+
+## Result labels
+
+- **Pass:** every stated acceptance criterion was observed in the identified environment.
+- **Fail:** at least one criterion produced a repeatable result different from expected.
+- **Blocked:** the check could not proceed because a named prerequisite or external dependency was unavailable.
+- **Not run:** no valid execution occurred.
+
+A partial observation must list the satisfied criterion and keep every unverified criterion explicit.
