@@ -3,97 +3,218 @@
 **Team:** Team 5 — Smart Study Companion  
 **Week:** 13  
 **Date:** November 26, 2026  
-**Repository:** [Team-5-Capstone-Design](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design)  
-**Code on `main`:** merged from `feature/manual-time-schedule-and-improvements` in pull request #91 (`f5dcc8c`); sidebar order is commit `223ab15`  
-**MVP Core Gate (`main`):** **NO-GO — Pending Live Security and Release Verification** (preserved unchanged from Week 12)  
-**Week 13 code status:** In the repository on `main`. **Live Supabase migrations (`014`, `015`) and live 2-account E2E remain `NOT RUN`.**
+**Last Updated:** December 1, 2026  
 
----
+**Repository:** [Team-5-Capstone-Design](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design)
 
-## 1. This Week's Goal
+**MVP Core Gate:** NO-GO — Pending Live Security and Release Verification.
 
-Following the Week 12 bridge plan, Week 13 delivered the post-MVP usability and planning enhancements. That code is on `main` through pull request #91. The Week 12 release gate stays NO-GO, and live database checks stay not run:
+**Week 13 Feature Status:** Merged into `main` through PR #91 (`f5dcc8c`).
 
-1. Protect students against accidental subject deselection with an accessible confirmation dialog and Supabase rollback safety.
-2. Reorder sidebar navigation so **Subjects & University** sits first, **Dashboard** stays second and remains the default post-login route, and **Study Tasks** sits third. **Time Schedule** sits between **Quiz Practice & Results** and **AI Tutor**. Quiz internals stay unchanged.
-3. Support optional multiline **Task Description / Details** (up to 1,000 characters) across forms, task cards, search, and Supabase schema (`014`).
-4. Deliver a manual **Time Schedule & Study Planner** (`015`) with Daily & Weekly views, overview stats, recurring schedules, overlap conflict warnings, single-occurrence vs full-series actions, completion/undo, and full responsive Light/Dark support.
+## This week's goal
 
----
+What did your team try to improve this week?
 
-## 2. Work Completed
+> Improve Smart Study Companion's usability, navigation, study task management, and manual study planning while strengthening testing evidence, documentation, and independent handoff readiness.
+>
+> Complete personal verification of the current application without changing the existing MVP release gate or claiming unverified live database and security results.
 
-### Feature 1 — Subject Deselection Confirmation Dialog (`public/index.html`, `public/app.js`, `src/services/subjects.js`)
-- Kept selecting unselected subject cards immediate (`aria-checked="true"`).
-- Triggered accessible modal `#subject-remove-modal` (`Remove Subject?`) whenever clicking or pressing `Enter`/`Space` on an already-selected card, explaining clearly that existing study tasks, quiz history, and progress will not be deleted.
-- Added keyboard `Escape` / backdrop / Close dismissal, `Tab`/`Shift+Tab` focus trapping, focus return to the re-rendered card, double-click prevention (`Removing...`), Supabase synchronization via `saveStudentSubjects`, and automatic selection rollback with an error toast on save failure.
+## What we committed to do
 
-### Feature 2 — Reordered Sidebar Navigation (`public/index.html`, `public/app.js`)
-- Reordered `.side-nav` identically for desktop and the mobile drawer. Dashboard remains the default post-login route. Unfinished onboarding opens Subjects.
-  1. `Subjects & University` (`#subjects`)
-  2. `Dashboard` (`#dashboard` — default post-login route)
-  3. `Study Tasks` (`#tasks`)
-  4. `Study Analytics` (`#analytics`)
-  5. `Quiz Practice & Results` (`#quiz` — internal quiz experience unchanged)
-  6. `Time Schedule` (`#schedule`)
-  7. `AI Tutor` (`#ai-tutor`)
+### Feature Development
 
-### Feature 3 — Optional Task Description / Details (`014_task_description.sql`, `src/services/tasks.js`, `public/index.html`, `public/app.js`)
-- Added optional multiline `<textarea>` labeled `Task Description / Details` (`maxlength="1000"`, placeholder, live `0 / 1000` counter) to both `#task-form` and Quick Add `#create-task-form`.
-- Safely rendered escaped multiline notes inside `.task-copy` with a `Show more` / `Show less` clamp toggle on long entries, full search matching, editing/clearing support, and missing-column backward compatibility.
+- [x] Implement subject deselection confirmation to prevent accidental removal.
+- [x] Preserve existing task and quiz history during subject deselection.
+- [x] Reorder sidebar navigation for improved usability.
+- [x] Keep Dashboard as the default post-login page.
+- [x] Add optional Task Description / Details with a 1,000-character limit.
+- [x] Support task description creation, editing, display, and search.
+- [x] Implement manual Time Schedule and Study Planner.
+- [x] Implement Daily and Weekly schedule views.
+- [x] Implement schedule creation, editing, deletion, completion, and undo.
+- [x] Implement recurring schedule functionality.
+- [x] Implement schedule conflict detection and confirmation.
+- [x] Support responsive Light Mode and Dark Mode layouts.
+- [x] Prepare database migrations and rollback scripts for new features.
+- [x] Merge Week 13 feature improvements into `main`.
 
-### Feature 4 — Manual Time Schedule & Study Planner (`015_time_schedules.sql`, `src/lib/time-schedule.js`, `src/services/schedules.js`, `src/time-schedule-ui.js`, `public/time-schedule.css`)
-- Built Daily Summary metrics (`Today's Activities`, `Planned Study Time Today`, `Completed Today`, `Upcoming Session`), **Daily View** (chronological timeline + current/upcoming highlight), **Weekly View** (Mon–Sun desktop grid + prev/next week + `Today` button + mobile stacked layout), and encouraging empty state (`Your schedule is empty` + `Add Schedule` button).
-- Implemented manual creation/editing across all 8 required activity types (`Study Session`, `Assignment`, `Exam Preparation`, `Quiz Practice`, `Revision`, `Break`, `Personal Activity`, `Other`) and 4 repeat modes (`Does not repeat`, `Every day`, `Every week`, `Selected weekdays` + optional repeat end date).
-- Added overlap conflict detection (`#schedule-conflict-modal` letting the student adjust or save anyway without overwriting), completion/undo toggling, and recurring single-occurrence vs entire-series edit & delete flows (`study_schedule_exceptions`).
+### Automated Testing
 
----
+- [x] Complete Vite production build verification — PASS.
+- [x] Verify frontend and backend mirror synchronization — PASS, 0 differences.
+- [x] Complete Vitest unit testing — 105/105 PASS.
+- [x] Complete local PGlite database testing — 7/7 PASS.
+- [x] Complete Python project structure and schema testing — 11/11 PASS.
+- [x] Complete AI Quiz static testing — 4/4 PASS.
+- [x] Complete mocked Desktop Chrome Playwright testing — 10/10 PASS.
+- [x] Complete mocked Mobile Chrome Playwright testing — 4/4 PASS.
+- [x] Capture 12 feature before-and-after screenshots.
+- [ ] Complete full credentialed live Playwright verification.
+- [ ] Complete live two-account DATA-01 RLS verification.
 
-## 3. Database & Security Verification
+### Personal UI/UX Verification
 
-- **Added SQL Migrations & Rollbacks (mirrored to `Backend/supabase/migrations/`):**
-  - [`014_task_description.sql`](../../supabase/migrations/014_task_description.sql) / [`014_task_description_down.sql`](../../supabase/rollbacks/014_task_description_down.sql) — nullable `tasks.description`, `<= 1000` check constraint, inherits `tasks` per-student RLS.
-  - [`015_time_schedules.sql`](../../supabase/migrations/015_time_schedules.sql) / [`015_time_schedules_down.sql`](../../supabase/rollbacks/015_time_schedules_down.sql) — `study_schedules`, `study_schedule_exceptions`, qualified `study_schedules.subject_id` enrollment validation via RLS & helper functions, historical subject preservation on updates, `end_time > start_time`, `updated_at` triggers, and `anon` revocation.
-- **PGlite Local PostgreSQL WASM (`tests/db/time-schedule.db.test.js` + `ai-tutor.db.test.js`):** **7 / 7 PASS** covering idempotency, 2-student RLS isolation, unowned subject blocking, constraint enforcement, exception cascading, and clean rollbacks.
-- **Live Cloud Supabase Application:** **NOT RUN** (migrations `009`, `010`, `012`, `013`, `014`, `015` and `DATA-01` 2-account live checks remain open on live Supabase).
-- **AI Tutor schema the app uses:** `supabase/migrations/013_ai_tutor.sql` (`ai_tutor_conversations`, `ai_tutor_messages`, `ai_tutor_learning_sessions`, `ai_tutor_usage_quotas`). Sumit's proposed model in `docs/week_12/AI tutor DB model.md` (`ai_conversations`, `ai_messages`, `ai_usage_quotas`, `ai_saved_notes`) is a separate proposal and is **not applied**. A clean database starts with `supabase/setup_all.sql` (`001`–`010`), then `011_study_streak_analytics.sql`, `012_quiz_difficulty_and_repetition.sql`, `013_ai_tutor.sql`, `014_task_description.sql`, and `015_time_schedules.sql`. Live application of the pending migrations is still **NOT RUN**.
+- [x] Verify navigation across all seven application pages.
+- [x] Verify mobile responsiveness at 390 × 844 px.
+- [x] Verify desktop responsiveness at 1440 × 900 px.
+- [x] Verify mobile Light Mode and Dark Mode readability.
+- [x] Verify subject deselection and cancellation interactions.
+- [x] Verify existing task and quiz history preservation.
+- [x] Verify Time Schedule creation, editing, completion, and undo.
+- [x] Verify Daily View and Weekly View.
+- [x] Verify schedule persistence after page refresh.
+- [x] Verify schedule deletion and cancellation.
+- [x] Verify schedule conflict detection.
+- [x] Verify Adjust Schedule and Save Anyway interactions.
+- [x] Record initial failures and successful retest results.
+- [x] Publish personal UI/UX verification evidence in Issue #115.
+- [x] Create separate bug issues #116 and #117.
+- [x] Classify intentional floating enrollment panel behavior as not a bug.
+- [x] Record personal UI/UX testing environment.
+- [ ] Confirm exact tested deployment commit SHA.
+- [ ] Complete independent UI-readability handoff retrial with Prince Karki.
 
----
+### Database and Release Verification
 
-## 4. Automated & Visual Testing Summary
+- [x] Prepare `014_task_description.sql` and rollback script.
+- [x] Prepare `015_time_schedules.sql` and rollback script.
+- [x] Verify local database constraints and RLS behavior using PGlite.
+- [x] Verify local two-student data isolation.
+- [x] Verify local schedule subject ownership validation.
+- [x] Verify local schedule exception cascading.
+- [ ] Reconcile live Supabase migration application with deployment evidence.
+- [ ] Complete live database security verification.
+- [ ] Confirm official course Vercel deployment and active commit SHA.
+- [ ] Collect final team release sign-offs.
 
-| Check | Outcome | Scope / Notes |
+## Evidence links
+
+If it is not linked, it does not count.
+
+| Evidence | Link |
+|---|---|
+| Week 13 feature implementation PR | [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91) |
+| Merged feature commit | [Commit f5dcc8c](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/f5dcc8c) |
+| Sidebar navigation improvement | [Commit 223ab15](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/223ab15) |
+| Subject dropdown contrast issue | [Issue #84](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/84) |
+| Personal mobile and desktop UI/UX verification | [Issue #115](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| Schedule subject validation bug | [Issue #116](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116) |
+| AI Tutor mobile placeholder clipping bug | [Issue #117](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117) |
+| Feature implementation and testing report | [Improvements and Time Schedule Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md) |
+| Feature before-and-after screenshots | [Visual Evidence](../time_schedule/Evidence/) |
+| Personal mobile Dark Mode evidence | [Issue #115 — Main verification report](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| Personal mobile Light Mode evidence | [Issue #115 — Verification comments](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| Personal desktop verification evidence | [Issue #115 — Verification comments](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| Task description database migration | [014_task_description.sql](../../supabase/migrations/014_task_description.sql) |
+| Task description rollback | [014_task_description_down.sql](../../supabase/rollbacks/014_task_description_down.sql) |
+| Time Schedule database migration | [015_time_schedules.sql](../../supabase/migrations/015_time_schedules.sql) |
+| Time Schedule rollback | [015_time_schedules_down.sql](../../supabase/rollbacks/015_time_schedules_down.sql) |
+| Current AI Tutor database schema | [013_ai_tutor.sql](../../supabase/migrations/013_ai_tutor.sql) |
+| Proposed AI Tutor database model | [AI Tutor DB Model — Proposal Only](../week_12/AI%20tutor%20DB%20model.md) |
+| Local database testing | [Time Schedule DB Tests](../../tests/db/time-schedule.db.test.js) |
+| Automated UI regression testing | [Improvements and Schedule E2E Tests](../../tests/e2e/improvements-schedule.spec.js) |
+| Previous automation QA report | [Prabin's Week 12 QA Report](../week_12/Prabin-Rai-Automation-Repair-Report.md) |
+| Previous independent QA report | [Prince's Week 12 QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md) |
+| Live application used for personal UI/UX testing | [Smart Study Companion](https://team-5-capstone-design-761v.vercel.app/) |
+| Official deployment decision | [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59) |
+| Existing codebase area map / ownership audit | [Current AI_use-and-code-ownership-audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/08b7099487496444714f665fae7068c196858b2e/docs/week_10/AI_USE_AND_CODE_OWNERSHIP_AUDIT.md)|
+| Independent handoff retrial | PENDING — Reviewer results not yet recorded |
+
+### Testing Results Summary
+
+| Verification | Result | Scope |
 |---|---|---|
-| `npm run build` | **PASS** (`172ms`) | Multi-entry Vite production bundle |
-| Mirror diff (`src` ↔ `public/src` ↔ `Backend`) | **PASS** (`0` diffs) | All frontend/backend mirrors synchronized |
-| `npx vitest run` | **105 / 105 PASS** (`13` files) | Pure schedule engine, task validation, & service unit checks (mocked `supabase.js`) |
-| `node --test tests/db/ai-tutor.db.test.js tests/db/time-schedule.db.test.js` | **7 / 7 PASS** | Real local Postgres WASM RLS, constraints, & rollbacks |
-| `python3 tests/run_tests.py` & `tests/test_ai_quiz.py` | **11 / 11** + **4 / 4 PASS** | Project structure, schema, & AI quiz static checks |
-| Playwright `Desktop Chrome` (`ui-regression-mocked.spec.js` + `improvements-schedule.spec.js`) | **10 / 10 PASS** | Non-cloud mocked Supabase routes across Desktop + 7 responsive viewports |
-| Playwright `Mobile Chrome (Pixel 5)` (`improvements-schedule.spec.js`) | **4 / 4 PASS** | Mobile drawer nav, modals, Time Schedule Light/Dark overflow |
-| Visual Before/After Evidence | **12 PNGs verified** | Saved in [`docs/time_schedule/Evidence/`](../time_schedule/Evidence/) |
-| Live Credentialed Supabase E2E (`auth`, `onboarding`, `tasks`, `rls-isolation`) & Live `e2e_runner.py` HTTP probe | **NOT RUN** | Sandbox network blocked / awaiting team live deployment |
+| Vite production build | PASS | Production bundle |
+| Code mirror synchronization | PASS — 0 differences | Source mirrors |
+| Vitest | 105/105 PASS | Unit and mocked service testing |
+| PGlite database tests | 7/7 PASS | Local PostgreSQL WASM |
+| Python structure and schema tests | 11/11 PASS | Static verification |
+| Python AI Quiz tests | 4/4 PASS | Static verification |
+| Desktop Chrome Playwright | 10/10 PASS | Mocked Supabase environment |
+| Mobile Chrome Playwright | 4/4 PASS | Mocked Supabase environment |
+| Feature screenshot evidence | 12 PNGs | Before-and-after verification |
+| Personal mobile UI/UX verification | PASS with observations | 390 × 844 px |
+| Personal desktop UI/UX verification | PASS for tested scenarios | 1440 × 900 px |
+| Subject deselection and cancellation | PASS | Tested interactions |
+| Existing task and quiz preservation | PASS | Inspected records |
+| Schedule preservation during subject removal | NOT RUN | Separate preservation scenario |
+| Schedule subject validation | Initial FAIL → Retest PASS | Issue #116 |
+| Time Schedule interactions | PASS | Tested manual scenarios |
+| Schedule refresh persistence | PASS | Personal live UI verification |
+| Schedule conflict handling | PASS | Adjust Schedule and Save Anyway |
+| AI Tutor placeholder readability | FAIL — Minor | Issue #117 |
+| Live Supabase migration verification | Pending evidence reconciliation | Live cloud |
+| Live credentialed Playwright | NOT RUN | Full live E2E suite |
+| Live two-account DATA-01 | NOT RUN | Live RLS isolation |
+| Independent UI-readability handoff retrial | PENDING | Prince Karki |
+| Official deployment commit SHA | PENDING | Release verification |
 
----
+Local, mocked, and personal UI verification results do not replace live credentialed E2E or two-account security verification.
 
-## 5. Week 13 Individual Contributions — One Row per Member
+## Individual contribution entries — one row per student
 
-| Member | GitHub login | What they did in Week 13 | Evidence links | Verification status |
-|---|---|---|---|---|
-| **Nabin Khadka** | `liftupkhadka555-spec` | Designed and implemented all 4 Week 13 feature enhancements on branch `feature/manual-time-schedule-and-improvements`: custom Subject Removal Confirmation modal (`#subject-remove-modal`) with Supabase sync & error rollback; reordered sidebar navigation (`Subjects & University` first, `Dashboard` second as the default post-login route, `Study Tasks` third, `Quiz Practice & Results` fifth, `Time Schedule` between Quiz and `AI Tutor`, quiz internals unchanged); optional 1,000-char `Task Description / Details` (`014` SQL migration + rollback, UI forms, escaped multiline rendering & search); and manual `Time Schedule` planner (`015` SQL migration + rollback, pure recurrence/conflict engine `time-schedule.js`, service CRUD `schedules.js`, Daily/Weekly/mobile UI `time-schedule-ui.js`). Authored Vitest (`105/105`), PGlite PostgreSQL WASM (`7/7`), and mocked Playwright Desktop/Mobile suites (`14/14`), captured 12 before/after screenshots, and authored Week 13 + feature reports (`docs/week_13/`, `docs/time_schedule/`). | Branch `feature/manual-time-schedule-and-improvements` (`d7a80af`, `bb866c4`, `9eb04d5`, `647acee`); [Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md); [Evidence](../time_schedule/Evidence/); [`014`](../../supabase/migrations/014_task_description.sql); [`015`](../../supabase/migrations/015_time_schedules.sql); [`time-schedule.db.test.js`](../../tests/db/time-schedule.db.test.js); [`improvements-schedule.spec.js`](../../tests/e2e/improvements-schedule.spec.js) | **Local tests & screenshots verified (`PASS`); PR review & live Supabase deploy pending** |
-| **Sumit Adhikari** | `adronnie` | Wrote the proposed AI Tutor PostgreSQL model for the `013` slot. That model is **not applied** and is not the schema the app uses. The app uses `supabase/migrations/013_ai_tutor.sql`. Live migrations `009`, `010`, `012`, `013`, `014`, and `015`, and two-account `DATA-01`, remain **NOT RUN**. **Reporter** of Issue #84: tested Add a Study Task in light and dark mode, found the dark-mode subject dropdown contrast problem, and opened the issue. **Implemented by:** Nabin Khadka. Week 13 review of `014` and `015` is still pending. | [`AI tutor DB model`](../week_12/AI%20tutor%20DB%20model.md); [Issue #84](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/84); [`013_ai_tutor.sql`](../../supabase/migrations/013_ai_tutor.sql); [`014`](../../supabase/migrations/014_task_description.sql); [`015`](../../supabase/migrations/015_time_schedules.sql) | **PENDING** |
-| **Prabin Rai** | `RaiPrabin697` | Automation QA reviewer target for new Vitest, PGlite, and Playwright E2E regression suites (`improvements-schedule.spec.js`) and live credentialed E2E execution. | [`docs/week_12/Prabin-Rai-Automation-Repair-Report.md`](../week_12/Prabin-Rai-Automation-Repair-Report.md) | **PENDING** |
-| **Prince Karki** | `princekark` | Independent QA verification target for live credentialed Task Descriptions, Subject Removal sync, and Time Schedule E2E flows. | [`docs/week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md`](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md) | **PENDING** |
-| J.N. Taj Oli (`jn-oli`) | Personally performed mobile and desktop UI/UX verification using Chrome DevTools at 390 × 844 px and 1440 × 900 px. Verified navigation, Dark and Light Mode readability, subject deselection and cancellation, task and quiz data preservation, Time Schedule creation, editing, completion, undo, deletion, refresh persistence, and conflict dialog interactions. Recorded the initial subject validation failure, successful retest, and remaining UI observations. Testing evidence published. Independent handoff retrial remains pending. | [Issue #115 — Verification and Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+Keep this section inside the single shared team report. Each student must enter their own row: one sentence describing the contribution and at least one evidence link.
 
----
-
-## 6. Open Blockers, Risks & Bridge Tasks Before Merging to `main`
-
-| Action Item | Owner | Current Status |
+| Student | What they did | Evidence link |
 |---|---|---|
-| Week 13 feature code on `main` (pull request #91, `f5dcc8c`). Week 12 release gate stays NO-GO | Team 5 | **MERGED** |
-| Apply migrations (`009`, `010`, `012`, `013`, `014`, `015`) in order on live Supabase after admin authorization | Nabin / Sumit | **NOT RUN** |
-| Run live 2-account `DATA-01` RLS verification covering `tasks.description`, `study_schedules`, and `study_schedule_exceptions` | Sumit / Prince / Prabin | **NOT RUN** |
-| Execute full credentialed Playwright live run (`24` core + Week 13 feature specs) + manual Desktop/Mobile Light/Dark spot-check | Prabin / Prince / J.N. Taj | **NOT RUN** |
-| Update official course Vercel deployment & verify active commit SHA (`Issue #59`) + collect `5/5` sign-offs | Nabin / All Team 5 | **BLOCKED / PENDING** |
+| Nabin Khadka (`liftupkhadka555-spec`) | Designed and implemented the four Week 13 feature improvements covering subject removal confirmation with Supabase rollback safety, reordered navigation, optional task descriptions, and manual Time Schedule with recurrence and conflict handling, prepared migrations and rollback scripts, authored automated tests achieving 105/105 Vitest, 7/7 PGlite, and 14/14 mocked Playwright passes, captured 12 visual evidence screenshots, and merged the feature implementation into main. | [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91); [Feature Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md); [Evidence](../time_schedule/Evidence/); [Migration 014](../../supabase/migrations/014_task_description.sql); [Migration 015](../../supabase/migrations/015_time_schedules.sql) |
+| Sumit Adhikari (`adronnie`) | Prepared the proposed AI Tutor database model and reported the dark-mode subject dropdown contrast issue, while review of the new database migrations and live two-account security verification remain pending; the proposed database model is not the schema currently used by the application. | [AI Tutor DB Model](../week_12/AI%20tutor%20DB%20model.md); [Issue #84](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/84); [Active AI Tutor Schema](../../supabase/migrations/013_ai_tutor.sql) |
+| Prabin Rai (`RaiPrabin697`) | Assigned to independently review the Week 13 automated regression suites and execute live credentialed browser testing, with personal Week 13 execution evidence and results still pending confirmation. | [Previous Automation QA Report](../week_12/Prabin-Rai-Automation-Repair-Report.md); [Week 13 E2E Test Suite](../../tests/e2e/improvements-schedule.spec.js) |
+| Prince Karki (`princekark`) | Assigned to independently verify live task descriptions, subject removal synchronization, Time Schedule interactions, and the unfinished UI-readability handoff retrial, with independent Week 13 results and supporting evidence still pending confirmation. | [Previous Automated QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md); [Issue #115 — Independent Handoff Retrial](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| J.N. Taj Oli (`jn-oli`) | Personally completed mobile and desktop UI/UX verification using Chrome DevTools on an ASUS Zenbook running Windows 11 at 390 × 844 px and 1440 × 900 px, verified navigation, Light and Dark Mode readability, subject deselection and cancellation, task and quiz preservation, Time Schedule creation, editing, completion, undo, deletion, refresh persistence, and conflict dialog interactions, published testing evidence, documented an initial subject validation failure with successful retest, and created two separate bug issues while independent handoff retrial remains pending. | [Issue #115 — Personal Verification and Evidence](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115); [Issue #116 — Schedule Subject Validation](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116); [Issue #117 — AI Tutor Placeholder](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117) |
+
+## Blockers or risks
+
+| Blocker/risk | Owner | Next action |
+|---|---|---|
+| MVP release gate remains NO-GO | Team 5 | Complete outstanding live security and release verification before changing the release decision. |
+| Live application status of migrations 009, 010, 012, 013, 014, and 015 requires evidence reconciliation | Nabin / Sumit | Record actual migration application status and supporting live database evidence. |
+| Live two-account DATA-01 RLS verification remains NOT RUN | Sumit / Prince / Prabin | Verify that two separate student accounts cannot access or modify each other's data. |
+| Full credentialed live Playwright verification remains NOT RUN | Prabin / Prince | Execute the required 24 core browser cases and applicable Week 13 feature tests. |
+| Official course deployment and active commit SHA remain unconfirmed | Nabin | Confirm the official Vercel deployment, deployed commit, and deployment evidence through Issue #59. |
+| Schedule creation initially rejected a reselected subject | Nabin / Sumit | Investigate possible enrollment synchronization behavior and perform regression testing under Issue #116. |
+| AI Tutor input placeholder is partially clipped on mobile | J.N. Taj Oli | Improve placeholder readability and perform responsive regression testing under Issue #117. |
+| AI Tutor displayed 30/30 requests despite a previously reported backend limit of 100 | Nabin / J.N. Taj Oli | Verify whether the displayed quota matches the active backend configuration and deployment. |
+| Independent UI-readability handoff retrial remains incomplete | Prince / J.N. Taj Oli | Prince independently performs the retrial and records actual results and feedback in Issue #115. |
+| Current codebase ownership audit link is missing from this report | Team 5 | Add the current ownership audit link and update it if responsibilities changed. |
+| Final release sign-offs remain pending | All Team 5 members | Record final team approval after required verification is completed. |
+
+## Decision record
+
+Record only decisions that change scope, approach, ownership, or the next plan.
+
+| Decision | Why we chose it | Owner | Evidence / Issue link |
+|---|---|---|---|
+| Introduce subject deselection confirmation | Prevent accidental subject removal and preserve existing student records. | Nabin | [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91) |
+| Reorder sidebar navigation while retaining Dashboard as the default post-login route | Improve the academic workflow without changing the internal quiz experience. | Nabin | [Commit 223ab15](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/223ab15) |
+| Make task descriptions optional with a 1,000-character limit | Allow students to record additional task information without making task creation unnecessarily complicated. | Nabin | [Migration 014](../../supabase/migrations/014_task_description.sql) |
+| Implement manual Time Schedule with recurring activities and conflict warnings | Support personal study planning while allowing students to decide whether overlapping activities are acceptable. | Nabin | [Time Schedule Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md) |
+| Retain the floating Save & Continue to Dashboard panel | The floating panel intentionally provides continuous access to the enrollment save action and no functional failure was confirmed. | J.N. Taj Oli | [Issue #115](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| Track confirmed bugs in separate issues | Preserve the personal verification record while assigning confirmed defects their own investigation and regression testing requirements. | J.N. Taj Oli | [Issue #116](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116); [Issue #117](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117) |
+| Keep personal verification and independent handoff retrial separate | Personal testing does not replace independent reviewer evidence. | J.N. Taj Oli / Prince | [Issue #115](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
+| Retain the active AI Tutor schema instead of treating the proposed model as deployed | Avoid incorrectly claiming that an unapplied database proposal is part of the live application. | Sumit / Nabin | [Active AI Tutor Migration](../../supabase/migrations/013_ai_tutor.sql); [Proposed Model](../week_12/AI%20tutor%20DB%20model.md) |
+| Preserve the Week 12 MVP NO-GO decision | Passing local, mocked, and personal UI tests does not establish live security or unconditional release readiness. | Team 5 | [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59) |
+| Keep Week 13 enhancements separate from the frozen MVP release gate | Avoid expanding the original MVP promise or claiming release readiness based on post-MVP improvements. | Team 5 | [Week 13 Feature PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91) |
+
+## Next week's bridge task
+
+### Week 14 — Final Verification and Presentation Readiness
+
+- Reconcile the live Supabase migration records with actual deployment evidence.
+- Complete outstanding live two-account DATA-01 RLS verification.
+- Execute the required live credentialed Playwright regression tests.
+- Record actual PASS, FAIL, and NOT RUN results without treating mocked tests as live verification.
+- Complete Prince Karki's independent UI-readability handoff retrial.
+- Record independent reviewer feedback and any assistance required.
+- Investigate the schedule subject validation error in Issue #116.
+- Resolve or document the AI Tutor placeholder clipping issue in Issue #117.
+- Verify the active AI Tutor request quota configuration.
+- Confirm the official course Vercel deployment and exact tested commit SHA.
+- Finalize README, Setup Guide, Architecture Sketch, and codebase ownership audit.
+- Verify final handoff documentation and evidence links.
+- Prepare the final presentation and application demonstration.
+- Complete the final team demonstration rehearsal.
+- Record the final team MVP approval decision based on actual verification results.
+- Avoid introducing unnecessary new features before the final presentation.
+
+**Bridge Goal:** Enter Week 14 with a stable demonstration build, accurate testing evidence, completed handoff verification, clearly documented limitations, and an evidence-based final release decision.
