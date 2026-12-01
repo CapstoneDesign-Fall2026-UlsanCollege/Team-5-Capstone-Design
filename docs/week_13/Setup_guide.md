@@ -191,7 +191,7 @@ Local Preview, mocked tests, and successful builds must not be presented as proo
 
 ### Current area map / AI Use and Code Ownership Audit
 
-- [AI Use and Code Ownership Audit](../templates/ai-use-and-code-ownership-audit.md)
+- [Existing AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/08b7099487496444714f665fae7068c196858b2e/docs/week_10/AI_USE_AND_CODE_OWNERSHIP_AUDIT.md)
 - [Architecture and Data Flow Register](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/main/docs/CURRENT_ARCHITECTURE_AND_DATA_FLOW.md)
 - [Contribution Ledger](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/main/docs/CONTRIBUTION_LEDGER.md)
 - [Testing Strategy and Environments](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/main/docs/TESTING_STRATEGY_AND_ENVIRONMENTS.md)
