@@ -7,9 +7,11 @@
 
 **Repository:** [Team-5-Capstone-Design](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design)
 
-**MVP Core Gate:** NO-GO — Pending Live Security and Release Verification.
+**MVP Core Gate:** **NO-GO — Pending Live Security and Release Verification.**
 
-**Week 13 Feature Status:** Merged into `main` through PR #91 (`f5dcc8c`). Additional AI Tutor mobile placeholder readability fix completed, verified, peer reviewed, and merged through PR #119.
+**Scope Boundary & Feature Freeze:** All four Week 13 enhancements (subject removal confirmation/rollback, sidebar navigation reordering, optional task descriptions, and manual Time Schedule) are formally classified as **Post-MVP** enhancements outside the approved frozen MVP final-demo promise (`docs/FINAL_ROADMAP.md`). Their implementations remain in the codebase, **further feature expansion is paused**, and post-MVP work does not alter the frozen MVP release gate.
+
+**Week 13 Feature Status:** Post-MVP enhancements were merged into `main` through PR #89 (`df712c5`), PR #90 (`3820ff0`), and PR #91 (`f5dcc8c`). Subsequent targeted bug fixes merged via PR #119 (`2e80402`, AI Tutor mobile placeholder) and PR #121 (`719453b`, Issues #96, #97, #101). Active Vercel deployed commit SHA remains **UNKNOWN — Vercel deployment evidence required**.
 
 ## This week's goal
 
@@ -21,22 +23,42 @@ What did your team try to improve this week?
 
 ## What we committed to do
 
-### Feature Development
+### Feature Development (Classified as Post-MVP — Feature Expansion Paused)
 
-- [x] Implement subject deselection confirmation to prevent accidental removal.
-- [x] Preserve existing task and quiz history during subject deselection.
-- [x] Reorder sidebar navigation for improved usability.
+| Enhancement | Classification | Status |
+|---|---|---|
+| Subject removal confirmation and rollback | **Post-MVP** | Implemented & merged (retained in codebase; outside frozen MVP gate) |
+| Sidebar navigation reordering (`Subjects & University`, `Dashboard`, `Study Tasks`, ...) | **Post-MVP** | Implemented & merged via PR #91 (`f5dcc8c`) |
+| Optional task description (1,000-character limit) | **Post-MVP** | Implemented & merged (`014_task_description.sql` local; live parity pending) |
+| Manual Time Schedule, recurrence, and conflict handling | **Post-MVP** | Implemented & merged (`015_time_schedules.sql` local; live parity & RLS pending) |
+
+Further feature expansion is **paused** per professor feedback; existing implementations are preserved in the repository without altering the approved frozen MVP scope.
+
+- [x] Implement subject deselection confirmation to prevent accidental removal *(Post-MVP)*.
+- [x] Preserve existing task and quiz history during subject deselection *(Post-MVP)*.
+- [x] Reorder sidebar navigation for improved usability *(Post-MVP)*.
 - [x] Keep Dashboard as the default post-login page.
-- [x] Add optional Task Description / Details with a 1,000-character limit.
-- [x] Support task description creation, editing, display, and search.
-- [x] Implement manual Time Schedule and Study Planner.
-- [x] Implement Daily and Weekly schedule views.
-- [x] Implement schedule creation, editing, deletion, completion, and undo.
-- [x] Implement recurring schedule functionality.
-- [x] Implement schedule conflict detection and confirmation.
+- [x] Add optional Task Description / Details with a 1,000-character limit *(Post-MVP)*.
+- [x] Support task description creation, editing, display, and search *(Post-MVP)*.
+- [x] Implement manual Time Schedule and Study Planner *(Post-MVP)*.
+- [x] Implement Daily and Weekly schedule views *(Post-MVP)*.
+- [x] Implement schedule creation, editing, deletion, completion, and undo *(Post-MVP)*.
+- [x] Implement recurring schedule functionality *(Post-MVP)*.
+- [x] Implement schedule conflict detection and confirmation *(Post-MVP)*.
 - [x] Support responsive Light Mode and Dark Mode layouts.
-- [x] Prepare database migrations and rollback scripts for new features.
-- [x] Merge Week 13 feature improvements into `main`.
+- [x] Prepare database migrations (`014`, `015`) and rollback scripts for post-MVP features.
+- [x] Merge Week 13 post-MVP enhancements into `main` (PR #89 / #90 / #91).
+
+### Revision Reconciliation (Tested vs. Merged vs. Current vs. Deployed)
+
+| Revision Role | Exact Commit SHA | Scope & Notes |
+|---|---|---|
+| Original post-MVP feature implementation | `d7a80af` / `bb866c4` → PR #89 (`df712c5`) | Initial implementation of `014`/`015` and the four post-MVP enhancements on `feature/manual-time-schedule-and-improvements`. |
+| Revision used for historical reported local tests | `9eb04d5` (initial suite) & `223ab15` (sidebar reorder re-run) | Exact commits where historical agent-assisted `105/105` Vitest, `7/7` PGlite, `11/11` Python, `4/4` AI Quiz, `10/10` Desktop + `4/4` Mobile mocked Playwright, and `12` screenshots were captured; **not** re-run as a full baseline on current `main`. |
+| PR #91 merged revision | `f5dcc8c5d93e284c378d746a9a7a7fae327c3d1f` (`f5dcc8c`) | Merge of PR #91 (`223ab15` sidebar reordering) into `main`. |
+| Handoff source revision (`HANDOFF-UI-01`) | `f5dcc8c5d93e284c378d746a9a7a7fae327c3d1f` (`f5dcc8c`) | Planned source revision in `HANDOFF_ROUTE.md` for Prince Karki's uncoached retrial (**Blocked — awaiting retrial**). |
+| Current `main` branch revision | `719453b1a1aa6505eb7f1fa89606145edab00223` (`719453b`) | Includes PR #112, #113, #114, #119 (`2e80402`), doc updates, and PR #121 (`fead819`/`3a40804` fixing Issues #96, #97, #101). |
+| Active Vercel deployed revision | **UNKNOWN — Vercel deployment evidence required.** | Neither official course Vercel SHA provenance (Issue #59) nor authorized read-only deployment metadata has been verified; a reachable URL alone does not prove deployed commit provenance. |
 
 ### Automated Testing
 
@@ -152,19 +174,27 @@ If it is not linked, it does not count.
 | Independent cross-team peer test note | [Peer test notes](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/ba2c5ae73fc7ec3a2576200da3adebd70d6dc651/docs/week_13/Peer-Test-Notes.md) |
 
 
+| Nabin's Week 13 professor feedback reconciliation | [Nabin Professor Feedback Response](NABIN_PROFESSOR_FEEDBACK_RESPONSE.md) |
+| Three bug fixes report (Issues #96, #97, #101) | [Three Bug Fix Report](THREE_BUG_FIX_REPORT.md) |
+| Sumit's database verification status report | [Sumit Database Verification Report](SUMIT_DATABASE_VERIFICATION_REPORT.md) |
+| Live cloud migration and QA report (Nov 30) | [Live Cloud Migration & QA Report](LIVE_CLOUD_MIGRATION_AND_QA_REPORT.md) |
+
+
 ### Testing Results Summary
+
+> **Attribution & Scope Boundary:** The `105/105` Vitest, `7/7` PGlite, `11/11` Python, `4/4` AI Quiz, `10/10` Desktop + `4/4` Mobile mocked Playwright runs, and `12` before/after screenshots below are **historical reported results (agent-assisted local/mocked verification)** recorded on commits `9eb04d5`/`223ab15` (prior to current `main` `719453b`). They are distinct from personal manual execution evidence and do **not** establish live Supabase behavior, authenticated cross-account security, or production deployment readiness.
 
 | Verification | Result | Scope |
 |---|---|---|
-| Vite production build | PASS | Production bundle |
-| Code mirror synchronization | PASS — 0 differences | Source mirrors |
-| Vitest | 105/105 PASS | Unit and mocked service testing |
-| PGlite database tests | 7/7 PASS | Local PostgreSQL WASM |
-| Python structure and schema tests | 11/11 PASS | Static verification |
-| Python AI Quiz tests | 4/4 PASS | Static verification |
-| Desktop Chrome Playwright | 10/10 PASS | Mocked Supabase environment |
-| Mobile Chrome Playwright | 4/4 PASS | Mocked Supabase environment |
-| Feature screenshot evidence | 12 PNGs | Before-and-after verification |
+| Vite production build | Historical reported PASS (`9eb04d5`/`223ab15`) | Local build (agent-assisted) |
+| Code mirror synchronization | Historical reported PASS — 0 differences | Local source mirrors (agent-assisted) |
+| Vitest | Historical reported 105/105 PASS (`9eb04d5`/`223ab15`) | Local unit & mocked service testing (agent-assisted) |
+| PGlite database tests | Historical reported 7/7 PASS (`9eb04d5`) | Local PostgreSQL WASM (not live Supabase) |
+| Python structure and schema tests | Historical reported 11/11 PASS (`9eb04d5`/`223ab15`) | Static verification (agent-assisted) |
+| Python AI Quiz tests | Historical reported 4/4 PASS (`9eb04d5`/`223ab15`) | Static verification (agent-assisted) |
+| Desktop Chrome Playwright | Historical reported 10/10 PASS (`223ab15`) | Mocked browser testing (agent-assisted) |
+| Mobile Chrome Playwright | Historical reported 4/4 PASS (`223ab15`) | Mocked browser testing (agent-assisted) |
+| Feature screenshot evidence | Historical 12 PNGs (`9eb04d5`/`223ab15`) | Local/mocked feature evidence |
 | Personal mobile UI/UX verification | PASS with observations | 390 × 844 px |
 | Personal desktop UI/UX verification | PASS for tested scenarios | 1440 × 900 px |
 | Subject deselection and cancellation | PASS | Tested interactions |
@@ -194,13 +224,25 @@ If it is not linked, it does not count.
 
 Local, mocked, and personal UI verification results do not replace live credentialed E2E or two-account security verification.
 
+### Outstanding Release Gates (Reconciled)
+
+| Release gate | Owner(s) | Current status |
+|---|---|---|
+| Live Supabase migration verification (`009`, `010`, `012`, `013`, `014`, `015`; `016` parity check) | Sumit Adhikari (`@adronnie`) / Nabin Khadka (`@liftupkhadka555-spec`) support | **PENDING** — formal migration history & independent verification incomplete |
+| Live two-account `DATA-01` RLS | Sumit Adhikari / Prince Karki / Prabin Rai | **NOT RUN** — requires two live authenticated student accounts |
+| Full credentialed live Playwright (24 core cases + applicable Week 13 checks) | Prabin Rai / Prince Karki | **NOT RUN** — only unauth/mocked runs recorded |
+| Official course Vercel deployment (`team-5-capstone-design.vercel.app`) | Nabin Khadka (`@liftupkhadka555-spec`) / Issue #59 | **PENDING** — org GitHub App approval & official deployment proof pending |
+| Exact deployed commit SHA | Nabin Khadka (`@liftupkhadka555-spec`) | **UNKNOWN** — Vercel deployment evidence required |
+| Independent UI-readability handoff retrial (`HANDOFF-UI-01`) | Prince Karki (`@princekark`) | **PENDING / BLOCKED** — uncoached retrial not yet recorded |
+| Final release readiness | All Team 5 members | **NO-GO — Pending Live Security and Release Verification.** |
+
 ## Individual contribution entries — one row per student
 
 Keep this section inside the single shared team report. Each student must enter their own row: one sentence describing the contribution and at least one evidence link.
 
 | Student | What they did | Evidence link |
 |---|---|---|
-| Nabin Khadka (`liftupkhadka555-spec`) | Designed and implemented the four Week 13 feature improvements covering subject removal confirmation with Supabase rollback safety, reordered navigation, optional task descriptions, and manual Time Schedule with recurrence and conflict handling, prepared migrations and rollback scripts, authored automated tests achieving 105/105 Vitest, 7/7 PGlite, and 14/14 mocked Playwright passes, captured 12 visual evidence screenshots, and merged the feature implementation into main. | [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91); [Feature Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md); [Evidence](../time_schedule/Evidence/); [Migration 014](../../supabase/migrations/014_task_description.sql); [Migration 015](../../supabase/migrations/015_time_schedules.sql) |
+| Nabin Khadka (`liftupkhadka555-spec`) | Implemented four **post-MVP** enhancements (subject removal confirmation with rollback safety, sidebar navigation reordering, optional task descriptions, and manual Time Schedule with recurrence/conflict handling) merged via PRs #89–#91 (`f5dcc8c`) with historical agent-assisted local verification (`105/105` Vitest, `7/7` PGlite, `14/14` mocked Playwright, `12` screenshots on `9eb04d5`/`223ab15`), and completed Week 13 documentation reconciliation separating post-MVP scope from the frozen MVP, reconciling tested (`9eb04d5`/`223ab15`), merged (`f5dcc8c`), current `main` (`719453b`), and `UNKNOWN` Vercel deployed revisions, documenting pending live migration parity (`009`–`015`/`016`), and preserving the **NO-GO** release gate. | [Feedback Response](NABIN_PROFESSOR_FEEDBACK_RESPONSE.md); [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91); [Feature Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md); [Evidence](../time_schedule/Evidence/); [Migration 014](../../supabase/migrations/014_task_description.sql); [Migration 015](../../supabase/migrations/015_time_schedules.sql); [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59) |
 | Sumit Adhikari (`adronnie`) | Prepared the proposed AI Tutor database model and reported the dark-mode subject dropdown contrast issue, while review of the new database migrations and live two-account security verification remain pending; the proposed database model is not the schema currently used by the application. | [AI Tutor DB Model](../week_12/AI%20tutor%20DB%20model.md); [Issue #84](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/84); [Active AI Tutor Schema](../../supabase/migrations/013_ai_tutor.sql) |
 | Prabin Rai (`RaiPrabin697`) | Assigned to independently review the Week 13 automated regression suites and execute live credentialed browser testing, with personal Week 13 execution evidence and results still pending confirmation. | [Previous Automation QA Report](../week_12/Prabin-Rai-Automation-Repair-Report.md); [Week 13 E2E Test Suite](../../tests/e2e/improvements-schedule.spec.js) |
 | Prince Karki (`princekark`) | Assigned to independently verify live task descriptions, subject removal synchronization, Time Schedule interactions, and the unfinished UI-readability handoff retrial, with independent Week 13 results and supporting evidence still pending confirmation. | [Previous Automated QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md); [Issue #115 — Independent Handoff Retrial](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |

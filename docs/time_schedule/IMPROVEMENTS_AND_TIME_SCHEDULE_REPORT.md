@@ -1,7 +1,10 @@
-# Feature Improvements & Manual Time Schedule Implementation Report
+# Feature Improvements & Manual Time Schedule Implementation Report (Post-MVP)
 
-> **Branch:** `feature/manual-time-schedule-and-improvements` (branched cleanly from `main` @ `e817132`)  
-> **Status Boundary:** Post-MVP feature branch. Frozen Week 11/12 MVP release gate remains `NO-GO — Pending Live Security and Release Verification` on `main`. Live Supabase migrations (`014` and `015`) are included locally and verified against PGlite PostgreSQL WASM, but NOT yet deployed to live production Supabase without release approval.
+> **Scope Classification:** **Post-MVP Enhancements** — All four enhancements below are outside the approved frozen MVP final-demo promise (`docs/FINAL_ROADMAP.md`). Further feature expansion is **paused**, while existing implementations remain in the codebase.
+>
+> **Revision Provenance:** Initially implemented on `feature/manual-time-schedule-and-improvements` (`d7a80af`, `bb866c4`), tested locally via agent-assisted runs on `9eb04d5` and `223ab15`, and merged to `main` through PR #89 (`df712c5`), PR #90 (`3820ff0`), and PR #91 (`f5dcc8c`). Current `main` (`719453b`) includes subsequent bug fixes; active Vercel deployed SHA remains **UNKNOWN — Vercel deployment evidence required**.
+>
+> **Status Boundary:** Frozen MVP release gate remains **NO-GO — Pending Live Security and Release Verification**. Historical local PGlite (`7/7 PASS`), Vitest (`105/105 PASS`), and mocked Playwright (`10/10` Desktop + `4/4` Mobile `PASS`) results do not prove live Supabase schema parity, authenticated two-account RLS (`DATA-01`), or production readiness. See [`docs/week_13/NABIN_PROFESSOR_FEEDBACK_RESPONSE.md`](../week_13/NABIN_PROFESSOR_FEEDBACK_RESPONSE.md).
 
 ---
 
@@ -15,13 +18,13 @@
   - **Actions:** `Cancel` / `Remove Subject` (with `Escape`, backdrop click, Close button, Tab focus trap, and double-click disabled lock).
 - Confirmed removals synchronize via `saveStudentSubjects`; simulated/real save failures restore the previous selection and show an error toast without losing tasks, quiz history, schedules, or analytics.
 
-### Feature 2 — Reorganized Sidebar Navigation
-Exact desktop and mobile drawer navigation order:
-1. `Study Tasks` (`#tasks`)
+### Feature 2 — Reorganized Sidebar Navigation (Post-MVP)
+Exact desktop and mobile drawer navigation order (as finalized in PR #91 `f5dcc8c` / commit `223ab15`):
+1. `Subjects & University` (`#subjects`)
 2. `Dashboard` (`#dashboard` — preserved as default post-login landing view)
-3. `Subjects & University` (`#subjects`)
+3. `Study Tasks` (`#tasks`)
 4. `Study Analytics` (`#analytics`)
-5. `Quiz Practice` (`#quiz` — internal quiz flows & modules preserved unchanged from `main`)
+5. `Quiz Practice & Results` (`#quiz` — internal quiz flows & modules preserved unchanged from `main`)
 6. `Time Schedule` (`#schedule`)
 7. `AI Tutor` (`#ai-tutor`)
 
