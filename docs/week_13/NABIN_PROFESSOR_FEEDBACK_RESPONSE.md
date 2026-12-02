@@ -59,7 +59,7 @@ Verified via read-only Git commands (`git status`, `git branch --show-current`, 
 | PR #91 merged revision | `f5dcc8c5d93e284c378d746a9a7a7fae327c3d1f` | `f5dcc8c` | 2026-11-26 | Merge of PR #91 (final sidebar navigation order) into `main`. |
 | Handoff source revision (`HANDOFF-UI-01`) | `f5dcc8c5d93e284c378d746a9a7a7fae327c3d1f` | `f5dcc8c` | 2026-11-26 | Recorded in [`docs/week_13/HANDOFF_ROUTE.md`](HANDOFF_ROUTE.md) for Prince Karki's uncoached retrial (**Blocked — awaiting retrial**). |
 | Current `main` branch revision | `719453b1a1aa6505eb7f1fa89606145edab00223` | `719453b` | 2026-12-02 | Includes PR #112–#114, PR #119 (`2e80402`), Week 13 doc updates, and PR #121 (`fead819` / `3a40804` fixing Issues #96, #97, #101). |
-| Active Vercel deployed revision | **UNKNOWN — Vercel deployment evidence required.** | **UNKNOWN** | — | No authorized Vercel CLI/API SHA metadata is available locally, and official course Vercel org GitHub App approval ([Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59)) remains unconfirmed. Reachability of `team-5-capstone-design-761v.vercel.app` (personal fork) or `team-5-capstone-design.vercel.app` is not deployment SHA provenance. |
+| Active Vercel deployed revision | `223ab15434c74b8e1ef4c11ebdf9b3988f62c763` | `223ab15` | 2026-11-26 | Verified via sanitized Vercel Dashboard screenshots ([Deployments](Evidence/vercel_deployment/vercel-deployments-production-223ab15.png), [Projects](Evidence/vercel_deployment/vercel-projects-overview-223ab15.png)): both `team-5-capstone-design.vercel.app` and `team-5-capstone-design-761v.vercel.app` deploy from personal fork `liftupkhadka555-spec/Team-5-Capstone-Design` (`main`, `Ready`, `Production`), lagging behind `origin/main` (`804d41d`). Official course org repo connection ([Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59)) remains **PENDING**. |
 
 ---
 
@@ -107,8 +107,8 @@ Coordinated with Sumit Adhikari (`@adronnie`) per [`SUMIT_DATABASE_VERIFICATION_
 | Live Supabase migration verification | Sumit Adhikari (`@adronnie`), Nabin Khadka (`@liftupkhadka555-spec`) support | **PENDING** — formal migration history & independent verification incomplete |
 | Live two-account `DATA-01` RLS | Sumit Adhikari / Prince Karki / Prabin Rai | **NOT RUN** — no live authenticated cross-account proof recorded |
 | Full credentialed live Playwright | Prabin Rai (`@RaiPrabin697`) / Prince Karki (`@princekark`) | **NOT RUN** — only unauth/mocked runs exist |
-| Official course Vercel deployment | Nabin Khadka (`@liftupkhadka555-spec`) / Issue #59 | **PENDING** — org GitHub App approval & official project proof required |
-| Exact deployed commit SHA | Nabin Khadka (`@liftupkhadka555-spec`) | **UNKNOWN** — Vercel deployment evidence required |
+| Official course Vercel deployment | Nabin Khadka (`@liftupkhadka555-spec`) / Issue #59 | **PENDING** — both active projects currently deploy from personal fork `liftupkhadka555-spec/Team-5-Capstone-Design` rather than the official org repo |
+| Exact deployed commit SHA | Nabin Khadka (`@liftupkhadka555-spec`) | **VERIFIED (`223ab15`, Nov 26, `Ready`, `Production`)** via Vercel Dashboard screenshots — lags behind `origin/main` (`804d41d`) |
 | Independent handoff retrial (`HANDOFF-UI-01`) | Prince Karki (`@princekark`) | **PENDING / BLOCKED** — awaiting independent uncoached retrial |
 | Final release readiness | All Team 5 members | **NO-GO — Pending Live Security and Release Verification.** |
 
@@ -130,6 +130,9 @@ Coordinated with Sumit Adhikari (`@adronnie`) per [`SUMIT_DATABASE_VERIFICATION_
 - AI Use & Code Ownership Audit: [`docs/week_10/AI_USE_AND_CODE_OWNERSHIP_AUDIT.md`](../week_10/AI_USE_AND_CODE_OWNERSHIP_AUDIT.md)
 - Merged PR #91 (`f5dcc8c`): [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91)
 - Official Course Deployment Tracking: [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59)
+- Vercel Production Deployments Screenshot (`223ab15`, Nov 26, `Ready`): [`vercel-deployments-production-223ab15.png`](Evidence/vercel_deployment/vercel-deployments-production-223ab15.png)
+- Vercel Projects Overview Screenshot (`liftupkhadka555-spec` fork): [`vercel-projects-overview-223ab15.png`](Evidence/vercel_deployment/vercel-projects-overview-223ab15.png)
+- Vercel Observability Live Traffic Screenshot (Last 12h: `154` requests on `team-5-capstone-design-761v`, `2` on `team-5-capstone-design`): [`vercel-observability-traffic.png`](Evidence/vercel_deployment/vercel-observability-traffic.png)
 
 ---
 
