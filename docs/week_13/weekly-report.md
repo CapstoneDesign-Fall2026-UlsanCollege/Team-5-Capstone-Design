@@ -57,7 +57,8 @@ Further feature expansion is **paused** per professor feedback; existing impleme
 | Revision used for historical reported local tests | `9eb04d5` (initial suite) & `223ab15` (sidebar reorder re-run) | Exact commits where historical agent-assisted `105/105` Vitest, `7/7` PGlite, `11/11` Python, `4/4` AI Quiz, `10/10` Desktop + `4/4` Mobile mocked Playwright, and `12` screenshots were captured; **not** re-run as a full baseline on current `main`. |
 | PR #91 merged revision | `f5dcc8c5d93e284c378d746a9a7a7fae327c3d1f` (`f5dcc8c`) | Merge of PR #91 (`223ab15` sidebar reordering) into `main`. |
 | Handoff source revision (`HANDOFF-UI-01`) | `f5dcc8c5d93e284c378d746a9a7a7fae327c3d1f` (`f5dcc8c`) | Planned source revision in `HANDOFF_ROUTE.md` for Prince Karki's uncoached retrial (**Blocked — awaiting retrial**). |
-| Current `main` branch revision | `719453b1a1aa6505eb7f1fa89606145edab00223` (`719453b`) | Includes PR #112, #113, #114, #119 (`2e80402`), doc updates, and PR #121 (`fead819`/`3a40804` fixing Issues #96, #97, #101). |
+| Main branch revision recorded on December 2 | `719453b1a1aa6505eb7f1fa89606145edab00223` (`719453b`) | Includes PR #112, #113, #114, #119 (`2e80402`), doc updates, and PR #121 (`fead819`/`3a40804` fixing Issues #96, #97, #101). |
+| Issue #101 regression-tested revision | `719453b1a1aa6505eb7f1fa89606145edab00223` | December 2 agent-assisted JavaScript and simulated DOM regression — 12/12 PASS. Personal browser execution and deployed revision confirmation remain pending. |
 | Active Vercel deployed revision | **UNKNOWN — Vercel deployment evidence required.** | Neither official course Vercel SHA provenance (Issue #59) nor authorized read-only deployment metadata has been verified; a reachable URL alone does not prove deployed commit provenance. |
 
 ### Automated Testing
@@ -71,6 +72,10 @@ Further feature expansion is **paused** per professor feedback; existing impleme
 - [x] Complete mocked Desktop Chrome Playwright testing — 10/10 PASS.
 - [x] Complete mocked Mobile Chrome Playwright testing — 4/4 PASS.
 - [x] Capture 12 feature before-and-after screenshots.
+- [x] Complete agent-assisted Issue #101 bounded deadline regression — 12/12 PASS on `719453b`.
+- [x] Record expected date-window behavior, actual regression results, counter accuracy, and empty-state behavior.
+- [x] Publish Issue #101 regression receipt and Issue #115 handoff status clarification.
+- [ ] Complete Prince Karki's personal Issue #101 browser retest on an identified revision.
 - [ ] Complete full credentialed live Playwright verification.
 - [ ] Complete live two-account DATA-01 RLS verification.
 
@@ -105,6 +110,73 @@ Further feature expansion is **paused** per professor feedback; existing impleme
 - [ ] Confirm exact tested deployment commit SHA.
 - [ ] Complete independent UI-readability handoff retrial with Prince Karki.
 
+### Issue #101 — Upcoming Deadlines Regression Verification
+
+**Issue Owner:** Prince Karki (`princekark`)  
+**Verification Date:** December 2, 2026  
+**Execution Method:** ChatGPT agent-assisted JavaScript and simulated DOM testing  
+**Tested Source Revision:** `719453b1a1aa6505eb7f1fa89606145edab00223`  
+**Environment:** Isolated JavaScript runtime, UTC, fixed simulated local clock December 2, 2026, 14:00  
+**Deployed Revision:** UNKNOWN  
+**Overall Result:** **12/12 PASS — within controlled regression scope**
+
+#### Expected Behavior
+
+The Upcoming Deadlines section should display only pending tasks whose deadlines fall between the current time and the end of the seventh upcoming calendar day, according to the implemented local-date window.
+
+Old overdue tasks, completed tasks, invalid deadlines, and tasks outside the specified window should be excluded. The displayed deadline counter must match the number of eligible tasks. If no eligible tasks exist, the appropriate empty-state message must appear.
+
+#### Regression Results
+
+| Test Case | Expected Result | Actual Result | Status |
+|---|---|---|---|
+| Old overdue task | Excluded | Excluded | PASS |
+| Task overdue earlier today | Excluded | Excluded | PASS |
+| Deadline at current time | Included | Included | PASS |
+| Tomorrow's pending task | Included | Included | PASS |
+| Seventh-day end boundary | Included | Included | PASS |
+| Deadline outside the window | Excluded | Excluded | PASS |
+| Completed task | Excluded | Excluded | PASS |
+| Invalid deadline | Excluded | Excluded | PASS |
+| Deadline ordering and counter | Chronological rows and matching count | 3 eligible rows and 3 deadlines ahead | PASS |
+| Empty deadline list | Zero rows and zero count | 0 deadlines ahead | PASS |
+| Empty-state message | Correct heading and explanatory message | Correct message displayed in simulated DOM | PASS |
+| Search and matching counter | Matching row and accurate count | 1 matching deadline | PASS |
+
+**Regression Summary:** 12 PASS, 0 FAIL.
+
+The controlled regression verified the existing deadline filtering and dashboard rendering logic. No additional application code changes or feature expansion were introduced.
+
+**Verification Limitations:**
+
+- Personal browser execution by Prince Karki remains NOT RUN.
+- The actual deployed Vercel revision remains UNKNOWN.
+- Authenticated live application behavior, browser refresh, and Supabase persistence were not verified by this regression.
+- The result does not establish complete MVP readiness.
+
+**Evidence:** [Issue #101 — December 2 Regression Receipt](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/101#issuecomment-7335784676)
+
+### Independent UI-Readability Handoff Retrial
+
+**Designated Reviewer:** Prince Karki (`princekark`)  
+**Route:** `HANDOFF-UI-01`  
+**Status:** **BLOCKED / PERSONAL RETRIAL NOT RUN**
+
+The written handoff procedure was inspected, but the independent Light Mode and Dark Mode subject dropdown readability checks have not been personally executed by Prince Karki.
+
+The agent-assisted session did not have access to an authenticated browser session or private disposable account.
+
+**Required Access and Remaining Verification:**
+
+- Prince Karki's own browser session.
+- Private disposable authenticated student account with at least one enrolled subject.
+- Named application URL and tested revision.
+- Independent verification of closed, open, and highlighted subject dropdown options in Light and Dark Mode.
+- Actual reviewer observations, assistance received, and sanitized screenshot evidence.
+
+No independent handoff PASS is claimed until the required personal verification is completed.
+
+**Evidence:** [Issue #115 — Handoff Status and Required Access](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115#issuecomment-7335785480)
 
 ### Independent Cross-Team Handoff Verification
 
@@ -166,23 +238,27 @@ If it is not linked, it does not count.
 | Previous independent QA report | [Prince's Week 12 QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md) |
 | Live application used for personal UI/UX testing | [Smart Study Companion](https://team-5-capstone-design-761v.vercel.app/) |
 | Official deployment decision | [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59) |
-| Existing codebase area map / ownership audit | [Current AI_use-and-code-ownership-audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/08b7099487496444714f665fae7068c196858b2e/docs/week_10/AI_USE_AND_CODE_OWNERSHIP_AUDIT.md)|
+| Existing codebase area map / ownership audit | [Current AI Use and Code Ownership Audit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/08b7099487496444714f665fae7068c196858b2e/docs/week_10/AI_USE_AND_CODE_OWNERSHIP_AUDIT.md) |
 | AI Tutor placeholder readability fix | [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119) |
 | AI Tutor placeholder bug and regression results | [Issue #117](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117) |
-| Independent handoff retrial | PENDING — Reviewer results not yet recorded |
+| Issue #101 deadline bug | [Issue #101](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/101) |
+| Issue #101 merged bug fix | [PR #121](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/121) |
+| Issue #101 agent-assisted regression | [12/12 PASS — Regression Receipt](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/101#issuecomment-7335784676) |
+| Issue #101 tested source revision | [Commit 719453b](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/719453b1a1aa6505eb7f1fa89606145edab00223) |
+| Independent handoff retrial | [Issue #115 — BLOCKED Status and Required Access](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115#issuecomment-7335785480) |
+| Independent handoff procedure | [HANDOFF_ROUTE.md](HANDOFF_ROUTE.md) |
 | Independent cross-team documentation and live application review | [DevyanaCT — December 2 Review, 18/18 PASS](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118) |
 | Independent cross-team peer test note | [Peer test notes](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/ba2c5ae73fc7ec3a2576200da3adebd70d6dc651/docs/week_13/Peer-Test-Notes.md) |
-
-
 | Nabin's Week 13 professor feedback reconciliation | [Nabin Professor Feedback Response](NABIN_PROFESSOR_FEEDBACK_RESPONSE.md) |
 | Three bug fixes report (Issues #96, #97, #101) | [Three Bug Fix Report](THREE_BUG_FIX_REPORT.md) |
 | Sumit's database verification status report | [Sumit Database Verification Report](SUMIT_DATABASE_VERIFICATION_REPORT.md) |
 | Live cloud migration and QA report (Nov 30) | [Live Cloud Migration & QA Report](LIVE_CLOUD_MIGRATION_AND_QA_REPORT.md) |
 
-
 ### Testing Results Summary
 
-> **Attribution & Scope Boundary:** The `105/105` Vitest, `7/7` PGlite, `11/11` Python, `4/4` AI Quiz, `10/10` Desktop + `4/4` Mobile mocked Playwright runs, and `12` before/after screenshots below are **historical reported results (agent-assisted local/mocked verification)** recorded on commits `9eb04d5`/`223ab15` (prior to current `main` `719453b`). They are distinct from personal manual execution evidence and do **not** establish live Supabase behavior, authenticated cross-account security, or production deployment readiness.
+> **Attribution & Scope Boundary:** The `105/105` Vitest, `7/7` PGlite, `11/11` Python, `4/4` AI Quiz, `10/10` Desktop + `4/4` Mobile mocked Playwright runs, and `12` before/after screenshots below are **historical reported results (agent-assisted local/mocked verification)** recorded on commits `9eb04d5`/`223ab15` (prior to `719453b`). They are distinct from personal manual execution evidence and do **not** establish live Supabase behavior, authenticated cross-account security, or production deployment readiness.
+>
+> The December 2 Issue #101 regression represents a separate agent-assisted controlled execution against `719453b`. It must not be counted as personal browser testing or as part of the 24 core Playwright cases.
 
 | Verification | Result | Scope |
 |---|---|---|
@@ -211,10 +287,13 @@ If it is not linked, it does not count.
 | AI Tutor Send button visibility | PASS | Mobile and desktop |
 | AI Tutor placeholder visual regression | 9/9 PASS | Manual visual verification |
 | AI Tutor placeholder fix merge | MERGED | PR #119 into main |
+| Issue #101 deadline filtering regression | **12/12 PASS** | Agent-assisted JavaScript and simulated DOM testing on `719453b` |
+| Issue #101 deadline counter and empty-state behavior | PASS | Included in the 12 controlled regression checks |
+| Issue #101 personal live browser retest | NOT RUN | Prince Karki — personal execution and identified revision required |
 | Live Supabase migration verification | Pending evidence reconciliation | Live cloud |
 | Live credentialed Playwright | NOT RUN | Full live E2E suite |
 | Live two-account DATA-01 | NOT RUN | Live RLS isolation |
-| Independent UI-readability handoff retrial | PENDING | Prince Karki |
+| Independent UI-readability handoff retrial | BLOCKED / NOT RUN | Prince Karki — personal retrial and required access pending |
 | Official deployment commit SHA | PENDING | Release verification |
 | External documentation review — `DevyanaCT`-Team4 | 7/7 PASS | Independent documentation review — December 2 |
 | External live application review — `DevyanaCT`-Team4 | 11/11 PASS | Independent browser testing |
@@ -222,7 +301,7 @@ If it is not linked, it does not count.
 | External reviewer assistance | None required | Reviewer-reported |
 | External reviewer production RLS verification | NOT RUN | DATA-01 remains a separate security requirement |
 
-Local, mocked, and personal UI verification results do not replace live credentialed E2E or two-account security verification.
+Local, mocked, agent-assisted regression, and personal UI verification results do not replace live credentialed E2E or two-account security verification.
 
 ### Outstanding Release Gates (Reconciled)
 
@@ -233,7 +312,7 @@ Local, mocked, and personal UI verification results do not replace live credenti
 | Full credentialed live Playwright (24 core cases + applicable Week 13 checks) | Prabin Rai / Prince Karki | **NOT RUN** — only unauth/mocked runs recorded |
 | Official course Vercel deployment (`team-5-capstone-design.vercel.app`) | Nabin Khadka (`@liftupkhadka555-spec`) / Issue #59 | **PENDING** — org GitHub App approval & official deployment proof pending |
 | Exact deployed commit SHA | Nabin Khadka (`@liftupkhadka555-spec`) | **UNKNOWN** — Vercel deployment evidence required |
-| Independent UI-readability handoff retrial (`HANDOFF-UI-01`) | Prince Karki (`@princekark`) | **PENDING / BLOCKED** — uncoached retrial not yet recorded |
+| Independent UI-readability handoff retrial (`HANDOFF-UI-01`) | Prince Karki (`@princekark`) | **BLOCKED / NOT RUN** — independent personal execution and required access remain pending |
 | Final release readiness | All Team 5 members | **NO-GO — Pending Live Security and Release Verification.** |
 
 ## Individual contribution entries — one row per student
@@ -242,11 +321,11 @@ Keep this section inside the single shared team report. Each student must enter 
 
 | Student | What they did | Evidence link |
 |---|---|---|
-| Nabin Khadka (`liftupkhadka555-spec`) | Implemented four **post-MVP** enhancements (subject removal confirmation with rollback safety, sidebar navigation reordering, optional task descriptions, and manual Time Schedule with recurrence/conflict handling) merged via PRs #89–#91 (`f5dcc8c`) with historical agent-assisted local verification (`105/105` Vitest, `7/7` PGlite, `14/14` mocked Playwright, `12` screenshots on `9eb04d5`/`223ab15`), and completed Week 13 documentation reconciliation separating post-MVP scope from the frozen MVP, reconciling tested (`9eb04d5`/`223ab15`), merged (`f5dcc8c`), current `main` (`719453b`), and `UNKNOWN` Vercel deployed revisions, documenting pending live migration parity (`009`–`015`/`016`), and preserving the **NO-GO** release gate. | [Feedback Response](NABIN_PROFESSOR_FEEDBACK_RESPONSE.md); [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91); [Feature Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md); [Evidence](../time_schedule/Evidence/); [Migration 014](../../supabase/migrations/014_task_description.sql); [Migration 015](../../supabase/migrations/015_time_schedules.sql); [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59) |
+| Nabin Khadka (`liftupkhadka555-spec`) | Implemented four **post-MVP** enhancements (subject removal confirmation with rollback safety, sidebar navigation reordering, optional task descriptions, and manual Time Schedule with recurrence/conflict handling) merged via PRs #89–#91 (`f5dcc8c`) with historical agent-assisted local verification (`105/105` Vitest, `7/7` PGlite, `14/14` mocked Playwright, `12` screenshots on `9eb04d5`/`223ab15`), and completed Week 13 documentation reconciliation separating post-MVP scope from the frozen MVP, reconciling tested (`9eb04d5`/`223ab15`), merged (`f5dcc8c`), recorded `main` (`719453b`), and `UNKNOWN` Vercel deployed revisions, documenting pending live migration parity (`009`–`015`/`016`), and preserving the **NO-GO** release gate. | [Feedback Response](NABIN_PROFESSOR_FEEDBACK_RESPONSE.md); [PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91); [Feature Report](../time_schedule/IMPROVEMENTS_AND_TIME_SCHEDULE_REPORT.md); [Evidence](../time_schedule/Evidence/); [Migration 014](../../supabase/migrations/014_task_description.sql); [Migration 015](../../supabase/migrations/015_time_schedules.sql); [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59) |
 | Sumit Adhikari (`adronnie`) | Prepared the proposed AI Tutor database model and reported the dark-mode subject dropdown contrast issue, while review of the new database migrations and live two-account security verification remain pending; the proposed database model is not the schema currently used by the application. | [AI Tutor DB Model](../week_12/AI%20tutor%20DB%20model.md); [Issue #84](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/84); [Active AI Tutor Schema](../../supabase/migrations/013_ai_tutor.sql) |
 | Prabin Rai (`RaiPrabin697`) | Assigned to independently review the Week 13 automated regression suites and execute live credentialed browser testing, with personal Week 13 execution evidence and results still pending confirmation. | [Previous Automation QA Report](../week_12/Prabin-Rai-Automation-Repair-Report.md); [Week 13 E2E Test Suite](../../tests/e2e/improvements-schedule.spec.js) |
-| Prince Karki (`princekark`) | Assigned to independently verify live task descriptions, subject removal synchronization, Time Schedule interactions, and the unfinished UI-readability handoff retrial, with independent Week 13 results and supporting evidence still pending confirmation. | [Previous Automated QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md); [Issue #115 — Independent Handoff Retrial](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
-| J.N. Taj Oli (`jn-oli`) | Create and update the setup guide documentation. Personally completed mobile and desktop UI/UX verification using Chrome DevTools on an ASUS Zenbook running Windows 11, verified navigation, responsive layouts, Light and Dark Mode readability, subject deselection and cancellation, task and quiz history preservation, Time Schedule creation, editing, completion, undo, deletion, refresh persistence, and conflict dialog interactions; documented the initial schedule subject validation failure and successful retest; reported and independently fixed the AI Tutor mobile placeholder clipping bug in `public/index.html`, completed 9/9 visual regression checks covering mobile Light Mode, mobile Dark Mode, and desktop Light Mode, captured post-fix evidence, obtained peer review approval from @adronnie, and merged the fix into `main` through PR #119. Independent UI-readability handoff retrial with Prince Karki remains pending..On November 28, 2026, independently review another team's(team4) project, I completed the original independent handoff trial and reported 22/22 manual PASS results.| [Setup guide](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/ba2c5ae73fc7ec3a2576200da3adebd70d6dc651/docs/week_13/Setup_guide.md); [Issue #115 — Personal Verification](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115); [Issue #116 — Schedule Subject Validation](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116); [Issue #117 — AI Tutor Placeholder Fix](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117); [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119); [Issue #214-team4](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
+| Prince Karki (`princekark`) | Reported Issue #101 concerning old overdue tasks incorrectly appearing in Upcoming Deadlines; on December 2, 2026, ChatGPT executed an agent-assisted bounded JavaScript and simulated DOM regression against source revision `719453b1a1aa6505eb7f1fa89606145edab00223`, achieving **12/12 PASS** for date-window boundaries, overdue and completed task exclusion, ordering, counter accuracy, and empty-state behavior, while personal live browser verification, deployment SHA confirmation, assigned task description, subject removal synchronization, and Time Schedule checks remain pending, and the independent UI-readability handoff retrial remains **BLOCKED / NOT RUN** pending personal execution using a private disposable account and browser; no additional application code changes or feature expansion were introduced, and the MVP release status remains **NO-GO**. | [Issue #101 — Regression Results](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/101#issuecomment-7335784676); [Issue #115 — Handoff Status](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115#issuecomment-7335785480); [Tested Revision](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/719453b1a1aa6505eb7f1fa89606145edab00223); [Previous Automated QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md) |
+| J.N. Taj Oli (`jn-oli`) | Create and update the setup guide documentation. Personally completed mobile and desktop UI/UX verification using Chrome DevTools on an ASUS Zenbook running Windows 11, verified navigation, responsive layouts, Light and Dark Mode readability, subject deselection and cancellation, task and quiz history preservation, Time Schedule creation, editing, completion, undo, deletion, refresh persistence, and conflict dialog interactions; documented the initial schedule subject validation failure and successful retest; reported and independently fixed the AI Tutor mobile placeholder clipping bug in `public/index.html`, completed 9/9 visual regression checks covering mobile Light Mode, mobile Dark Mode, and desktop Light Mode, captured post-fix evidence, obtained peer review approval from @adronnie, and merged the fix into `main` through PR #119. Independent UI-readability handoff retrial with Prince Karki remains pending. On November 28, 2026, independently reviewed another team's (Team 4) project, completed the original independent handoff trial and reported 22/22 manual PASS results. | [Setup guide](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/ba2c5ae73fc7ec3a2576200da3adebd70d6dc651/docs/week_13/Setup_guide.md); [Issue #115 — Personal Verification](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115); [Issue #116 — Schedule Subject Validation](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116); [Issue #117 — AI Tutor Placeholder Fix](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117); [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119); [Issue #214 — Team 4](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
 
 ## Blockers or risks
 
@@ -259,8 +338,9 @@ Keep this section inside the single shared team report. Each student must enter 
 | Official course deployment and active commit SHA remain unconfirmed | Nabin | Confirm the official Vercel deployment, deployed commit, and deployment evidence through Issue #59. |
 | Schedule creation initially rejected a reselected subject | Nabin / Sumit | Investigate possible enrollment synchronization behavior and perform regression testing under Issue #116. |
 | AI Tutor displayed 30/30 requests despite a previously reported backend limit of 100 | Nabin / J.N. Taj Oli | Verify whether the displayed quota matches the active backend configuration and deployment. |
-| Independent UI-readability handoff retrial remains incomplete | Prince / J.N. Taj Oli | Prince independently performs the retrial and records actual results and feedback in Issue #115. |
-| Current codebase ownership audit link is missing from this report | Team 5 | Add the current ownership audit link and update it if responsibilities changed. |
+| Issue #101 personal browser regression remains NOT RUN | Prince | Retest the expected deadline window, actual displayed rows, deadline counter, empty state, and refresh behavior on an identified revision. Publish actual personal results and sanitized evidence in Issue #101. |
+| Independent UI-readability handoff retrial remains BLOCKED / NOT RUN | Prince / J.N. Taj Oli | Provide the required private disposable account and browser access. Prince independently follows `HANDOFF-UI-01` and records actual results, feedback, assistance, and evidence in Issue #115. |
+| Codebase ownership audit currency requires confirmation | Team 5 | Confirm that the ownership audit linked in this report reflects current responsibilities and update it if needed. |
 | Final release sign-offs remain pending | All Team 5 members | Record final team approval after required verification is completed. |
 
 ## Decision record
@@ -281,7 +361,9 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 | Keep Week 13 enhancements separate from the frozen MVP release gate | Avoid expanding the original MVP promise or claiming release readiness based on post-MVP improvements. | Team 5 | [Week 13 Feature PR #91](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/91) |
 | Resolve AI Tutor mobile placeholder clipping through a focused frontend fix | Improve placeholder readability without negatively affecting the desktop input layout or introducing unnecessary feature changes. | J.N. Taj Oli | [Issue #117](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117); [PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119) |
 | Require peer review and responsive regression verification before merging the AI Tutor fix | Confirm that the visual issue is resolved on mobile and desktop and that unrelated local commits are excluded from the pull request. | J.N. Taj Oli / Sumit | [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119) |
-
+| Keep Issue #101 regression separate from feature expansion | Verify the existing deadline bug fix without introducing additional features or unrelated application changes. | Prince | [Issue #101 — Regression Receipt](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/101#issuecomment-7335784676) |
+| Distinguish agent-assisted regression from personal browser verification | The 12/12 controlled checks establish source-level filtering and simulated rendering behavior only; personal live execution remains pending. | Prince | [Issue #101](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/101#issuecomment-7335784676) |
+| Retain independent handoff retrial as BLOCKED until personally executed | Do not claim an independent PASS without actual reviewer execution, required access, and evidence. | Prince / J.N. Taj Oli | [Issue #115 — Status Clarification](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115#issuecomment-7335785480) |
 
 ## Next week's bridge task
 
@@ -291,7 +373,9 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 - Complete outstanding live two-account DATA-01 RLS verification.
 - Execute the required live credentialed Playwright regression tests.
 - Record actual PASS, FAIL, and NOT RUN results without treating mocked tests as live verification.
-- Complete Prince Karki's independent UI-readability handoff retrial.
+- Complete Prince Karki's personal Issue #101 browser retest on an identified revision.
+- Verify the Issue #101 date window, displayed deadline rows, counter, empty-state behavior, and refresh results.
+- Complete Prince Karki's independent UI-readability handoff retrial when required access is available.
 - Record independent reviewer feedback and any assistance required.
 - Investigate the schedule subject validation error in Issue #116.
 - Verify the active AI Tutor request quota configuration.
@@ -315,6 +399,10 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 **Completed:** December 2, 2026  
 **Evidence:** [Independent Review Issue](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118)
 
-**Remaining boundary:** Independent local setup, production RLS, outstanding migrations, credentialed E2E, and final release approval require separate verification.
+**Remaining boundary:** Independent local setup, Prince Karki's personal UI-readability handoff retrial, production RLS, outstanding migrations, credentialed E2E, and final release approval require separate verification.
 
 **Bridge Goal:** Enter Week 14 with a stable demonstration build, accurate testing evidence, completed handoff verification, clearly documented limitations, and an evidence-based final release decision.
+
+**Overall Week 13 Status:** Post-MVP implementation and documented verification activities completed within their recorded scopes; Issue #101 agent-assisted regression completed with 12/12 PASS; personal browser retesting, independent handoff retrial, live security verification, and final release approval remain outstanding.
+
+**Final MVP Release Decision: NO-GO — Pending Live Security and Release Verification.**
