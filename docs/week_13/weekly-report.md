@@ -83,6 +83,24 @@ What did your team try to improve this week?
 - [ ] Confirm exact tested deployment commit SHA.
 - [ ] Complete independent UI-readability handoff retrial with Prince Karki.
 
+
+### Independent Cross-Team Handoff Verification
+
+- [x] Arrange independent documentation and live application review with `DevyanaCT` from Team 4 — CampusVibes.
+- [x] Complete independent documentation review — 7/7 PASS.
+- [x] Complete independent live application testing — 11/11 PASS.
+- [x] Verify account registration, onboarding, Dashboard, Study Tasks, Analytics, quizzes, session persistence, themes, mobile responsiveness, and logout.
+- [x] Record independent reviewer feedback and supporting screenshot evidence.
+- [x] Confirm no Team 5 assistance was required.
+- [x] Record local setup verification as NOT RUN — 6 checks.
+- [x] Preserve automated testing and production security verification boundaries.
+
+**Independent Reviewer:** `DevyanaCT` — Team 4  
+**Review Date:** December 2, 2026  
+**Review Result:** 18/18 PASS within the selected scope, 0 FAIL, 6 local setup checks NOT RUN.
+
+**Evidence:** [Independent Reviewer Report and Screenshots](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118)
+
 ### Database and Release Verification
 
 - [x] Prepare `014_task_description.sql` and rollback script.
@@ -130,6 +148,9 @@ If it is not linked, it does not count.
 | AI Tutor placeholder readability fix | [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119) |
 | AI Tutor placeholder bug and regression results | [Issue #117](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117) |
 | Independent handoff retrial | PENDING — Reviewer results not yet recorded |
+| Independent cross-team documentation and live application review | [DevyanaCT — December 2 Review, 18/18 PASS](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118) |
+| Independent cross-team peer test note | [Peer test notes](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/ba2c5ae73fc7ec3a2576200da3adebd70d6dc651/docs/week_13/Peer-Test-Notes.md) |
+
 
 ### Testing Results Summary
 
@@ -165,6 +186,11 @@ If it is not linked, it does not count.
 | Live two-account DATA-01 | NOT RUN | Live RLS isolation |
 | Independent UI-readability handoff retrial | PENDING | Prince Karki |
 | Official deployment commit SHA | PENDING | Release verification |
+| External documentation review — `DevyanaCT`-Team4 | 7/7 PASS | Independent documentation review — December 2 |
+| External live application review — `DevyanaCT`-Team4 | 11/11 PASS | Independent browser testing |
+| External reviewer local setup | 6 NOT RUN | Local installation and build excluded |
+| External reviewer assistance | None required | Reviewer-reported |
+| External reviewer production RLS verification | NOT RUN | DATA-01 remains a separate security requirement |
 
 Local, mocked, and personal UI verification results do not replace live credentialed E2E or two-account security verification.
 
@@ -178,7 +204,7 @@ Keep this section inside the single shared team report. Each student must enter 
 | Sumit Adhikari (`adronnie`) | Prepared the proposed AI Tutor database model and reported the dark-mode subject dropdown contrast issue, while review of the new database migrations and live two-account security verification remain pending; the proposed database model is not the schema currently used by the application. | [AI Tutor DB Model](../week_12/AI%20tutor%20DB%20model.md); [Issue #84](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/84); [Active AI Tutor Schema](../../supabase/migrations/013_ai_tutor.sql) |
 | Prabin Rai (`RaiPrabin697`) | Assigned to independently review the Week 13 automated regression suites and execute live credentialed browser testing, with personal Week 13 execution evidence and results still pending confirmation. | [Previous Automation QA Report](../week_12/Prabin-Rai-Automation-Repair-Report.md); [Week 13 E2E Test Suite](../../tests/e2e/improvements-schedule.spec.js) |
 | Prince Karki (`princekark`) | Assigned to independently verify live task descriptions, subject removal synchronization, Time Schedule interactions, and the unfinished UI-readability handoff retrial, with independent Week 13 results and supporting evidence still pending confirmation. | [Previous Automated QA Report](../week_12/PRINCE_KARKI_AUTOMATED_QA_REPORT.md); [Issue #115 — Independent Handoff Retrial](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115) |
-| J.N. Taj Oli (`jn-oli`) | Personally completed mobile and desktop UI/UX verification using Chrome DevTools on an ASUS Zenbook running Windows 11, verified navigation, responsive layouts, Light and Dark Mode readability, subject deselection and cancellation, task and quiz history preservation, Time Schedule creation, editing, completion, undo, deletion, refresh persistence, and conflict dialog interactions; documented the initial schedule subject validation failure and successful retest; reported and independently fixed the AI Tutor mobile placeholder clipping bug in `public/index.html`, completed 9/9 visual regression checks covering mobile Light Mode, mobile Dark Mode, and desktop Light Mode, captured post-fix evidence, obtained peer review approval from @adronnie, and merged the fix into `main` through PR #119. Independent UI-readability handoff retrial with Prince Karki remains pending. | [Issue #115 — Personal Verification](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115); [Issue #116 — Schedule Subject Validation](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116); [Issue #117 — AI Tutor Placeholder Fix](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117); [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119) |
+| J.N. Taj Oli (`jn-oli`) | Create and update the setup guide documentation. Personally completed mobile and desktop UI/UX verification using Chrome DevTools on an ASUS Zenbook running Windows 11, verified navigation, responsive layouts, Light and Dark Mode readability, subject deselection and cancellation, task and quiz history preservation, Time Schedule creation, editing, completion, undo, deletion, refresh persistence, and conflict dialog interactions; documented the initial schedule subject validation failure and successful retest; reported and independently fixed the AI Tutor mobile placeholder clipping bug in `public/index.html`, completed 9/9 visual regression checks covering mobile Light Mode, mobile Dark Mode, and desktop Light Mode, captured post-fix evidence, obtained peer review approval from @adronnie, and merged the fix into `main` through PR #119. Independent UI-readability handoff retrial with Prince Karki remains pending..On November 28, 2026, independently review another team's(team4) project, I completed the original independent handoff trial and reported 22/22 manual PASS results.| [Setup guide](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/blob/ba2c5ae73fc7ec3a2576200da3adebd70d6dc651/docs/week_13/Setup_guide.md); [Issue #115 — Personal Verification](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/115); [Issue #116 — Schedule Subject Validation](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/116); [Issue #117 — AI Tutor Placeholder Fix](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/117); [Merged PR #119](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/119); [Issue #214-team4](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team_4_Capstone_project/issues/214) |
 
 ## Blockers or risks
 
@@ -234,5 +260,19 @@ Record only decisions that change scope, approach, ownership, or the next plan.
 - Complete the final team demonstration rehearsal.
 - Record the final team MVP approval decision based on actual verification results.
 - Avoid introducing unnecessary new features before the final presentation.
+
+### Completed Week 13 Independent Handoff
+
+- [x] Independent external documentation review — 7/7 PASS.
+- [x] Independent external live application verification — 11/11 PASS.
+- [x] Independent reviewer feedback and screenshot evidence recorded.
+- [x] No direct assistance required from Team 5.
+- [x] Local setup limitation explicitly recorded — 6 NOT RUN.
+
+**Reviewer:** `DevyanaCT` — Team 4  
+**Completed:** December 2, 2026  
+**Evidence:** [Independent Review Issue](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/118)
+
+**Remaining boundary:** Independent local setup, production RLS, outstanding migrations, credentialed E2E, and final release approval require separate verification.
 
 **Bridge Goal:** Enter Week 14 with a stable demonstration build, accurate testing evidence, completed handoff verification, clearly documented limitations, and an evidence-based final release decision.
