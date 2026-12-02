@@ -132,6 +132,7 @@ Coordinated with Sumit Adhikari (`@adronnie`) per [`SUMIT_DATABASE_VERIFICATION_
 - Official Course Deployment Tracking: [Issue #59](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/59)
 - Vercel Production Deployments Screenshot (`223ab15`, Nov 26, `Ready`): [`vercel-deployments-production-223ab15.png`](Evidence/vercel_deployment/vercel-deployments-production-223ab15.png)
 - Vercel Projects Overview Screenshot (`liftupkhadka555-spec` fork): [`vercel-projects-overview-223ab15.png`](Evidence/vercel_deployment/vercel-projects-overview-223ab15.png)
+- Vercel Observability Live Traffic Screenshot (Last 12h: `154` requests on `team-5-capstone-design-761v`, `2` on `team-5-capstone-design`): [`vercel-observability-traffic.png`](Evidence/vercel_deployment/vercel-observability-traffic.png)
 
 ---
 

@@ -257,6 +257,7 @@ If it is not linked, it does not count.
 | Updated Project README (Week 13) | [README.md](../../README.md) ([Merged PR #123](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/123)) |
 | Vercel Production Deployments proof (`223ab15`, Nov 26, `Ready`) | [vercel-deployments-production-223ab15.png](Evidence/vercel_deployment/vercel-deployments-production-223ab15.png) |
 | Vercel Projects Overview proof (`liftupkhadka555-spec` fork) | [vercel-projects-overview-223ab15.png](Evidence/vercel_deployment/vercel-projects-overview-223ab15.png) |
+| Vercel Observability live traffic proof (Last 12h: 154 + 2 requests) | [vercel-observability-traffic.png](Evidence/vercel_deployment/vercel-observability-traffic.png) |
 
 ### Testing Results Summary
 
