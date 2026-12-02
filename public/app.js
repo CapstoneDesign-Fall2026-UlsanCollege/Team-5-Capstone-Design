@@ -50,7 +50,9 @@ import {
 import {
     formatLocalDateInput,
     formatForDateTimeLocalInput,
-    parseDeadlineInputToIso
+    parseDeadlineInputToIso,
+    parseTaskDeadlineDate,
+    filterUpcomingDeadlines
 } from './src/lib/date-utils.js';
 import { initTheme } from './src/theme.js';
 import {
@@ -137,8 +139,8 @@ function getSubjectColors(subject) {
 
 function formatDate(dateString) {
     if (!dateString) return 'No date';
-    const date = new Date(dateString);
-    if (isNaN(date.getTime())) return dateString;
+    const date = parseTaskDeadlineDate(dateString);
+    if (!date) return dateString;
     if (date.toDateString() === new Date().toDateString()) {
         return `Today, ${date.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })}`;
     }
@@ -147,7 +149,9 @@ function formatDate(dateString) {
 
 function relativeDeadline(dateString, completed) {
     if (completed) return 'Done';
-    const mins = Math.round((new Date(dateString) - Date.now()) / 60000);
+    const parsed = parseTaskDeadlineDate(dateString);
+    if (!parsed) return 'Invalid date';
+    const mins = Math.round((parsed.getTime() - Date.now()) / 60000);
     if (mins < -1440) return `${Math.abs(Math.round(mins / 1440))}d overdue`;
     if (mins < -60) return `${Math.abs(Math.round(mins / 60))}h overdue`;
     if (mins < 0) return `${Math.abs(mins)}m overdue`;
@@ -700,10 +704,9 @@ function initAcademicHierarchy() {
         });
         if (facEl) {
             facEl.addEventListener('change', () => {
-                // Faculty changed: update majors list and reset major selection
+                // Faculty changed: update majors list and reset major selection while preserving selected subjects
                 updateMajors('');
-                selectedEnrolledSlugs.clear();
-                onAcademicHierarchyChange(true);
+                onAcademicHierarchyChange(false);
             });
         }
         if (majorEl) {
@@ -733,24 +736,13 @@ function initAcademicHierarchy() {
 }
 
 function onAcademicHierarchyChange(autoEnroll = true) {
-    const country = document.getElementById('academic-country')?.value || '';
-    const university = document.getElementById('academic-university')?.value || '';
-    const faculty = document.getElementById('academic-faculty')?.value || '';
     const major = document.getElementById('academic-major')?.value || '';
-
-    if (currentProfile) {
-        currentProfile.country = country;
-        currentProfile.university = university;
-        currentProfile.faculty = faculty;
-        currentProfile.major = major;
-    }
 
     if (autoEnroll && major && MAJOR_SUBJECT_MAP[major]) {
         const majorCore = MAJOR_SUBJECT_MAP[major].core || [];
-        const hasOverlap = Array.from(selectedEnrolledSlugs).some(s => majorCore.includes(s));
-        // Auto-enroll in the core subjects if empty or only had default demo slugs
-        if (selectedEnrolledSlugs.size === 0 || (!hasOverlap && selectedEnrolledSlugs.size <= 3)) {
-            selectedEnrolledSlugs.clear();
+        // Only auto-enroll core subjects during initial empty onboarding;
+        // never silently clear or replace existing manually selected subjects.
+        if (selectedEnrolledSlugs.size === 0) {
             majorCore.forEach(s => selectedEnrolledSlugs.add(s));
         }
         subjectCategoryFilter = 'major';
@@ -1255,32 +1247,50 @@ function renderUpcomingDeadlines() {
     if (!container) return;
 
     const now = new Date();
-    const nextWeek = new Date();
-    nextWeek.setDate(now.getDate() + 7);
+    const trimmedQuery = searchQuery.trim();
+    const upcoming = filterUpcomingDeadlines(tasks, {
+        now,
+        windowDays: 7,
+        searchQuery: trimmedQuery,
+    });
 
-    const upcoming = tasks
-        .filter(t => !t.completed && new Date(t.deadline) <= nextWeek)
-        .sort((a, b) => new Date(a.deadline) - new Date(b.deadline));
-
-    if (countText) countText.textContent = `${upcoming.length} deadline${upcoming.length === 1 ? '' : 's'} ahead`;
+    if (countText) {
+        countText.textContent = trimmedQuery
+            ? `${upcoming.length} matching deadline${upcoming.length === 1 ? '' : 's'}`
+            : `${upcoming.length} deadline${upcoming.length === 1 ? '' : 's'} ahead`;
+    }
 
     if (upcoming.length === 0) {
         container.innerHTML = '';
-        if (emptyEl) emptyEl.hidden = false;
+        if (emptyEl) {
+            const emptyHeading = emptyEl.querySelector('h3');
+            const emptyCopy = emptyEl.querySelector('p');
+            if (trimmedQuery) {
+                if (emptyHeading) emptyHeading.textContent = 'No matching deadlines';
+                if (emptyCopy) emptyCopy.textContent = `No upcoming deadlines in the next 7 days match "${trimmedQuery}".`;
+            } else {
+                if (emptyHeading) emptyHeading.textContent = 'No upcoming deadlines';
+                if (emptyCopy) emptyCopy.textContent = 'You have no pending deadlines due in the next 7 days. Great job staying ahead!';
+            }
+            emptyEl.hidden = false;
+            emptyEl.classList.add('is-visible');
+        }
         return;
     }
 
-    if (emptyEl) emptyEl.hidden = true;
+    if (emptyEl) {
+        emptyEl.hidden = true;
+        emptyEl.classList.remove('is-visible');
+    }
 
     container.innerHTML = upcoming.map(task => {
-        const isOverdue = new Date(task.deadline) < now;
         const colors = getSubjectColors(task.subject);
 
         return `
             <article class="deadline-item">
                 <div class="deadline-item-left">
-                    <span class="deadline-item-status-icon ${isOverdue ? 'is-overdue' : ''}">
-                        <i class="fa-solid ${isOverdue ? 'fa-triangle-exclamation' : 'fa-clock'}"></i>
+                    <span class="deadline-item-status-icon">
+                        <i class="fa-solid fa-clock"></i>
                     </span>
                     <div>
                         <strong>${escapeHtml(task.name)}</strong>
@@ -1290,7 +1300,7 @@ function renderUpcomingDeadlines() {
                         </p>
                     </div>
                 </div>
-                <span class="pill ${isOverdue ? 'pill-warn' : ''}">
+                <span class="pill">
                     ${relativeDeadline(task.deadline, false)}
                 </span>
             </article>
@@ -1967,6 +1977,7 @@ function setupEventListeners() {
         searchInput.addEventListener('input', (e) => {
             searchQuery = e.target.value;
             renderTaskList();
+            renderUpcomingDeadlines();
         });
     }
 
