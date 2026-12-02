@@ -6,7 +6,7 @@ Smart Study Companion helps university students organize subjects, study tasks, 
 
 [![Open app](https://img.shields.io/badge/Open_app-0F766E?style=for-the-badge)](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) [![Week 13 Handoff](https://img.shields.io/badge/Week_13_Handoff-C2410C?style=for-the-badge)](docs/week_13/README.md) [![Documentation hub](https://img.shields.io/badge/Documentation_hub-8B6F10?style=for-the-badge)](docs/README.md)
 
-[Open the public app](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) · [Sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) · [Week 13 Handoff](docs/week_13/README.md) · [Week 13 Report](docs/week_13/weekly-report.md) · [Reviewer Guide](docs/REVIEWER_GUIDE.md) · [Documentation hub](docs/README.md)
+[Open the public app](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) · [Sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) · [User Guide](docs/USER_GUIDE.md) · [Week 13 Handoff](docs/week_13/README.md) · [Week 13 Report](docs/week_13/weekly-report.md) · [Reviewer Guide](docs/REVIEWER_GUIDE.md) · [Documentation hub](docs/README.md)
 
 ## On This Page
 
@@ -25,6 +25,7 @@ For a short current review path, start with the [reviewer guide](docs/REVIEWER_G
 | [Dashboard and study workspace](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/index.html) | Public GitHub Pages interface |
 | [Sign up](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/signup.html) / [sign in](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/login.html) | Student account entry points |
 | [Forgot password](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/forgot-password.html) / [reset password](https://capstonedesign-fall2026-ulsancollege.github.io/Team-5-Capstone-Design/public/auth/reset-password.html) | Recovery interfaces; delivery and completion need separate verification |
+| [User Guide](docs/USER_GUIDE.md) | Beginner-friendly step-by-step walkthrough of every feature with screenshots |
 | [Reviewer guide](docs/REVIEWER_GUIDE.md) | Current three-minute route through status, evidence, setup, and limitations |
 | [Week 13 Handoff Hub](docs/week_13/README.md) | Current integration, handoff, and unresolved-gate status |
 | [Week 13 Setup Guide](docs/week_13/Setup_guide.md) | Step-by-step setup, Supabase migration order, and environment guide |
