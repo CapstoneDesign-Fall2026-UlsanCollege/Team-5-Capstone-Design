@@ -1,0 +1,2 @@
+Tester-reported result from conversation; not an original SQL export or screenshot.
+Success. No rows returned

@@ -1,0 +1,2 @@
+Tester-reported result from conversation; not an original SQL export or screenshot.
+ERROR 42501: new row violates row level security policy for table "tasks".
