@@ -6,7 +6,6 @@
 **Institution:** Ulsan College  
 **Format:** Technical Presentation and Live Product Demonstration  
 **Duration:** Approximately 7–8 minutes, followed by Q&A  
-**Presentation Coordinator:** Prince Karki
 
 ## Presentation Responsibilities
 
