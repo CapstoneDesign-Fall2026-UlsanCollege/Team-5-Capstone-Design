@@ -56,7 +56,9 @@ In Week 14, Team 5 focused on **QA reconciliation, documentation and handoff fin
 
 ### 4. Prince Karki (`@princekark`) — Software Tester
 - **Week 14 QA Contribution:** Completed AI-assisted repository and source-code review of Issue #127 and merged PR #128 (`d090397`). Recorded **7/7 source-review checks PASS**, supported by developer-reported **6/6 mocked regression tests PASS**. Verified five curated Easy difficulty Data Science statistics questions, mathematical accuracy, and explanations.
-- **Verification Boundary:** Live Supabase AI generation verification is assigned to Nabin Khadka. Independent personal browser retest remains **NOT RUN**.
+- **Personal Browser Verification (December 9, 2026):** Completed the Data Structures quiz workflow in Google Chrome, Light Mode. Recorded **6/6 successful browser observations**, including quiz completion, score display (3/5), percentage calculation (60%), correct/incorrect answer indicators, and answer feedback.
+- **Browser Evidence:** [Week 14 Individual QA Report](PRINCE_KARKI_WEEK_14_QA_REPORT.md), including personal screenshot evidence.
+- **Verification Boundary:** Deployed revision remains **UNVERIFIED**. Exact Issue #127 browser retest remains **NOT RUN**. Live Supabase AI verification and Chrome security warning investigation are assigned to Nabin Khadka.
 - **Final Presentation Responsibility:** Project introduction, problem statement, objectives, and conclusion. Personal rehearsal confirmation remains pending.
 - **AI Use Disclosure:** ChatGPT assisted with repository inspection, source verification, and report preparation.
 - **Evidence:** [Issue #127](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/127), [PR #128](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/128).
