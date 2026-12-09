@@ -2621,6 +2621,66 @@ export const QUIZ_BANK = {
         "4.33"
       ],
       "answer": 1
+    },
+    {
+      "q": "What is the arithmetic mean of 10, 20, 30, 40, and 50?",
+      "options": [
+        "30",
+        "25",
+        "35",
+        "150"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "Add the values (10 + 20 + 30 + 40 + 50 = 150) and divide by the count (5): 150 / 5 = 30."
+    },
+    {
+      "q": "What is the median of 7, 1, 9, 3, and 5?",
+      "options": [
+        "9",
+        "5",
+        "3",
+        "7"
+      ],
+      "answer": 1,
+      "difficulty": "easy",
+      "explanation": "Sort the values (1, 3, 5, 7, 9); with an odd count the median is the middle value, 5."
+    },
+    {
+      "q": "What is the median of 2, 4, 8, and 10?",
+      "options": [
+        "4",
+        "8",
+        "6",
+        "5"
+      ],
+      "answer": 2,
+      "difficulty": "easy",
+      "explanation": "With an even count, the median is the average of the two middle values: (4 + 8) / 2 = 6."
+    },
+    {
+      "q": "Which value is the mode of 4, 8, 8, 2, 6, 8, 4?",
+      "options": [
+        "4",
+        "6",
+        "2",
+        "8"
+      ],
+      "answer": 3,
+      "difficulty": "easy",
+      "explanation": "The mode is the most frequent value; 8 appears three times, more than any other value."
+    },
+    {
+      "q": "Five test scores are 60, 70, 70, 80, and 220. Which measure best represents a typical score?",
+      "options": [
+        "Median (70)",
+        "Mean (100)",
+        "Maximum (220)",
+        "Range (160)"
+      ],
+      "answer": 0,
+      "difficulty": "easy",
+      "explanation": "The outlier 220 pulls the mean up to 100, while the median (70) stays close to most scores, so it better represents a typical score."
     }
   ],
   "discrete-math": [
