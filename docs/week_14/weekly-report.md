@@ -55,6 +55,11 @@ In Week 14, Team 5 focused on **QA reconciliation, documentation and handoff fin
 - **Remaining Responsibilities:** Confirm AI-use/ownership status for Week 12 `#83`/`#84` edits, support Prince Karki's `HANDOFF-UI-01` retrial, verify AI Tutor quota display (`30/30` vs `100`), and rehearse Computer Controller cues for the final presentation.
 
 ### 4. Prince Karki (`@princekark`) — Software Tester
+- **Week 14 QA Contribution:** Completed AI-assisted repository and source-code review of Issue #127 and merged PR #128 (`d090397`). Recorded **7/7 source-review checks PASS**, supported by developer-reported **6/6 mocked regression tests PASS**. Verified five curated Easy difficulty Data Science statistics questions, mathematical accuracy, and explanations.
+- **Verification Boundary:** Live Supabase AI generation verification is assigned to Nabin Khadka. Independent personal browser retest remains **NOT RUN**.
+- **Final Presentation Responsibility:** Project introduction, problem statement, objectives, and conclusion. Personal rehearsal confirmation remains pending.
+- **AI Use Disclosure:** ChatGPT assisted with repository inspection, source verification, and report preparation.
+- **Evidence:** [Issue #127](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/issues/127), [PR #128](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/128).
 - **Completed Tasks & QA (latest baseline Dec 2):** Reported Issue #101 and recorded Dec 2 agent-assisted regression (`12/12 PASS` on `719453b`); prior live password-recovery QA (`W12-01`–`W12-06` PASS) and Playwright baseline (`15/24`, `6/24` unauth PASS).
 - **Remaining Responsibilities:** Execute personal live browser retest for Issue #101 on an identified revision, complete independent `HANDOFF-UI-01` retrial (Issue #115), participate in live `DATA-01`/E2E testing, and complete ownership confirmation.
 
