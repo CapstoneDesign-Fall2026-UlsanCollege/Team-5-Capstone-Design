@@ -1,5 +1,7 @@
 # Smart Study Companion Documentation
 
+[Final project portfolio](../portfolio/README.md)
+
 ## Current review - Week 13
 
 Prepared through 2026-11-28. Week 13 feature work is merged through PRs #89-#91, while the release decision remains **`NO-GO - Pending Live Security and Release Verification`**. Merged code does not establish deployed revision identity, live migrations, `DATA-01`, credentialed E2E, or team sign-off.
