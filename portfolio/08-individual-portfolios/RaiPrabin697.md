@@ -4,7 +4,7 @@
 
 ## Executive Summary
 
-I added automated coverage for task creation and organized the evidence teammates use to review and demonstrate Team 5's study planner.
+I authored automated checks for valid task creation, whitespace-only title rejection, and immediate storage readback. I also organized the evidence teammates use to review and demonstrate Team 5's study planner.
 
 ## Quick Review
 
@@ -27,10 +27,14 @@ A student should be able to save a valid task, and an empty title should be reje
 
 Evidence: [test commit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/5778c17) · [test output and receipt](../../docs/week_10/Task-create-test-pass.md) · [date reconciliation](../../docs/week_11/EVIDENCE_REGISTER.md).
 
-### Final Readiness and Handoff
+### Case Study | Final Readiness and Handoff
+
+Reviewers needed one route from the presentation materials to the rehearsal record and the evidence behind each claim.
 
 - **Week 15:** I organized the report and presentation links, then added a shared place for rehearsal timing, both demo fallbacks, and individual results. Rehearsal outcome and switch times require a dated receipt. [Report and index PR](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/132) · [Readiness PR](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/134)
 - **Portfolio:** I assembled the reviewer navigation. A teammate can go from the product walkthrough to the QA index and open the original receipt for a result. [Portfolio PR](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/133) · [QA index](../05-qa-and-stabilization/README.md)
+
+All three linked PRs were merged. Use the [shared readiness report](../../docs/week_15/weekly-report.md) for the current rehearsal and fallback record.
 
 ## 3. Technical Area I Can Explain | Save and Reload
 
@@ -49,10 +53,34 @@ flowchart LR
     Reject --> Empty["Assert the stored list stays empty"]
 ```
 
-The valid-input test checks the returned title and the stored list. The
-whitespace-only test checks the validation error and an empty list. The third
-test reads storage immediately after creation and checks that exactly one task
-with the expected title is present.
+| Check | Input | Expected behavior | Assertion |
+|---|---|---|---|
+| Valid creation | Title `Finish lab report`, subject, and deadline | Creation succeeds and stores the task | No error, returned title matches, and stored titles include it |
+| Blank-title rejection | The same task with a whitespace-only title | Validation rejects the input | No task returned, title validation error, and stored list remains empty |
+| Immediate storage readback | One valid creation with empty storage at test start | One task is available to read back | Stored list has exactly one entry with the expected title |
+
+### Reproduce the Unit Checks
+
+On a clean checkout with Node.js 18 or newer, run:
+
+```sh
+git switch --detach 5778c1733e2019f8bcba3635d73320bb7db0bfa5
+npm install
+npm test -- tests/unit/task-create.test.js
+```
+
+The December 16, 2026 isolated rerun at `5778c17` passed **3 of 3 focused
+tests** in one file using Node.js 24.14.1, npm 11.11.0, and Vitest 2.1.9.
+The historical full-suite count and its date discrepancy are recorded above.
+[Historical run receipt](../../docs/week_10/Task-create-test-pass.md)
+
+### Why In-Memory Storage
+
+The test clears the store before each case, so the result depends on the input
+and the task service instead of pre-existing records or a live connection.
+The assisted browser run adds an observation after refresh. To verify
+live persistence, record the deployed revision and match the saved task fields
+to a sanitized backend response and subsequent read on that build.
 
 ### Browser Follow-Up
 
@@ -96,6 +124,16 @@ The assisted run had an unknown deployed revision and no sanitized screenshot. S
 ## 10. Reflection
 
 **What I learned:** I now record the build and compare saved field values before calling a persistence check complete. Seeing a title after refresh is a useful checkpoint. Confirming where it was stored requires evidence from the backing service.
+
+## 60-Second Technical Defense
+
+I tested the task service with a valid title and a whitespace-only title. I
+checked that valid input returns the expected task, invalid input leaves
+storage empty, and one successful creation leaves exactly one matching task
+in memory. The focused rerun passed all three checks. In the assisted browser
+run, the title stayed visible after refresh. My next check would identify the
+deployed revision and compare the saved fields with a sanitized service
+response and subsequent read.
 
 ## Navigation
 
