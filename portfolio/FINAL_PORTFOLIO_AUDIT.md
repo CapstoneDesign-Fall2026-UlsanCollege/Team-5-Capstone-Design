@@ -1,5 +1,12 @@
 # Final Portfolio Audit
 
+## Semester Closeout
+
+Use the [project closeout](../docs/PROJECT_CLOSEOUT.md) for the latest deck,
+shared readiness report, and outstanding release checks. The closeout
+references the published records as of December 16, 2026. Rehearsal and
+fallback receipts remain pending in the shared report.
+
 Source baseline: `9312280`, which includes the merged Week 15 report.
 
 - Follow the portfolio index to product, evidence, presentation, and ownership records.
