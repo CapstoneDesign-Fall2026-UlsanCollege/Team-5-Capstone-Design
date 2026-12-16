@@ -8,7 +8,12 @@ I added automated coverage for task creation and organized the evidence teammate
 
 ## Quick Review
 
-**Three-minute review:** [Task test receipt](../../docs/week_10/Task-create-test-pass.md) · [Week 15 readiness review](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/134) · [Final portfolio](../README.md).
+| Review area | Evidence |
+|---|---|
+| Authored task tests | [Task-testing commit `5778c17`](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/commit/5778c17) |
+| Recorded results | [Historical test receipt: 31 passed, including three task creation tests](../../docs/week_10/Task-create-test-pass.md) |
+| Week 15 readiness | [Rehearsal, fallback, and member evidence tracking](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/134) |
+| Final handoff | [Portfolio and reviewer navigation](../README.md) |
 
 ## 1. My Role
 
@@ -28,6 +33,28 @@ Evidence: [test commit](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/
 - **Portfolio:** I assembled the reviewer navigation. A teammate can go from the product walkthrough to the QA index and open the original receipt for a result. [Portfolio PR](https://github.com/CapstoneDesign-Fall2026-UlsanCollege/Team-5-Capstone-Design/pull/133) · [QA index](../05-qa-and-stabilization/README.md)
 
 ## 3. Technical Area I Can Explain | Save and Reload
+
+The [task creation tests](../../tests/unit/task-create.test.js) call
+`createTask` with an in-memory `localStorage` stand-in and a mocked Supabase
+client. The diagram follows the assertions in those tests.
+
+```mermaid
+flowchart LR
+    Input["Task test input"] --> Create["createTask"]
+    Create --> Title{"Title accepted?"}
+    Title -->|Valid title| Save["Save to in-memory localStorage"]
+    Save --> Read["Read back the stored list"]
+    Read --> Assert["Assert one task with the expected title"]
+    Title -->|Whitespace only| Reject["Return a validation error"]
+    Reject --> Empty["Assert the stored list stays empty"]
+```
+
+The valid-input test checks the returned title and the stored list. The
+whitespace-only test checks the validation error and an empty list. The third
+test reads storage immediately after creation and checks that exactly one task
+with the expected title is present.
+
+### Browser Follow-Up
 
 1. On a documented build, create a disposable task with a unique title, subject, and deadline. Expect one new task with the entered fields.
 2. Submit a blank title and compare the list before and after submission. Expect the list to stay the same.
@@ -58,9 +85,9 @@ In the November 14 assisted browser run, I handled sign-ins privately and the as
 
 ## 8. Technical Questions I Can Answer
 
-- Which inputs do the task tests cover, and what result should each produce?
-- Which task fields should a tester compare before and after reload?
-- What did the assisted run show, and what evidence would establish server-side persistence?
+- **Why test a whitespace-only title?** It checks that a title containing only spaces is rejected and leaves storage empty.
+- **What does the storage assertion prove?** In the unit harness, one valid task with the expected title is present in the in-memory store immediately after creation.
+- **What did the browser run establish?** The assistant observed the title after reload. Confirming server-side persistence requires a dated service receipt on an identified build. Account isolation requires its own evidence. [Assisted browser receipt](../../docs/week_11/RAI_LIVE_TEST_RECEIPT.md)
 
 ## 9. Limitations and Deferred Work
 
