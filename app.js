@@ -48,6 +48,7 @@ import {
     QUIZ_BANK,
     searchSubjects
 } from './src/lib/academic-catalog.js';
+import { filterUpcomingDeadlines } from './src/lib/date-utils.js';
 
 // ---- Constants ----
 const THEME_KEY = 'smart_study_theme';
@@ -1127,22 +1128,41 @@ function renderUpcomingDeadlines() {
     if (!container) return;
 
     const now = new Date();
-    const nextWeek = new Date();
-    nextWeek.setDate(now.getDate() + 7);
+    const trimmedQuery = searchQuery.trim();
+    const upcoming = filterUpcomingDeadlines(tasks, {
+        now,
+        windowDays: 7,
+        searchQuery: trimmedQuery,
+    });
 
-    const upcoming = tasks
-        .filter(t => !t.completed && new Date(t.deadline) <= nextWeek)
-        .sort((a, b) => new Date(a.deadline) - new Date(b.deadline));
-
-    if (countText) countText.textContent = `${upcoming.length} deadline${upcoming.length === 1 ? '' : 's'} ahead`;
+    if (countText) {
+        countText.textContent = trimmedQuery
+            ? `${upcoming.length} matching deadline${upcoming.length === 1 ? '' : 's'}`
+            : `${upcoming.length} deadline${upcoming.length === 1 ? '' : 's'} ahead`;
+    }
 
     if (upcoming.length === 0) {
         container.innerHTML = '';
-        if (emptyEl) emptyEl.hidden = false;
+        if (emptyEl) {
+            const emptyHeading = emptyEl.querySelector('h3');
+            const emptyCopy = emptyEl.querySelector('p');
+            if (trimmedQuery) {
+                if (emptyHeading) emptyHeading.textContent = 'No matching deadlines';
+                if (emptyCopy) emptyCopy.textContent = `No upcoming deadlines in the next 7 days match "${trimmedQuery}".`;
+            } else {
+                if (emptyHeading) emptyHeading.textContent = 'No upcoming deadlines';
+                if (emptyCopy) emptyCopy.textContent = 'You have no pending deadlines due in the next 7 days. Great job staying ahead!';
+            }
+            emptyEl.hidden = false;
+            emptyEl.classList.add('is-visible');
+        }
         return;
     }
 
-    if (emptyEl) emptyEl.hidden = true;
+    if (emptyEl) {
+        emptyEl.hidden = true;
+        emptyEl.classList.remove('is-visible');
+    }
 
     container.innerHTML = upcoming.map(task => {
         const isOverdue = new Date(task.deadline) < now;
@@ -1727,6 +1747,7 @@ function setupEventListeners() {
         searchInput.addEventListener('input', (e) => {
             searchQuery = e.target.value;
             renderTaskList();
+            renderUpcomingDeadlines();
         });
     }
 
