@@ -1,5 +1,7 @@
 # Smart Study Companion Documentation
 
+[Project closeout and maintainer handoff](PROJECT_CLOSEOUT.md)
+
 [Final project portfolio](../portfolio/README.md)
 
 ## Current review - Week 13
